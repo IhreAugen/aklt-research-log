@@ -1,0 +1,28 @@
+# 整数复跑
+
+已核验环境：Python 3.12、NumPy 2.3.5、SciPy 1.17.0。复跑只需 CPU。完整 primal 检查会做维数 1,107 的整数矩阵乘法，可能需要一分钟或更久。不需要网络、Mathematica 或 SDP 求解器（如依赖已安装）。
+
+```sh
+python -m pip install -r requirements.txt
+python scripts/verify_z7.py
+python scripts/verify_span.py
+python scripts/verify_primal.py
+python scripts/verify_primal.py certificates/2026-11-26-0350034-one-quartic
+python scripts/verify_dual.py history/cubic-separation.json
+python scripts/verify_dual.py history/two-bond-quartic.json
+```
+
+另可向 `verify_primal.py` 传入 `certificates/` 下其他快照路径。本包的 `factor.npz` 只含整数矩阵，不含 pickle 或 Python 对象；核验代码用 `allow_pickle=False`。算符从本地投影矩阵和数据重建，不信任外存的浮点或整数算符矩阵。结构检查使用 Python 整数、分数和有限域消元；primal 使用经过整数溢出界检查的分块乘积；dual 重新计算每个见证的全部整数/有理矩，再核对权重、消去和上界。运行脚本时不要使用关闭断言的 `python -O`。
+
+### 预期输出
+
+- **当前 primal**：维数 1,107；局域 lift 的严格正裕量约 $`2.3735350953\times10^{-10}`$；设计目标 $`3500357/10^7`$。
+- **字典**：三次、至多两键的四次、当前 primal 的纯词秩为 26、28、34；固定的 $`Z_7`$ 方向在各自空间之外。
+- **结构**：七格点完整约束秩模 101 为 2183；MPS 核为 4 维，固定校正杀掉该核并与总角动量对易。
+- **三次与两键四次 dual**：分别重建 812、930 项矩；得到约 0.350033195548 和 0.350033597982。这两个是局域字典上界。
+
+[本次实际复跑输出](history/replay/)；[核验与全局推论之间的证明](proof/LOCAL_TO_GLOBAL.md)。
+
+## 核对文件完整性
+
+在 Linux 用 `sha256sum -c SHA256SUMS`，在 macOS 用 `shasum -a 256 -c SHA256SUMS`。更改任一追踪文件后应更新清单，清单不包含自身。历史输出和当前证书不依赖私人路径或外部凭据。

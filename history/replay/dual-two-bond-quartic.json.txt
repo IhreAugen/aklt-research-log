@@ -1,0 +1,1 @@
+{'status': 'PASS', 'moments': 930, 'upper': 0.3500335979815361, 'certificate_SHA256': 'a1a61b7f839cc15170c07000f671db6e386eb59a32a2eefee108e9251bcc0f33', 'nonpoly_Z7': '34067738326021/42000000000000000'}
