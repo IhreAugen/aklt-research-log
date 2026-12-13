@@ -1,0 +1,18 @@
+{
+  "dimension": 1107,
+  "projected_excited_lower": "39/100",
+  "unweighted_gap_upper": "103752178279636/273500501656707",
+  "unweighted_gap_upper_decimal": 0.3793491333696488,
+  "residual": "11516786008679/527765581332480000",
+  "residual_decimal": 2.1821783034054457e-05,
+  "weights_numerator": [
+    16,
+    21,
+    22,
+    22,
+    22,
+    21,
+    16
+  ],
+  "weights_denominator": 20
+}

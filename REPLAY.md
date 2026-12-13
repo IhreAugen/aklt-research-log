@@ -23,6 +23,16 @@ python scripts/verify_dual.py history/two-bond-quartic.json
 
 [本次实际复跑输出](history/replay/)；[核验与全局推论之间的证明](proof/LOCAL_TO_GLOBAL.md)。
 
+## 八格点开链配平证书
+
+在仓库根目录用 NumPy 和 SciPy 运行：
+
+```sh
+OPENBLAS_NUM_THREADS=1 python certificates/2026-12-13-local-balance/verify.py --independent
+```
+
+程序用两套构造核对局域投影，并复核 1,107 维磁化零块上的整数矩阵见证。预期得到精确下界 39/100，以及未加权八格点开链的精确变分上界 103752178279636/273500501656707。发布前复跑与[包内记录](certificates/2026-12-13-local-balance/replay.json)一致。[证书推导](certificates/2026-12-13-local-balance/2026-12-13-aklt-log.md)
+
 ## 核对文件完整性
 
 在 Linux 用 `sha256sum -c SHA256SUMS`，在 macOS 用 `shasum -a 256 -c SHA256SUMS`。更改任一追踪文件后应更新清单，清单不包含自身。历史输出和当前证书不依赖私人路径或外部凭据。
