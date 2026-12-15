@@ -7,6 +7,7 @@ python -m pip install -r requirements.txt
 python scripts/verify_z7.py
 python scripts/verify_span.py
 python scripts/verify_primal.py
+python scripts/verify_open_boundaries.py
 python scripts/verify_primal.py certificates/2026-11-26-0350034-one-quartic
 python scripts/verify_dual.py history/cubic-separation.json
 python scripts/verify_dual.py history/two-bond-quartic.json
@@ -17,11 +18,14 @@ python scripts/verify_dual.py history/two-bond-quartic.json
 ### 预期输出
 
 - **当前 primal**：维数 1,107；局域 lift 的严格正裕量约 $`2.3735350953\times10^{-10}`$；设计目标 $`3500357/10^7`$。
+- **端项**：393 维；[固化因子和精确验证输出](certificates/2026-12-08-open-boundaries/)；默认只复核、不生成。开链与半无限链的严格下界同时依赖原体证书与端项证书。
 - **字典**：三次、至多两键的四次、当前 primal 的纯词秩为 26、28、34；固定的 $`Z_7`$ 方向在各自空间之外。
 - **结构**：七格点完整约束秩模 101 为 2183；MPS 核为 4 维，固定校正杀掉该核并与总角动量对易。
 - **三次与两键四次 dual**：分别重建 812、930 项矩；得到约 0.350033195548 和 0.350033597982。这两个是局域字典上界。
 
 [本次实际复跑输出](history/replay/)；[核验与全局推论之间的证明](proof/LOCAL_TO_GLOBAL.md)。
+
+这次发布复跑了七格点结构、当前八格点体证书、393 维端项证书和 12 月 13 日的局域配平证书。端项复跑结果与[归档的精确验证输出](certificates/2026-12-08-open-boundaries/verification.json)一致。
 
 ## 八格点开链配平证书
 

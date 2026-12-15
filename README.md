@@ -1,6 +1,6 @@
 # AKLT 能隙的局域证书 · Research log
 
-对每条键系数为 1 的 spin-1 AKLT 哈密顿量，已核验的八格点证书给出严格能隙下界 **Δ > 0.3500357**，适用于长度 **N ≥ 13 的周期链**和**双向无限链的 GNS 哈密顿量**。
+对每条键系数为 1 的 spin-1 AKLT 哈密顿量，已核验的八格点证书给出 **Δ > 0.3500357**。适用范围包括 **N ≥ 13 的周期链**、**N ≥ 7 的有限开链**、双向无限链和无挫折半无限链的 GNS 哈密顿量。有限开链的结论是对完整零能空间以上的谱；这个数是严格下界，不是能隙估计值。
 
 2026-12-13 的新证书控制八格点开链上的局域能量：左右七格点约化态相同时，能量至少为 **0.39 乘以完整零模空间之外的权重**。全链严格下界仍为 0.3500357。
 
@@ -9,7 +9,7 @@
 - **[研究计划与当前结果](RESEARCH_PLAN.md)** — 先读这一页，了解研究动机、八格点证书的方法、已验证的结果和下一步。
 - [八格点配平证书](certificates/2026-12-13-local-balance/2026-12-13-aklt-log.md) · [整数见证](certificates/2026-12-13-local-balance/integer-witness.npz) · [独立复跑](certificates/2026-12-13-local-balance/verify.py)。
 - [研究历程](HISTORY.md)：五至八格点、同支撑次数比较、到今天的证书。
-- [证明：从局域有理证书到周期与无限链](proof/LOCAL_TO_GLOBAL.md)。
+- [体证明：周期与双向无限链](proof/LOCAL_TO_GLOBAL.md)；[端项证明：有限开链与半无限链](proof/OPEN_BOUNDARIES.md)。
 - [复跑清单](REPLAY.md)：当前与历史 primal、两条受限族 dual、对称性和核空间校验。
 - [推送说明](PUBLISH.md)：新仓库、校验文件和避免披露私人邮箱。
 
@@ -21,6 +21,7 @@
 python -m pip install -r requirements.txt
 python scripts/verify_z7.py
 python scripts/verify_primal.py
+python scripts/verify_open_boundaries.py
 ```
 
 这些检查从自旋矩阵重建局域算符，并用整数残差证明正性，无需 SDP 求解器。若只想看结论和证据范围，读 [研究计划](RESEARCH_PLAN.md) 即可。

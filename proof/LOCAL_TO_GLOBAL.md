@@ -36,4 +36,4 @@ H_N^2-(\delta+\mu)H_N\succeq0 .
 
 核中任一单位向量对每条 $`h_i`$ 的期望为零，因为在局域核上 $`\langle H\rangle\ge\langle h_i\rangle\ge0`$ 并可延拓。因此该向量诱导同一个双向无挫折态。这个态的唯一性依赖 [AKLT 原论文，定理 2.7](https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-115/issue-3/Valence-bond-ground-states-in-isotropic-quantum-antiferromagnets/cmp/1104161001.pdf)。它在态空间中也是纯态：任何凸分解中的分量也必须逐键无挫折。其 GNS 表示不可约，诱导同一态的单位向量仅差相位，因此零点简单。全程不取周期链极限。
 
-**边界提醒：** 有限开链截断已有平移和，端项不会消失，不能从本证明读出有限开链能隙。
+**开边界：** 此处的体证明不直接处理端项；[独立的七格点端项证书](OPEN_BOUNDARIES.md)补齐有限开链和无挫折半无限链，并保留相同严格下界。

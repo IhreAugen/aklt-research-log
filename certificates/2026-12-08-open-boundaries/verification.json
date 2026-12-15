@@ -1,0 +1,12 @@
+{
+  "status": "PASS exact left and reflected right boundaries",
+  "dimension": 393,
+  "shift": "1/50000",
+  "exact_row_error": "1105077634288819363448680188683652281/16342662327802055884800000000000000000000000000",
+  "row_error_decimal": 6.761919276817381e-11,
+  "end_margin_lower": "19/1000000",
+  "bulk_margin_decimal": 2.3735350952947706e-10,
+  "open_and_half_line_lower": "11441030503309620703268156372229201611140215199/32685324655604111769600000000000000000000000000",
+  "open_and_half_line_lower_decimal": 0.35003570023735353,
+  "weight_regressions": "6 through 120 bonds"
+}
