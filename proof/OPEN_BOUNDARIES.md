@@ -16,7 +16,7 @@ B_R=\tfrac12\big[(H_7^R)^2-\delta H_7^R\big]-Y_R.
 ```math
 H_N^2-\delta H_N
 =\sum_s q_s(\delta)+B_L+B_R+
-  \sum_{\substack{0\le i<j\le N-2\\ j-i>6}}\{h_i,h_j\}.
+  \sum_{\substack{0\le i\le j\le N-2\\ j-i\ge 7}}\{h_i,h_j\}.
 ```
 
 对距离不超过 6 的一对键 $i<j$ ，有两个半权重：一次从左端键是 $i$ 的窗口来，一次从右端键是 $j$ 的窗口来。后一窗口因 $j<6$ 缺失时，由左端六键的平方补上；前一窗口因 $i>N-8$ 缺失时，由右端六键的平方补上。单键线性项以同样方式由左右窗口各取半份。窗口里的 $I\otimes Y-Y\otimes I$ 总和为 $Y_R-Y_L$ ，恰好被端项抵消。远距离键不交叠，其反对易子为正。两端重叠时两个缺失半权重仍分别计算； $N=7$ 时窗口和为空，恰有 $H_7^2-\delta H_7=B_L+B_R$ 。
