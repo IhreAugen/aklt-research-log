@@ -25,7 +25,7 @@ python scripts/verify_dual.py history/two-bond-quartic.json
 
 [本次实际复跑输出](history/replay/)；[核验与全局推论之间的证明](proof/LOCAL_TO_GLOBAL.md)。
 
-这次发布复跑了七格点结构、当前八格点体证书、393 维端项证书和 12 月 13 日的局域配平证书。端项复跑结果与[归档的精确验证输出](certificates/2026-12-08-open-boundaries/verification.json)一致。
+12 月 15 日发布时复跑了七格点结构、当前八格点体证书、393 维端项证书和 12 月 13 日的局域配平证书。端项复跑结果与[归档的精确验证输出](certificates/2026-12-08-open-boundaries/verification.json)一致。
 
 ## 八格点开链配平证书
 
@@ -36,6 +36,22 @@ OPENBLAS_NUM_THREADS=1 python certificates/2026-12-13-local-balance/verify.py --
 ```
 
 程序用两套构造核对局域投影，并复核 1,107 维磁化零块上的整数矩阵见证。预期得到精确下界 39/100，以及未加权八格点开链的精确变分上界 103752178279636/273500501656707。发布前复跑与[包内记录](certificates/2026-12-13-local-balance/replay.json)一致。[证书推导](certificates/2026-12-13-local-balance/2026-12-13-aklt-log.md)
+
+## 12 月 24 日的八格点对偶诊断
+
+在根目录执行以下命令。除 Python、NumPy 和 SciPy 外，还需要 Node.js 和 POSIX shell。此次使用 Node.js 24。脚本在临时目录生成向量和中间矩阵，退出时清理。
+
+```sh
+sh certificates/2026-12-24-dual-profile/replay.sh
+```
+
+依次重建 14 格点环、计算磁化分解、核验三个扇区的有理界、测试 34 个方向，再独立复核 0.3500357 正证书。预期末行以 **PASS ring moments** 开头。此次 5 份 JSON 全部逐字节一致。不同特征向量求解器可能翻转向量符号，脚本会提示文件差异。若出现提示，应对照有理数与向量再判断。浮点谱只用于选取候选向量。[推导与文件说明](certificates/2026-12-24-dual-profile/RESULT.md)
+
+单独检查原正证书可执行以下命令。脚本将整数拆成 12 位有符号数字。每项乘积及部分和的绝对值至多为 $`1107\cdot4095^2<2^{53}`$，因此 binary64 可精确计算这些整数点积。之后用大整数重建 Gram 矩阵并比较有理余量。原验证器保持不变。
+
+```sh
+python3 scripts/verify_primal_exact_binary64.py
+```
 
 ## 核对文件完整性
 
