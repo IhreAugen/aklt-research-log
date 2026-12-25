@@ -1,0 +1,10 @@
+PASS exact scalar line incompatible sign constraints
+PASS unrestricted 2-plane cap 0.35003574881959454
+PASS 27 unrestricted 3-plane exclusions
+PASS independently [0, 1, 2] 0.3500359847900291
+PASS independently [0, 1, 0] 0.35003586266043596
+PASS independently [0, 2, 5] 0.3500358258325296
+PASS independently [0, 3, 4, 3] 0.3500358957354337
+PASS independently [0, 1, 2, 0] 0.3500359805855504
+PASS independently Z7 augmented plane 0.3500357576732632
+TOTAL CERTIFIED family exclusions 35

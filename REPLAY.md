@@ -53,6 +53,18 @@ sh certificates/2026-12-24-dual-profile/replay.sh
 python3 scripts/verify_primal_exact_binary64.py
 ```
 
+## 12 月 25 日 · 仿射族的精确排除
+
+在仓库根目录安装上文 Python 依赖并准备 Node.js，运行
+
+```sh
+python3 scripts/verify_affine_families.py
+```
+
+[入口脚本](scripts/verify_affine_families.py)校验[归档清单](certificates/2026-12-25-affine-obstruction/SHA256SUMS)，比对公开基准，检查第三方向恰好覆盖 32 个字和 Z7 各一次。随后运行[独立有理数复核](certificates/2026-12-25-affine-obstruction/replay_exact.py)，核对 0.3500357 的 Gram 因子，在临时目录重建 14 格点整数见证。预期末行为 `PASS 1 line + 1 plane + 33 distinct extensions, public primal and ring witness`。
+
+[实验记录](certificates/2026-12-25-affine-obstruction/RESULT.md)同时保留数值搜索、负对照和原始日志。只有重新生成候选时才另需 SymPy，请在实验目录的副本里进行。归档中 prior 目录保存当时的输入，12 月 24 日的完整复跑步骤见上节。
+
 ## 核对文件完整性
 
 在 Linux 用 `sha256sum -c SHA256SUMS`，在 macOS 用 `shasum -a 256 -c SHA256SUMS`。更改任一追踪文件后应更新清单，清单不包含自身。历史输出和当前证书不依赖私人路径或外部凭据。

@@ -1,0 +1,46 @@
+blocks [(0, -1, 36), (0, 1, 55), (1, -1, 124), (1, 1, 108), (2, -1, 132), (2, 1, 148), (3, -1, 124), (3, 1, 114), (4, -1, 72), (4, 1, 82), (5, -1, 40), (5, 1, 36), (6, -1, 12), (6, 1, 16), (7, -1, 4), (7, 1, 3), (8, 1, 1)]
+archived public primal [(5.141806310879393e-10, 1, -1), (6.57697889078805e-09, 2, 1), (1.6487537462254268e-08, 1, 1), (4.302095554965803e-08, 0, 1), (6.681574204120373e-05, 2, -1)]
+
+CASE unanchored 3500357/10000000
+/workspace/scratch/72c518d879f2/aklt_dec25/anchor_compare.py:106: DeprecationWarning: `row_stack` alias is deprecated. Use `np.vstack` directly.
+  eq=np.row_stack((Dfit.T,np.ones(len(cuts))))
+{'iter': 0, 'ncuts': 154, 'dual_bound': 7.915843932622713, 'primal_cut': np.float64(0.0002294913889339432), 'true_min': -14.04949681089756, 'anchor': 0.0}
+{'iter': 1, 'ncuts': 232, 'dual_bound': 0.0015654583104410544, 'primal_cut': np.float64(0.00019790577010921916), 'true_min': -6.331009550180074, 'anchor': 0.0}
+{'iter': 2, 'ncuts': 310, 'dual_bound': 0.0008369683357664654, 'primal_cut': np.float64(0.00014634480812327754), 'true_min': -4.301916670730123, 'anchor': 0.0}
+{'iter': 3, 'ncuts': 388, 'dual_bound': 0.00047452877763358626, 'primal_cut': np.float64(0.00013241990258877688), 'true_min': -3.154927488618057, 'anchor': 0.0}
+{'iter': 4, 'ncuts': 466, 'dual_bound': 0.000345025360211042, 'primal_cut': np.float64(0.0001223917010613753), 'true_min': -5.149973808416978, 'anchor': 0.0}
+{'iter': 5, 'ncuts': 544, 'dual_bound': 0.00017316268235515332, 'primal_cut': np.float64(0.00010575696507898673), 'true_min': -1.6994893951344658, 'anchor': 0.0}
+{'iter': 6, 'ncuts': 622, 'dual_bound': 0.00015331065773777823, 'primal_cut': np.float64(9.77020014148634e-05), 'true_min': -2.75036760375785, 'anchor': 0.0}
+{'iter': 7, 'ncuts': 700, 'dual_bound': 0.00013603818040127042, 'primal_cut': np.float64(9.523851893859164e-05), 'true_min': -1.0762507264792154, 'anchor': 0.0}
+{'iter': 8, 'ncuts': 778, 'dual_bound': 0.0001321256742026502, 'primal_cut': np.float64(8.904411011175176e-05), 'true_min': -4.583024930585005, 'anchor': 0.0}
+{'iter': 9, 'ncuts': 856, 'dual_bound': 0.00013169339750254341, 'primal_cut': np.float64(8.803360726525883e-05), 'true_min': -1.2064289429748623, 'anchor': 0.0}
+{'iter': 10, 'ncuts': 934, 'dual_bound': 0.00012694053052387036, 'primal_cut': np.float64(8.608719040948816e-05), 'true_min': -0.7716984599482415, 'anchor': 0.0}
+{'iter': 11, 'ncuts': 1012, 'dual_bound': 0.00010707712018999543, 'primal_cut': np.float64(8.076635270939556e-05), 'true_min': -1.1270694932785155, 'anchor': 0.0}
+{'iter': 12, 'ncuts': 1090, 'dual_bound': 9.909499398872157e-05, 'primal_cut': np.float64(7.805624595518905e-05), 'true_min': -2.4123642531108205, 'anchor': 0.0}
+{'iter': 13, 'ncuts': 1168, 'dual_bound': 9.24271090505588e-05, 'primal_cut': np.float64(7.638783262589969e-05), 'true_min': -1.077979848898125, 'anchor': 0.0}
+{'iter': 14, 'ncuts': 1246, 'dual_bound': 9.011350851734039e-05, 'primal_cut': np.float64(7.416564696109736e-05), 'true_min': -0.9849937099772035, 'anchor': 0.0}
+{'iter': 15, 'ncuts': 1324, 'dual_bound': 8.960832444369129e-05, 'primal_cut': np.float64(7.37363558795721e-05), 'true_min': -0.542340573481501, 'anchor': 0.0}
+{'iter': 16, 'ncuts': 1402, 'dual_bound': 8.523029892992267e-05, 'primal_cut': np.float64(7.12713294902805e-05), 'true_min': -0.7522655503237328, 'anchor': 0.0}
+{'iter': 17, 'ncuts': 1480, 'dual_bound': 8.47047841449772e-05, 'primal_cut': np.float64(7.07123349736207e-05), 'true_min': -0.5517416553188865, 'anchor': 0.0}
+{'iter': 18, 'ncuts': 1558, 'dual_bound': 8.285924021954041e-05, 'primal_cut': np.float64(6.94303415724856e-05), 'true_min': -0.946040441776899, 'anchor': 0.0}
+{'iter': 19, 'ncuts': 1636, 'dual_bound': 8.27307905260822e-05, 'primal_cut': np.float64(6.881206604955483e-05), 'true_min': -0.5218027112906989, 'anchor': 0.0}
+{'iter': 20, 'ncuts': 1714, 'dual_bound': 8.201904281777416e-05, 'primal_cut': np.float64(6.821678971682545e-05), 'true_min': -0.8129499618729594, 'anchor': 0.0}
+{'iter': 21, 'ncuts': 1791, 'dual_bound': 7.542778759288424e-05, 'primal_cut': np.float64(6.347123623540879e-05), 'true_min': -0.4246087891718071, 'anchor': 0.0}
+{'iter': 22, 'ncuts': 1869, 'dual_bound': 7.339474005056755e-05, 'primal_cut': np.float64(5.951610912318422e-05), 'true_min': -0.9278437328113276, 'anchor': 0.0}
+{'iter': 23, 'ncuts': 1947, 'dual_bound': 7.339474005059326e-05, 'primal_cut': np.float64(5.9068001629326344e-05), 'true_min': -0.6199446084720819, 'anchor': 0.0}
+{'iter': 24, 'ncuts': 2025, 'dual_bound': 7.236547784970845e-05, 'primal_cut': np.float64(5.8734605274798425e-05), 'true_min': -0.7896156984671334, 'anchor': 0.0}
+{'iter': 25, 'ncuts': 2103, 'dual_bound': 7.103488595240348e-05, 'primal_cut': np.float64(5.644128991849883e-05), 'true_min': -0.5782514036598119, 'anchor': 0.0}
+{'iter': 26, 'ncuts': 2181, 'dual_bound': 6.931087306037211e-05, 'primal_cut': np.float64(5.545461057552064e-05), 'true_min': -0.785681315231035, 'anchor': 0.0}
+{'iter': 27, 'ncuts': 2259, 'dual_bound': 6.885888550508503e-05, 'primal_cut': np.float64(5.523719743494127e-05), 'true_min': -0.39390638458092586, 'anchor': 0.0}
+{'iter': 28, 'ncuts': 2337, 'dual_bound': 6.830582473640363e-05, 'primal_cut': np.float64(5.485950362703023e-05), 'true_min': -0.4269144473541846, 'anchor': 0.0}
+{'iter': 29, 'ncuts': 2415, 'dual_bound': 6.804901223906516e-05, 'primal_cut': np.float64(5.426070233126249e-05), 'true_min': -0.840347583806426, 'anchor': 0.0}
+{'iter': 30, 'ncuts': 2493, 'dual_bound': 6.703236496214391e-05, 'primal_cut': np.float64(5.416267121742295e-05), 'true_min': -0.5007670714752561, 'anchor': 0.0}
+{'iter': 31, 'ncuts': 2571, 'dual_bound': 6.607763051149603e-05, 'primal_cut': np.float64(5.380399383367529e-05), 'true_min': -0.5940605551923175, 'anchor': 0.0}
+{'iter': 32, 'ncuts': 2649, 'dual_bound': 6.51988804207899e-05, 'primal_cut': np.float64(5.3448058030516875e-05), 'true_min': -0.3414728446620744, 'anchor': 0.0}
+{'iter': 33, 'ncuts': 2727, 'dual_bound': 6.456957650114699e-05, 'primal_cut': np.float64(5.295423739256984e-05), 'true_min': -0.5791638946965225, 'anchor': 0.0}
+{'iter': 34, 'ncuts': 2805, 'dual_bound': 6.327576884415747e-05, 'primal_cut': np.float64(5.2356128833731116e-05), 'true_min': -0.6751701128526941, 'anchor': 0.0}
+{'iter': 35, 'ncuts': 2883, 'dual_bound': 6.327576884415747e-05, 'primal_cut': np.float64(5.2163775363489595e-05), 'true_min': -0.30224295459411366, 'anchor': 0.0}
+{'iter': 36, 'ncuts': 2961, 'dual_bound': 6.180233315471302e-05, 'primal_cut': np.float64(5.1590152726323917e-05), 'true_min': -0.29649403954323655, 'anchor': 0.0}
+{'iter': 37, 'ncuts': 3039, 'dual_bound': 6.170109666238019e-05, 'primal_cut': np.float64(5.10653159308828e-05), 'true_min': -0.31717508027449726, 'anchor': 0.0}
+{'iter': 38, 'ncuts': 3116, 'dual_bound': 5.9859682411939196e-05, 'primal_cut': np.float64(4.9472995472876545e-05), 'true_min': -0.45670292128371576, 'anchor': 0.0}
+{'iter': 39, 'ncuts': 3194, 'dual_bound': 5.958807888414435e-05, 'primal_cut': np.float64(4.93889311260622e-05), 'true_min': -0.2152493441375666, 'anchor': 0.0}
