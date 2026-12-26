@@ -1,0 +1,6702 @@
+{
+  "words": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      0,
+      1,
+      4
+    ],
+    [
+      0,
+      1,
+      5
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      2,
+      3
+    ],
+    [
+      0,
+      2,
+      4
+    ],
+    [
+      0,
+      2,
+      5
+    ],
+    [
+      0,
+      3,
+      4
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      3,
+      2
+    ],
+    [
+      2,
+      1,
+      2
+    ],
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      4
+    ],
+    [
+      0,
+      3,
+      4,
+      3
+    ],
+    [
+      0,
+      4,
+      3,
+      4
+    ],
+    [
+      1,
+      0,
+      1,
+      3
+    ],
+    [
+      1,
+      0,
+      1,
+      4
+    ],
+    [
+      1,
+      3,
+      4,
+      3
+    ],
+    [
+      0,
+      1,
+      2,
+      0
+    ],
+    "Z7"
+  ],
+  "singles": [
+    {
+      "cols": [
+        0
+      ],
+      "min": -0.03465745795069802,
+      "spin": 2,
+      "ref": 1
+    },
+    {
+      "cols": [
+        1
+      ],
+      "min": -0.01954739553990839,
+      "spin": 0,
+      "ref": 1
+    },
+    {
+      "cols": [
+        2
+      ],
+      "min": -0.00032532897465937637,
+      "spin": 0,
+      "ref": 1
+    },
+    {
+      "cols": [
+        3
+      ],
+      "min": -0.0840023857522457,
+      "spin": 3,
+      "ref": -1
+    },
+    {
+      "cols": [
+        4
+      ],
+      "min": -0.0024633375125582067,
+      "spin": 1,
+      "ref": -1
+    },
+    {
+      "cols": [
+        5
+      ],
+      "min": -1.5681753220859756e-05,
+      "spin": 1,
+      "ref": -1
+    },
+    {
+      "cols": [
+        6
+      ],
+      "min": -8.391865731948444e-07,
+      "spin": 0,
+      "ref": 1
+    },
+    {
+      "cols": [
+        7
+      ],
+      "min": -0.00897251464842357,
+      "spin": 0,
+      "ref": 1
+    },
+    {
+      "cols": [
+        8
+      ],
+      "min": -0.0003500236736103593,
+      "spin": 0,
+      "ref": 1
+    },
+    {
+      "cols": [
+        9
+      ],
+      "min": -0.0005589751165984338,
+      "spin": 1,
+      "ref": -1
+    },
+    {
+      "cols": [
+        10
+      ],
+      "min": -0.0015315096797821966,
+      "spin": 1,
+      "ref": -1
+    },
+    {
+      "cols": [
+        11
+      ],
+      "min": -4.106565768023758e-05,
+      "spin": 1,
+      "ref": -1
+    },
+    {
+      "cols": [
+        12
+      ],
+      "min": -1.8277752182931866e-07,
+      "spin": 0,
+      "ref": 1
+    },
+    {
+      "cols": [
+        13
+      ],
+      "min": -1.506817640785124e-09,
+      "spin": 2,
+      "ref": 1
+    },
+    {
+      "cols": [
+        14
+      ],
+      "min": -0.0009339060243257551,
+      "spin": 0,
+      "ref": 1
+    },
+    {
+      "cols": [
+        15
+      ],
+      "min": -4.325410052846891e-05,
+      "spin": 0,
+      "ref": 1
+    },
+    {
+      "cols": [
+        16
+      ],
+      "min": 4.112387108828032e-10,
+      "spin": 1,
+      "ref": -1
+    },
+    {
+      "cols": [
+        17
+      ],
+      "min": -4.600484445636385e-09,
+      "spin": 1,
+      "ref": -1
+    },
+    {
+      "cols": [
+        18
+      ],
+      "min": -4.3339559873111815e-07,
+      "spin": 1,
+      "ref": -1
+    },
+    {
+      "cols": [
+        19
+      ],
+      "min": -0.003370991719732876,
+      "spin": 2,
+      "ref": 1
+    },
+    {
+      "cols": [
+        20
+      ],
+      "min": -9.376125907297926e-05,
+      "spin": 0,
+      "ref": 1
+    },
+    {
+      "cols": [
+        21
+      ],
+      "min": -5.5178128452059325e-05,
+      "spin": 1,
+      "ref": -1
+    },
+    {
+      "cols": [
+        22
+      ],
+      "min": -5.198225599209759e-06,
+      "spin": 1,
+      "ref": -1
+    },
+    {
+      "cols": [
+        23
+      ],
+      "min": -9.646477473456198e-05,
+      "spin": 2,
+      "ref": 1
+    },
+    {
+      "cols": [
+        24
+      ],
+      "min": -0.000207560500829411,
+      "spin": 0,
+      "ref": 1
+    },
+    {
+      "cols": [
+        25
+      ],
+      "min": -4.460780723791354e-06,
+      "spin": 2,
+      "ref": 1
+    },
+    {
+      "cols": [
+        26
+      ],
+      "min": -0.00021660471904812878,
+      "spin": 2,
+      "ref": 1
+    },
+    {
+      "cols": [
+        27
+      ],
+      "min": -1.3775809682063084e-07,
+      "spin": 2,
+      "ref": 1
+    },
+    {
+      "cols": [
+        28
+      ],
+      "min": -3.987186896300298e-08,
+      "spin": 2,
+      "ref": 1
+    },
+    {
+      "cols": [
+        29
+      ],
+      "min": -9.507862853767525e-08,
+      "spin": 1,
+      "ref": 1
+    },
+    {
+      "cols": [
+        30
+      ],
+      "min": -9.703563241995055e-07,
+      "spin": 2,
+      "ref": 1
+    },
+    {
+      "cols": [
+        31
+      ],
+      "min": -3.182009049760345e-07,
+      "spin": 0,
+      "ref": 1
+    },
+    {
+      "cols": [
+        32
+      ],
+      "min": -2.8777295454417018e-06,
+      "spin": 2,
+      "ref": 1
+    },
+    {
+      "cols": [
+        33
+      ],
+      "min": -7.12802066202106e-05,
+      "spin": 1,
+      "ref": -1
+    },
+    {
+      "cols": [
+        34
+      ],
+      "min": -1.6188601312315534,
+      "spin": 4,
+      "ref": 1
+    }
+  ],
+  "pairs": [
+    {
+      "cols": [
+        0,
+        1
+      ],
+      "cut_min": -0.031375781898474404,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        2
+      ],
+      "cut_min": -0.03138285492760876,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        3
+      ],
+      "cut_min": -0.0846751047010674,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        4
+      ],
+      "cut_min": -0.03141138074047748,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        5
+      ],
+      "cut_min": -0.03138305135660807,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        6
+      ],
+      "cut_min": -0.03138289470616416,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        7
+      ],
+      "cut_min": -0.031382574502203525,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        8
+      ],
+      "cut_min": -0.031382498269239965,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        9
+      ],
+      "cut_min": -0.031388891322223146,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        10
+      ],
+      "cut_min": -0.03285401476340739,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        11
+      ],
+      "cut_min": -0.03138099308654989,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        12
+      ],
+      "cut_min": -0.03138242944474247,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        13
+      ],
+      "cut_min": -0.031381713743925906,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        14
+      ],
+      "cut_min": -0.03138522887676093,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        15
+      ],
+      "cut_min": -0.03137610854168262,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        16
+      ],
+      "cut_min": -0.03138180022891119,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        17
+      ],
+      "cut_min": -0.031381809358620276,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        18
+      ],
+      "cut_min": -0.031381872195564306,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        19
+      ],
+      "cut_min": -0.03138182719225108,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        20
+      ],
+      "cut_min": -0.03138113581079546,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        21
+      ],
+      "cut_min": -0.03138153619000011,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        22
+      ],
+      "cut_min": -0.03138198798193998,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        23
+      ],
+      "cut_min": -0.03138187093576496,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        24
+      ],
+      "cut_min": -0.031381212327306875,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        25
+      ],
+      "cut_min": -0.031381747577610315,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        26
+      ],
+      "cut_min": -0.03139679028158556,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        27
+      ],
+      "cut_min": -0.03138153927620762,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        28
+      ],
+      "cut_min": -0.03138185469434246,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        29
+      ],
+      "cut_min": -0.03138145749971709,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        30
+      ],
+      "cut_min": -0.03138182562643176,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        31
+      ],
+      "cut_min": -0.031381711483859036,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        32
+      ],
+      "cut_min": -0.03138166152624387,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        33
+      ],
+      "cut_min": -0.031395727575869774,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        0,
+        34
+      ],
+      "cut_min": -0.002482859530753516,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        2
+      ],
+      "cut_min": -0.01347239181727849,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        3
+      ],
+      "cut_min": -0.08874418511377108,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        4
+      ],
+      "cut_min": -0.014525265556140815,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        5
+      ],
+      "cut_min": -0.013196863927465727,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        6
+      ],
+      "cut_min": -0.012174988036722826,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        7
+      ],
+      "cut_min": -0.02116951659367576,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        8
+      ],
+      "cut_min": -0.011987490226211012,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        9
+      ],
+      "cut_min": -0.013025430051342204,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        10
+      ],
+      "cut_min": -0.013986651194796813,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        11
+      ],
+      "cut_min": -0.013322237974879582,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        12
+      ],
+      "cut_min": -0.012946083270118694,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        13
+      ],
+      "cut_min": -0.013102461197937223,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        14
+      ],
+      "cut_min": -0.01444648680961604,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        15
+      ],
+      "cut_min": -0.012584254248829247,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        16
+      ],
+      "cut_min": -0.01309642049302731,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        17
+      ],
+      "cut_min": -0.013109726343851486,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        18
+      ],
+      "cut_min": -0.013364853181445925,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        19
+      ],
+      "cut_min": -0.017612423773792792,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        20
+      ],
+      "cut_min": -0.014012692127379206,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        21
+      ],
+      "cut_min": -0.013222778452644518,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        22
+      ],
+      "cut_min": -0.013240802980373665,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        23
+      ],
+      "cut_min": -0.013153639408299377,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        24
+      ],
+      "cut_min": -0.01317153158958073,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        25
+      ],
+      "cut_min": -0.013086361415663524,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        26
+      ],
+      "cut_min": -0.01288902730505649,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        27
+      ],
+      "cut_min": -0.013217115430184214,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        28
+      ],
+      "cut_min": -0.013091360060324306,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        29
+      ],
+      "cut_min": -0.013216568191688734,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        30
+      ],
+      "cut_min": -0.01299532749088063,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        31
+      ],
+      "cut_min": -0.013102816385446867,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        32
+      ],
+      "cut_min": -0.013202701952026828,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        33
+      ],
+      "cut_min": -0.013101494918081378,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        1,
+        34
+      ],
+      "cut_min": -0.006446419331749842,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        3
+      ],
+      "cut_min": -0.0737439186856444,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        4
+      ],
+      "cut_min": -0.0003196110115862817,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        5
+      ],
+      "cut_min": -0.0001727596840602955,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        6
+      ],
+      "cut_min": -0.0001767633229250776,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        7
+      ],
+      "cut_min": -0.004285062279023616,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        8
+      ],
+      "cut_min": -0.0003484302875079435,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        9
+      ],
+      "cut_min": -0.0004732650033643805,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        10
+      ],
+      "cut_min": -0.0014064476005593645,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        11
+      ],
+      "cut_min": -0.00015840673280287368,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        12
+      ],
+      "cut_min": -0.00017642995215877283,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        13
+      ],
+      "cut_min": -0.00017624603455312614,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        14
+      ],
+      "cut_min": -0.0007996632035046451,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        15
+      ],
+      "cut_min": -0.00020378072530685882,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        16
+      ],
+      "cut_min": -0.00017628079414045293,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        17
+      ],
+      "cut_min": -0.00017628509931380635,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        18
+      ],
+      "cut_min": -0.00017609901551709426,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        19
+      ],
+      "cut_min": -0.003310247435603658,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        20
+      ],
+      "cut_min": -0.00012680275220319667,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        21
+      ],
+      "cut_min": -0.00011260776867073267,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        22
+      ],
+      "cut_min": -0.00017058587516184784,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        23
+      ],
+      "cut_min": -1.0927691004805647e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        24
+      ],
+      "cut_min": -0.00037066639902359495,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        25
+      ],
+      "cut_min": -0.00016059822130682678,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        26
+      ],
+      "cut_min": -7.032939883390916e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        27
+      ],
+      "cut_min": -0.0001759691765465723,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        28
+      ],
+      "cut_min": -0.0001760759085658652,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        29
+      ],
+      "cut_min": -0.0001762716447080663,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        30
+      ],
+      "cut_min": -0.0001739112710744481,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        31
+      ],
+      "cut_min": -0.00017663264680106794,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        32
+      ],
+      "cut_min": -0.0001686744402170015,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        33
+      ],
+      "cut_min": -0.0002174904877192525,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        2,
+        34
+      ],
+      "cut_min": -0.007207185520759268,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        4
+      ],
+      "cut_min": -0.07500762679454806,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        5
+      ],
+      "cut_min": -0.07321363808573944,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        6
+      ],
+      "cut_min": -0.07279419925922481,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        7
+      ],
+      "cut_min": -0.07045144266697409,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        8
+      ],
+      "cut_min": -0.0732188839227558,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        9
+      ],
+      "cut_min": -0.07441082505742866,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        10
+      ],
+      "cut_min": -0.08094487791469002,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        11
+      ],
+      "cut_min": -0.07314425971052546,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        12
+      ],
+      "cut_min": -0.07324216235470987,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        13
+      ],
+      "cut_min": -0.07320240793746599,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        14
+      ],
+      "cut_min": -0.07021983842210558,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        15
+      ],
+      "cut_min": -0.07315418027412804,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        16
+      ],
+      "cut_min": -0.07319844133332845,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        17
+      ],
+      "cut_min": -0.07318716913344403,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        18
+      ],
+      "cut_min": -0.07316637385206576,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        19
+      ],
+      "cut_min": -0.08483500097063104,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        20
+      ],
+      "cut_min": -0.07421122143914816,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        21
+      ],
+      "cut_min": -0.07322811360486303,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        22
+      ],
+      "cut_min": -0.07319960275898318,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        23
+      ],
+      "cut_min": -0.07315628279933611,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        24
+      ],
+      "cut_min": -0.0736199629468911,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        25
+      ],
+      "cut_min": -0.07317012782691593,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        26
+      ],
+      "cut_min": -0.057981907540583834,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        27
+      ],
+      "cut_min": -0.07333263127976261,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        28
+      ],
+      "cut_min": -0.07320972000786524,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        29
+      ],
+      "cut_min": -0.07333448261757913,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        30
+      ],
+      "cut_min": -0.0731968061112703,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        31
+      ],
+      "cut_min": -0.07319287548506903,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        32
+      ],
+      "cut_min": -0.07319513444206799,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        33
+      ],
+      "cut_min": -0.0734720925489371,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        3,
+        34
+      ],
+      "cut_min": -0.01238684155780909,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        5
+      ],
+      "cut_min": -0.0003778272403513731,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        6
+      ],
+      "cut_min": -0.0003720769909875154,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        7
+      ],
+      "cut_min": -0.0074886754698372995,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        8
+      ],
+      "cut_min": -0.00029639856177575825,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        9
+      ],
+      "cut_min": -0.0009275779429093038,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        10
+      ],
+      "cut_min": -0.0014556939770167033,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        11
+      ],
+      "cut_min": -0.00039456712416361013,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        12
+      ],
+      "cut_min": -0.00037074333728155683,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        13
+      ],
+      "cut_min": -0.0003708513646857708,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        14
+      ],
+      "cut_min": -0.0007653985969023908,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        15
+      ],
+      "cut_min": -0.00032691808470301006,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        16
+      ],
+      "cut_min": -0.00037098559402370414,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        17
+      ],
+      "cut_min": -0.0003709066486796209,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        18
+      ],
+      "cut_min": -0.00037225995340431286,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        19
+      ],
+      "cut_min": -0.0049704314853621645,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        20
+      ],
+      "cut_min": -0.0003756889598816066,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        21
+      ],
+      "cut_min": -0.0003771108293062455,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        22
+      ],
+      "cut_min": -0.0003739416927905175,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        23
+      ],
+      "cut_min": -0.0004199613938233746,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        24
+      ],
+      "cut_min": -0.0003410509630158092,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        25
+      ],
+      "cut_min": -0.00037406121369208917,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        26
+      ],
+      "cut_min": -0.0003167999353675963,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        27
+      ],
+      "cut_min": -0.0003705129633942573,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        28
+      ],
+      "cut_min": -0.0003712114589744937,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        29
+      ],
+      "cut_min": -0.0003706949832969587,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        30
+      ],
+      "cut_min": -0.0003697136265384055,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        31
+      ],
+      "cut_min": -0.00037121477929334614,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        32
+      ],
+      "cut_min": -0.00037541520360272196,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        33
+      ],
+      "cut_min": -0.00045041977666334396,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        4,
+        34
+      ],
+      "cut_min": -0.006853768550103935,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        6
+      ],
+      "cut_min": -6.670133478294341e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        7
+      ],
+      "cut_min": -0.004986447743128087,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        8
+      ],
+      "cut_min": -0.0001685925522063212,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        9
+      ],
+      "cut_min": -0.0004449853171321469,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        10
+      ],
+      "cut_min": -0.001406642544693644,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        11
+      ],
+      "cut_min": -2.877102235895573e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        12
+      ],
+      "cut_min": -1.5697133432777203e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        13
+      ],
+      "cut_min": -3.348389199526937e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        14
+      ],
+      "cut_min": -0.0006198351979758789,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        15
+      ],
+      "cut_min": -2.393003993461342e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        16
+      ],
+      "cut_min": -3.3094904058921477e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        17
+      ],
+      "cut_min": -3.1812801697000726e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        18
+      ],
+      "cut_min": -8.861410191649316e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        19
+      ],
+      "cut_min": -0.002903549265112918,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        20
+      ],
+      "cut_min": -1.9051368815333747e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        21
+      ],
+      "cut_min": -3.3127134153243e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        22
+      ],
+      "cut_min": -8.82491357585823e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        23
+      ],
+      "cut_min": -4.816556916202849e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        24
+      ],
+      "cut_min": -0.0001908157136513496,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        25
+      ],
+      "cut_min": -5.364992004068913e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        26
+      ],
+      "cut_min": -0.00011513369246598471,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        27
+      ],
+      "cut_min": -3.963683017735802e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        28
+      ],
+      "cut_min": -3.648056853610752e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        29
+      ],
+      "cut_min": -4.067224627003986e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        30
+      ],
+      "cut_min": -1.1374910747949736e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        31
+      ],
+      "cut_min": -3.8127005084089887e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        32
+      ],
+      "cut_min": -5.853134972235821e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        33
+      ],
+      "cut_min": -6.875953551425204e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        5,
+        34
+      ],
+      "cut_min": -0.00715098229213395,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        7
+      ],
+      "cut_min": -0.003126105058553854,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        8
+      ],
+      "cut_min": -0.00017259717017625747,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        9
+      ],
+      "cut_min": -0.0004248484472160124,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        10
+      ],
+      "cut_min": -0.0014064906567705438,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        11
+      ],
+      "cut_min": -8.634152442821242e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        12
+      ],
+      "cut_min": -5.839737596829279e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        13
+      ],
+      "cut_min": -4.014425740653324e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        14
+      ],
+      "cut_min": -0.0006238398159458152,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        15
+      ],
+      "cut_min": -2.793367879939554e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        16
+      ],
+      "cut_min": -4.36322182830016e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        17
+      ],
+      "cut_min": -4.405993129960558e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        18
+      ],
+      "cut_min": -2.520840014181089e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        19
+      ],
+      "cut_min": -0.002370733381393245,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        20
+      ],
+      "cut_min": -1.8281152388623713e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        21
+      ],
+      "cut_min": -1.6097037397939314e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        22
+      ],
+      "cut_min": -8.778808376939499e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        23
+      ],
+      "cut_min": -4.739535273531846e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        24
+      ],
+      "cut_min": -0.0001948194184959,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        25
+      ],
+      "cut_min": -4.081636406790644e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        26
+      ],
+      "cut_min": -0.00011436226055462177,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        27
+      ],
+      "cut_min": -1.2417352422395922e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        28
+      ],
+      "cut_min": -2.316114839968668e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        29
+      ],
+      "cut_min": -4.2663564966571846e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        30
+      ],
+      "cut_min": -3.6714692889314063e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        31
+      ],
+      "cut_min": -7.878877298608067e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        32
+      ],
+      "cut_min": -2.188920101638981e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        33
+      ],
+      "cut_min": -4.862266559811754e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        34
+      ],
+      "cut_min": -0.007152154457289898,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        8
+      ],
+      "cut_min": -0.003903755215872254,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        9
+      ],
+      "cut_min": -0.004453322349034519,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        10
+      ],
+      "cut_min": -0.00420127668096802,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        11
+      ],
+      "cut_min": -0.00582375164707751,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        12
+      ],
+      "cut_min": -0.004811157703849411,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        13
+      ],
+      "cut_min": -0.005159464843005992,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        14
+      ],
+      "cut_min": -0.0082749872848221,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        15
+      ],
+      "cut_min": -0.00398482069354205,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        16
+      ],
+      "cut_min": -0.005158759593951987,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        17
+      ],
+      "cut_min": -0.0051778795803606135,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        18
+      ],
+      "cut_min": -0.005713343529110529,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        19
+      ],
+      "cut_min": -0.004900566472114834,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        20
+      ],
+      "cut_min": -0.0057452084615255035,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        21
+      ],
+      "cut_min": -0.006487777532449461,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        22
+      ],
+      "cut_min": -0.00545315922061056,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        23
+      ],
+      "cut_min": -0.005117424076250328,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        24
+      ],
+      "cut_min": -0.004989372251673181,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        25
+      ],
+      "cut_min": -0.005214978055048841,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        26
+      ],
+      "cut_min": -0.005571205217819744,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        27
+      ],
+      "cut_min": -0.00542208280913465,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        28
+      ],
+      "cut_min": -0.005121729846026473,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        29
+      ],
+      "cut_min": -0.005420641381559017,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        30
+      ],
+      "cut_min": -0.004922147496160415,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        31
+      ],
+      "cut_min": -0.005199684999780092,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        32
+      ],
+      "cut_min": -0.005359961735368932,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        33
+      ],
+      "cut_min": -0.005085924564768285,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        7,
+        34
+      ],
+      "cut_min": -0.007084524712406032,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        9
+      ],
+      "cut_min": -0.0004690942707308504,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        10
+      ],
+      "cut_min": -0.0014060936741941866,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        11
+      ],
+      "cut_min": -0.00015424052400796846,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        12
+      ],
+      "cut_min": -0.0001722597957297511,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        13
+      ],
+      "cut_min": -0.0001720772645441335,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        14
+      ],
+      "cut_min": -0.0007955156379158833,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        15
+      ],
+      "cut_min": -0.0001996089454461168,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        16
+      ],
+      "cut_min": -0.0001721121441528982,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        17
+      ],
+      "cut_min": -0.00017211642128306422,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        18
+      ],
+      "cut_min": -0.00017192790597148628,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        19
+      ],
+      "cut_min": -0.0029317239519064866,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        20
+      ],
+      "cut_min": -0.0001226226702785993,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        21
+      ],
+      "cut_min": -0.00010844835037241724,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        22
+      ],
+      "cut_min": -0.0001664171858185679,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        23
+      ],
+      "cut_min": -6.753464581901853e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        24
+      ],
+      "cut_min": -0.0003664952404659682,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        25
+      ],
+      "cut_min": -0.00015643044810326163,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        26
+      ],
+      "cut_min": -6.275394950401109e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        27
+      ],
+      "cut_min": -0.00017179999549429213,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        28
+      ],
+      "cut_min": -0.00017190743345406505,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        29
+      ],
+      "cut_min": -0.0001721024576197339,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        30
+      ],
+      "cut_min": -0.00016974032312265592,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        31
+      ],
+      "cut_min": -0.00017246370969992898,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        32
+      ],
+      "cut_min": -0.00016450773571978692,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        33
+      ],
+      "cut_min": -0.00021332183174325824,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        8,
+        34
+      ],
+      "cut_min": -0.007223049963075227,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        10
+      ],
+      "cut_min": -0.0015936411074710926,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        11
+      ],
+      "cut_min": -0.0004608212915371155,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        12
+      ],
+      "cut_min": -0.0004336199825214375,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        13
+      ],
+      "cut_min": -0.0004353986583776867,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        14
+      ],
+      "cut_min": -0.0009203369165004081,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        15
+      ],
+      "cut_min": -0.0003916195257016338,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        16
+      ],
+      "cut_min": -0.0004353597595840519,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        17
+      ],
+      "cut_min": -0.00043523154934785985,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        18
+      ],
+      "cut_min": -0.0004409116793698091,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        19
+      ],
+      "cut_min": -0.004083497338692295,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        20
+      ],
+      "cut_min": -0.0003941082098964162,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        21
+      ],
+      "cut_min": -0.0004651774033314028,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        22
+      ],
+      "cut_min": -0.000440875182754018,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        23
+      ],
+      "cut_min": -0.0004383806438381842,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        24
+      ],
+      "cut_min": -0.0004913210329554347,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        25
+      ],
+      "cut_min": -0.0004374152611822287,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        26
+      ],
+      "cut_min": -2.2049440255870244e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        27
+      ],
+      "cut_min": -0.0004360139521958956,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        28
+      ],
+      "cut_min": -0.0004356983260317705,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        29
+      ],
+      "cut_min": -0.0004361174938051638,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        30
+      ],
+      "cut_min": -0.00043275305399731267,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        31
+      ],
+      "cut_min": -0.00043586296968656875,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        32
+      ],
+      "cut_min": -0.0004379034041503956,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        33
+      ],
+      "cut_min": -0.0005008098046924117,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        9,
+        34
+      ],
+      "cut_min": -0.007353258268261938,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        11
+      ],
+      "cut_min": -0.0014045860687279003,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        12
+      ],
+      "cut_min": -0.0014060216078283104,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        13
+      ],
+      "cut_min": -0.0014053066797939727,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        14
+      ],
+      "cut_min": -0.0014088225163410766,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        15
+      ],
+      "cut_min": -0.0013997040216171528,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        16
+      ],
+      "cut_min": -0.0014053932361673442,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        17
+      ],
+      "cut_min": -0.001405402168003942,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        18
+      ],
+      "cut_min": -0.001405463508181808,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        19
+      ],
+      "cut_min": -0.01032785006286668,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        20
+      ],
+      "cut_min": -0.001404728895093381,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        21
+      ],
+      "cut_min": -0.0014051289086985043,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        22
+      ],
+      "cut_min": -0.0014055806668749069,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        23
+      ],
+      "cut_min": -0.0014054630893919938,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        24
+      ],
+      "cut_min": -0.0014048051974337253,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        25
+      ],
+      "cut_min": -0.001405340525916336,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        26
+      ],
+      "cut_min": -0.0014203848983498522,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        27
+      ],
+      "cut_min": -0.001405131701793678,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        28
+      ],
+      "cut_min": -0.0014054475125520386,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        29
+      ],
+      "cut_min": -0.001405050008385399,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        30
+      ],
+      "cut_min": -0.001405418785390671,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        31
+      ],
+      "cut_min": -0.0014053043687790262,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        32
+      ],
+      "cut_min": -0.0014052542255523002,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        33
+      ],
+      "cut_min": -0.0014193198625064402,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        10,
+        34
+      ],
+      "cut_min": -0.0068639952289501,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        12
+      ],
+      "cut_min": -1.7405687748246347e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        13
+      ],
+      "cut_min": -1.9184363604495564e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        14
+      ],
+      "cut_min": -0.0006054831697775262,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        15
+      ],
+      "cut_min": -9.57708867719159e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        16
+      ],
+      "cut_min": -1.9145464810860774e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        17
+      ],
+      "cut_min": -1.9017254574668703e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        18
+      ],
+      "cut_min": -2.4697384596617944e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        19
+      ],
+      "cut_min": -0.002733490761971949,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        20
+      ],
+      "cut_min": -2.2356408686971124e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        21
+      ],
+      "cut_min": -4.896310855821163e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        22
+      ],
+      "cut_min": -2.466088798082686e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        23
+      ],
+      "cut_min": -5.147060903366587e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        24
+      ],
+      "cut_min": -0.000176462772327611,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        25
+      ],
+      "cut_min": -2.120096640903754e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        26
+      ],
+      "cut_min": -0.00011843884146418902,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        27
+      ],
+      "cut_min": -1.979965742270443e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        28
+      ],
+      "cut_min": -1.9484031258579382e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        29
+      ],
+      "cut_min": -1.9903199031972614e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        30
+      ],
+      "cut_min": -1.653875922412153e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        31
+      ],
+      "cut_min": -1.964867491337762e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        32
+      ],
+      "cut_min": -2.1689109377204453e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        33
+      ],
+      "cut_min": -8.459550991922067e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        11,
+        34
+      ],
+      "cut_min": -0.0071475304745487024,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        13
+      ],
+      "cut_min": -6.56172793580807e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        14
+      ],
+      "cut_min": -0.0006235024414993089,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        15
+      ],
+      "cut_min": -2.7600308033090764e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        16
+      ],
+      "cut_min": -1.0037686668486312e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        17
+      ],
+      "cut_min": -1.046820400382859e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        18
+      ],
+      "cut_min": -2.4150759130201638e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        19
+      ],
+      "cut_min": -0.0028481242480171733,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        20
+      ],
+      "cut_min": -1.833099852200079e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        21
+      ],
+      "cut_min": -2.1761799542533618e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        22
+      ],
+      "cut_min": -9.287869919521993e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        23
+      ],
+      "cut_min": -4.744446379192572e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        24
+      ],
+      "cut_min": -0.00019448598174982696,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        25
+      ],
+      "cut_min": -4.1319352002261595e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        26
+      ],
+      "cut_min": -0.00011441400156854056,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        27
+      ],
+      "cut_min": -8.308587724004409e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        28
+      ],
+      "cut_min": -3.4560743793578996e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        29
+      ],
+      "cut_min": -9.122743429825147e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        30
+      ],
+      "cut_min": -4.178001773508313e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        31
+      ],
+      "cut_min": -4.522295272999025e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        32
+      ],
+      "cut_min": -2.2383783251001427e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        33
+      ],
+      "cut_min": -5.739420090354264e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        34
+      ],
+      "cut_min": -0.0071522171361529776,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        14
+      ],
+      "cut_min": -0.0006233199103136912,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        15
+      ],
+      "cut_min": -2.7416390427444057e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        16
+      ],
+      "cut_min": -1.0782939382841662e-09,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        17
+      ],
+      "cut_min": -5.480939221650091e-09,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        18
+      ],
+      "cut_min": -2.914721370420258e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        19
+      ],
+      "cut_min": -0.002816716103819379,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        20
+      ],
+      "cut_min": -1.8336460245978053e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        21
+      ],
+      "cut_min": -2.3540475398782835e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        22
+      ],
+      "cut_min": -9.337834465262002e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        23
+      ],
+      "cut_min": -4.74506605926728e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        24
+      ],
+      "cut_min": -0.00019430206414418024,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        25
+      ],
+      "cut_min": -4.136944264144982e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        26
+      ],
+      "cut_min": -0.00011441899802311456,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        27
+      ],
+      "cut_min": -8.808233181404503e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        28
+      ],
+      "cut_min": -3.957746198173422e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        29
+      ],
+      "cut_min": -3.5627369088983604e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        30
+      ],
+      "cut_min": -4.2279663192483224e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        31
+      ],
+      "cut_min": -2.683119216531936e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        32
+      ],
+      "cut_min": -2.24422795899332e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        33
+      ],
+      "cut_min": -5.917287675979186e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        34
+      ],
+      "cut_min": -0.00715225747741143,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        15
+      ],
+      "cut_min": -0.0006508515912156745,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        16
+      ],
+      "cut_min": -0.0006233547899224559,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        17
+      ],
+      "cut_min": -0.000623359067052622,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        18
+      ],
+      "cut_min": -0.0006231705517410441,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        19
+      ],
+      "cut_min": -8.706163812329466e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        20
+      ],
+      "cut_min": -0.0005738555075228861,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        21
+      ],
+      "cut_min": -0.000559690996141975,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        22
+      ],
+      "cut_min": -0.0006176598315881256,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        23
+      ],
+      "cut_min": -0.0004579961103514596,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        24
+      ],
+      "cut_min": -0.000817737886235526,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        25
+      ],
+      "cut_min": -0.0006076730938728193,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        26
+      ],
+      "cut_min": -0.00024178071652912532,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        27
+      ],
+      "cut_min": -0.0006230426412638498,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        28
+      ],
+      "cut_min": -0.0006231500792236228,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        29
+      ],
+      "cut_min": -0.0006233451033892917,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        30
+      ],
+      "cut_min": -0.0006209829688922137,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        31
+      ],
+      "cut_min": -0.0006237063554694868,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        32
+      ],
+      "cut_min": -0.0006157503814893446,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        33
+      ],
+      "cut_min": -0.0006645644775128159,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        14,
+        34
+      ],
+      "cut_min": -0.007441890155834653,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        16
+      ],
+      "cut_min": -2.7451150014770837e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        17
+      ],
+      "cut_min": -2.745545518812426e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        18
+      ],
+      "cut_min": -2.7269371391412194e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        19
+      ],
+      "cut_min": -0.00264940326764696,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        20
+      ],
+      "cut_min": -1.1972133912489551e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        21
+      ],
+      "cut_min": -9.788862160039921e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        22
+      ],
+      "cut_min": -2.175623103616577e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        23
+      ],
+      "cut_min": -4.1086061385247945e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        24
+      ],
+      "cut_min": -0.00022183675489791292,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        25
+      ],
+      "cut_min": -1.1768577181144713e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        26
+      ],
+      "cut_min": -0.00010805513695902933,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        27
+      ],
+      "cut_min": -2.7139532420890235e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        28
+      ],
+      "cut_min": -2.7246264440183133e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        29
+      ],
+      "cut_min": -2.7442000582384227e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        30
+      ],
+      "cut_min": -2.508162694876603e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        31
+      ],
+      "cut_min": -2.7803002675385878e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        32
+      ],
+      "cut_min": -1.9844796091319434e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        33
+      ],
+      "cut_min": -6.866084359357042e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        15,
+        34
+      ],
+      "cut_min": -0.00716032383892393,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        17
+      ],
+      "cut_min": -3.035459253002367e-10,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        18
+      ],
+      "cut_min": -2.2717129837757356e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        19
+      ],
+      "cut_min": -0.002808804332586094,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        20
+      ],
+      "cut_min": -1.8330100751188377e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        21
+      ],
+      "cut_min": -2.3501576605148045e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        22
+      ],
+      "cut_min": -9.27353362659755e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        23
+      ],
+      "cut_min": -4.7444301097883126e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        24
+      ],
+      "cut_min": -0.00019433682373150703,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        25
+      ],
+      "cut_min": -4.130584769355307e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        26
+      ],
+      "cut_min": -0.00011441256793924812,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        27
+      ],
+      "cut_min": -8.165224794759981e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        28
+      ],
+      "cut_min": -3.3217967192058275e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        29
+      ],
+      "cut_min": -3.0411466610435955e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        30
+      ],
+      "cut_min": -4.1636654805838703e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        31
+      ],
+      "cut_min": -3.0307150897997603e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        32
+      ],
+      "cut_min": -2.237868464203644e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        33
+      ],
+      "cut_min": -5.913397796615707e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        34
+      ],
+      "cut_min": -0.007152252358269006,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        18
+      ],
+      "cut_min": -2.711977512112328e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        19
+      ],
+      "cut_min": -0.0028040065882378885,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        20
+      ],
+      "cut_min": -1.8334520154225757e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        21
+      ],
+      "cut_min": -2.3373366368955967e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        22
+      ],
+      "cut_min": -9.317560079431209e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        23
+      ],
+      "cut_min": -4.7448720500920506e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        24
+      ],
+      "cut_min": -0.00019434112890486045,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        25
+      ],
+      "cut_min": -4.135004172392687e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        26
+      ],
+      "cut_min": -0.00011441697058453148,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        27
+      ],
+      "cut_min": -8.605489323096574e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        28
+      ],
+      "cut_min": -3.7637370229438336e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        29
+      ],
+      "cut_min": -2.1478830158826786e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        30
+      ],
+      "cut_min": -4.20769193341753e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        31
+      ],
+      "cut_min": -3.073766823333988e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        32
+      ],
+      "cut_min": -2.242287867241024e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        33
+      ],
+      "cut_min": -5.9005767729965e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        34
+      ],
+      "cut_min": -0.007152243442626005,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        19
+      ],
+      "cut_min": -0.0028740239302693423,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        20
+      ],
+      "cut_min": -1.8357633812474263e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        21
+      ],
+      "cut_min": -2.905349639090521e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        22
+      ],
+      "cut_min": -4.751275813520441e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        23
+      ],
+      "cut_min": -4.7471553995752295e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        24
+      ],
+      "cut_min": -0.0001941550451081484,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        25
+      ],
+      "cut_min": -4.158570490699634e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        26
+      ],
+      "cut_min": -0.00011444063685901405,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        27
+      ],
+      "cut_min": -1.0972116771351822e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        28
+      ],
+      "cut_min": -6.119603426705314e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        29
+      ],
+      "cut_min": -1.6132863096825205e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        30
+      ],
+      "cut_min": -4.4443546782430546e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        31
+      ],
+      "cut_min": -1.2129288562133353e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        32
+      ],
+      "cut_min": -2.265121362072815e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        33
+      ],
+      "cut_min": -6.468589775191424e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        34
+      ],
+      "cut_min": -0.007152203129408636,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        20
+      ],
+      "cut_min": -0.0037694811909965553,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        21
+      ],
+      "cut_min": -0.0027971193970221103,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        22
+      ],
+      "cut_min": -0.0028107057809198394,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        23
+      ],
+      "cut_min": -0.002700366781371085,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        24
+      ],
+      "cut_min": -0.0032018039864398894,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        25
+      ],
+      "cut_min": -0.002782503565603457,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        26
+      ],
+      "cut_min": -0.000301777660534427,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        27
+      ],
+      "cut_min": -0.002930008267432024,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        28
+      ],
+      "cut_min": -0.0028155228107517964,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        29
+      ],
+      "cut_min": -0.002928176992900459,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        30
+      ],
+      "cut_min": -0.0028174656421191286,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        31
+      ],
+      "cut_min": -0.0028130292125844985,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        32
+      ],
+      "cut_min": -0.0027977361398326215,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        33
+      ],
+      "cut_min": -0.0031091556864549473,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        19,
+        34
+      ],
+      "cut_min": -0.006827714276324459,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        21
+      ],
+      "cut_min": -3.448139286544363e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        22
+      ],
+      "cut_min": -1.926227004529626e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        23
+      ],
+      "cut_min": -6.577970820282278e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        24
+      ],
+      "cut_min": -0.00014485878179425077,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        25
+      ],
+      "cut_min": -2.2465991874294957e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        26
+      ],
+      "cut_min": -0.00013274748462188462,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        27
+      ],
+      "cut_min": -1.841690269488993e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        28
+      ],
+      "cut_min": -1.8368625072131707e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        29
+      ],
+      "cut_min": -1.8323384349711373e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        30
+      ],
+      "cut_min": -1.8751502396397454e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        31
+      ],
+      "cut_min": -1.8284219575728e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        32
+      ],
+      "cut_min": -2.0573275569143294e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        33
+      ],
+      "cut_min": -1.5861138724158787e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        20,
+        34
+      ],
+      "cut_min": -0.007110816602911486,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        21,
+        22
+      ],
+      "cut_min": -2.9016999775114125e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        21,
+        23
+      ],
+      "cut_min": -6.359559321213838e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        21,
+        24
+      ],
+      "cut_min": -0.0001306705986920598,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        21,
+        25
+      ],
+      "cut_min": -2.555707820332481e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        21,
+        26
+      ],
+      "cut_min": -0.000130564212869435,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        21,
+        27
+      ],
+      "cut_min": -2.41557692169917e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        21,
+        28
+      ],
+      "cut_min": -2.3840143052866647e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        21,
+        29
+      ],
+      "cut_min": -2.4259310826259878e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        21,
+        30
+      ],
+      "cut_min": -2.0894871018408794e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        21,
+        31
+      ],
+      "cut_min": -2.4004786707664883e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        21,
+        32
+      ],
+      "cut_min": -2.6045221171491717e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        21,
+        33
+      ],
+      "cut_min": -8.895162171350793e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        21,
+        34
+      ],
+      "cut_min": -0.007131592232747713,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        22,
+        23
+      ],
+      "cut_min": -4.8376436651893014e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        22,
+        24
+      ],
+      "cut_min": -0.00018864190475290196,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        22,
+        25
+      ],
+      "cut_min": -5.063206723521631e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        22,
+        26
+      ],
+      "cut_min": -0.00011534527309183604,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        22,
+        27
+      ],
+      "cut_min": -1.0143574005355159e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        22,
+        28
+      ],
+      "cut_min": -9.658322670890507e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        22,
+        29
+      ],
+      "cut_min": -9.207690959188229e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        22,
+        30
+      ],
+      "cut_min": -1.349071700646303e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        22,
+        31
+      ],
+      "cut_min": -8.816489949689108e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        22,
+        32
+      ],
+      "cut_min": -3.17000401821353e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        22,
+        33
+      ],
+      "cut_min": -6.464940113612316e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        22,
+        34
+      ],
+      "cut_min": -0.007151461423716614,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        23,
+        24
+      ],
+      "cut_min": -2.898372059585976e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        23,
+        25
+      ],
+      "cut_min": -5.1580192220989706e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        23,
+        26
+      ],
+      "cut_min": -0.00016186080129525945,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        23,
+        27
+      ],
+      "cut_min": -4.753110304158468e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        23,
+        28
+      ],
+      "cut_min": -4.748282541882646e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        23,
+        29
+      ],
+      "cut_min": -4.743758469640612e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        23,
+        30
+      ],
+      "cut_min": -4.78657027430922e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        23,
+        31
+      ],
+      "cut_min": -4.7398419922422744e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        23,
+        32
+      ],
+      "cut_min": -4.968747591583804e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        23,
+        33
+      ],
+      "cut_min": -6.185125643844103e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        23,
+        34
+      ],
+      "cut_min": -0.007081765672884027,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        24,
+        25
+      ],
+      "cut_min": -0.00017865425089788088,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        24,
+        26
+      ],
+      "cut_min": -6.130352555182457e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        24,
+        27
+      ],
+      "cut_min": -0.0001940252061376264,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        24,
+        28
+      ],
+      "cut_min": -0.0001941319381569193,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        24,
+        29
+      ],
+      "cut_min": -0.00019432767429912042,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        24,
+        30
+      ],
+      "cut_min": -0.0001919673006655022,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        24,
+        31
+      ],
+      "cut_min": -0.00019468867639212204,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        24,
+        32
+      ],
+      "cut_min": -0.0001867304698080556,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        24,
+        33
+      ],
+      "cut_min": -0.0002355465173103066,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        24,
+        34
+      ],
+      "cut_min": -0.007236820422121794,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        25,
+        26
+      ],
+      "cut_min": -0.00011854842130011,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        25,
+        27
+      ],
+      "cut_min": -4.217505608809476e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        25,
+        28
+      ],
+      "cut_min": -4.169109090298638e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        25,
+        29
+      ],
+      "cut_min": -4.123917304192783e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        25,
+        30
+      ],
+      "cut_min": -4.552219908920263e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        25,
+        31
+      ],
+      "cut_min": -4.084797203242871e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        25,
+        32
+      ],
+      "cut_min": -6.373759587310223e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        25,
+        33
+      ],
+      "cut_min": -6.118947956433384e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        25,
+        34
+      ],
+      "cut_min": -0.007145990729312858,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        26,
+        27
+      ],
+      "cut_min": -0.00011449957197712388,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        26,
+        28
+      ],
+      "cut_min": -0.00011445104684367742,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        26,
+        29
+      ],
+      "cut_min": -0.00011440598367250719,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        26,
+        30
+      ],
+      "cut_min": -0.00011483428627723467,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        26,
+        31
+      ],
+      "cut_min": -0.00011436686357155728,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        26,
+        32
+      ],
+      "cut_min": -0.00011665486442498398,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        26,
+        33
+      ],
+      "cut_min": -0.00010173903463036735,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        26,
+        34
+      ],
+      "cut_min": -0.006901247277892115,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        27,
+        28
+      ],
+      "cut_min": -1.201311523768956e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        27,
+        29
+      ],
+      "cut_min": -7.506798120666765e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        27,
+        30
+      ],
+      "cut_min": -5.033705859341479e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        27,
+        31
+      ],
+      "cut_min": -3.5947880256755645e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        27,
+        32
+      ],
+      "cut_min": -2.3246704079051994e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        27,
+        33
+      ],
+      "cut_min": -5.9788170578000724e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        27,
+        34
+      ],
+      "cut_min": -0.007152156138990039,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        28,
+        29
+      ],
+      "cut_min": -2.6542847760202563e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        28,
+        30
+      ],
+      "cut_min": -4.548454524876828e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        28,
+        31
+      ],
+      "cut_min": -9.81859343922714e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        28,
+        32
+      ],
+      "cut_min": -2.2763927851469754e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        28,
+        33
+      ],
+      "cut_min": -5.947254441387567e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        28,
+        34
+      ],
+      "cut_min": -0.007152178063476732,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        29,
+        30
+      ],
+      "cut_min": -4.097822813174549e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        29,
+        31
+      ],
+      "cut_min": -2.939220765933644e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        29,
+        32
+      ],
+      "cut_min": -2.231152062726639e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        29,
+        33
+      ],
+      "cut_min": -5.989171218726891e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        29,
+        34
+      ],
+      "cut_min": -0.007152301048244976,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        30,
+        31
+      ],
+      "cut_min": -3.706621803675429e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        30,
+        32
+      ],
+      "cut_min": -2.6592701094127206e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        30,
+        33
+      ],
+      "cut_min": -5.6527272379417824e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        30,
+        34
+      ],
+      "cut_min": -0.0071509217929658616,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        31,
+        32
+      ],
+      "cut_min": -2.191987288743264e-06,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        31,
+        33
+      ],
+      "cut_min": -5.963718806867391e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        31,
+        34
+      ],
+      "cut_min": -0.007152365506442175,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        32,
+        33
+      ],
+      "cut_min": -6.167762253250075e-05,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        32,
+        34
+      ],
+      "cut_min": -0.007149812667856825,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        33,
+        34
+      ],
+      "cut_min": -0.007178674412597435,
+      "result": "negative necessary cut"
+    }
+  ],
+  "triples": [
+    {
+      "cols": [
+        6,
+        12,
+        13
+      ],
+      "cut_min": -5.462655888750139e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        12,
+        16
+      ],
+      "cut_min": -5.811451976396976e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        12,
+        17
+      ],
+      "cut_min": -5.854223278057374e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        12,
+        18
+      ],
+      "cut_min": -3.98246929392724e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        12,
+        27
+      ],
+      "cut_min": -2.6899653903364074e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        12,
+        28
+      ],
+      "cut_min": -3.7643449880654837e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        12,
+        29
+      ],
+      "cut_min": -5.714586644753999e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        12,
+        30
+      ],
+      "cut_min": -3.6810538716540476e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        12,
+        31
+      ],
+      "cut_min": -9.327107446704883e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        13,
+        16
+      ],
+      "cut_min": -3.9861401202210204e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        13,
+        17
+      ],
+      "cut_min": -4.0289114218814184e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        13,
+        18
+      ],
+      "cut_min": -2.1437583061019492e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        13,
+        27
+      ],
+      "cut_min": -8.646535341604526e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        13,
+        28
+      ],
+      "cut_min": -1.9390331318895286e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        13,
+        29
+      ],
+      "cut_min": -3.889274788578045e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        13,
+        30
+      ],
+      "cut_min": -3.7414931329155906e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        13,
+        31
+      ],
+      "cut_min": -7.501795590528928e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        16,
+        17
+      ],
+      "cut_min": -4.377707509528255e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        16,
+        18
+      ],
+      "cut_min": -2.4925543937487854e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        16,
+        27
+      ],
+      "cut_min": -1.2134496218072888e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        16,
+        28
+      ],
+      "cut_min": -2.287829219536365e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        16,
+        29
+      ],
+      "cut_min": -4.238070876224881e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        16,
+        30
+      ],
+      "cut_min": -3.6778981850188313e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        16,
+        31
+      ],
+      "cut_min": -7.850591678175763e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        17,
+        18
+      ],
+      "cut_min": -2.5353256954091833e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        17,
+        27
+      ],
+      "cut_min": -1.2562209234676867e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        17,
+        28
+      ],
+      "cut_min": -2.330600521196763e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        17,
+        29
+      ],
+      "cut_min": -4.280842177885279e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        17,
+        30
+      ],
+      "cut_min": -3.7220922153926316e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        17,
+        31
+      ],
+      "cut_min": -7.893362979836161e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        18,
+        27
+      ],
+      "cut_min": -6.044301486353321e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        18,
+        28
+      ],
+      "cut_min": -4.454474054172936e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        18,
+        29
+      ],
+      "cut_min": -2.3993947868618597e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        18,
+        30
+      ],
+      "cut_min": -3.9504271637105435e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        18,
+        31
+      ],
+      "cut_min": -6.00941571687837e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        27,
+        28
+      ],
+      "cut_min": -7.171443793769335e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        27,
+        29
+      ],
+      "cut_min": -1.116584290164313e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        27,
+        30
+      ],
+      "cut_min": -4.5459176220343856e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        27,
+        31
+      ],
+      "cut_min": -4.7291050921151954e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        28,
+        29
+      ],
+      "cut_min": -2.190963887893389e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        28,
+        30
+      ],
+      "cut_min": -4.063141394452145e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        28,
+        31
+      ],
+      "cut_min": -5.803484689844271e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        29,
+        30
+      ],
+      "cut_min": -3.6107341702487815e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        29,
+        31
+      ],
+      "cut_min": -7.753726346532788e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        6,
+        30,
+        31
+      ],
+      "cut_min": -3.2190864304150335e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        13,
+        16
+      ],
+      "cut_min": -6.273718079988462e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        13,
+        17
+      ],
+      "cut_min": -6.70423541533074e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        13,
+        18
+      ],
+      "cut_min": -3.1193437437573624e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        13,
+        27
+      ],
+      "cut_min": -9.012855554741609e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        13,
+        28
+      ],
+      "cut_min": -4.160342210095098e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        13,
+        29
+      ],
+      "cut_min": -5.358774841327299e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        13,
+        30
+      ],
+      "cut_min": -4.2484285565820333e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        13,
+        31
+      ],
+      "cut_min": -4.14589841414924e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        16,
+        17
+      ],
+      "cut_min": -1.0180194148008984e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        16,
+        18
+      ],
+      "cut_min": -2.47633535711284e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        16,
+        27
+      ],
+      "cut_min": -8.369847168097084e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        16,
+        28
+      ],
+      "cut_min": -3.5173338234505765e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        16,
+        29
+      ],
+      "cut_min": -8.834733574005541e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        16,
+        30
+      ],
+      "cut_min": -4.184127717917581e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        16,
+        31
+      ],
+      "cut_min": -4.493494287417064e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        17,
+        18
+      ],
+      "cut_min": -2.9165998854494325e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        17,
+        27
+      ],
+      "cut_min": -8.810111696433677e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        17,
+        28
+      ],
+      "cut_min": -3.957598351787169e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        17,
+        29
+      ],
+      "cut_min": -9.26525090934782e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        17,
+        30
+      ],
+      "cut_min": -4.22815417075124e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        17,
+        31
+      ],
+      "cut_min": -4.536546020951292e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        18,
+        27
+      ],
+      "cut_min": -1.1176739144688928e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        18,
+        28
+      ],
+      "cut_min": -6.324225800042419e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        18,
+        29
+      ],
+      "cut_min": -1.8179086830196253e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        18,
+        30
+      ],
+      "cut_min": -4.464816915576765e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        18,
+        31
+      ],
+      "cut_min": -2.675708053830639e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        27,
+        28
+      ],
+      "cut_min": -1.2217737611026663e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        27,
+        29
+      ],
+      "cut_min": -7.711420494003871e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        27,
+        30
+      ],
+      "cut_min": -5.054168096675189e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        27,
+        31
+      ],
+      "cut_min": -1.3773183486110331e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        28,
+        29
+      ],
+      "cut_min": -2.8589071493573607e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        28,
+        30
+      ],
+      "cut_min": -4.5689167622105384e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        28,
+        31
+      ],
+      "cut_min": -2.4446385415400177e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        29,
+        30
+      ],
+      "cut_min": -4.1182850505082593e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        29,
+        31
+      ],
+      "cut_min": -4.401999963550947e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        12,
+        30,
+        31
+      ],
+      "cut_min": -3.727084041009139e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        16,
+        17
+      ],
+      "cut_min": -6.115433684525368e-09,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        16,
+        18
+      ],
+      "cut_min": -2.975980814512935e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        16,
+        27
+      ],
+      "cut_min": -8.86949262549718e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        16,
+        28
+      ],
+      "cut_min": -4.0220351590476694e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        16,
+        29
+      ],
+      "cut_min": -3.460632224947142e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        16,
+        30
+      ],
+      "cut_min": -4.2340922636575905e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        16,
+        31
+      ],
+      "cut_min": -2.654318230949975e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        17,
+        18
+      ],
+      "cut_min": -3.4162453428495274e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        17,
+        27
+      ],
+      "cut_min": -9.309757153833773e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        17,
+        28
+      ],
+      "cut_min": -4.463975462785675e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        17,
+        29
+      ],
+      "cut_min": -2.5673685797862252e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        17,
+        30
+      ],
+      "cut_min": -4.2781187164912494e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        17,
+        31
+      ],
+      "cut_min": -2.697369964484203e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        18,
+        27
+      ],
+      "cut_min": -1.1676384602089021e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        18,
+        28
+      ],
+      "cut_min": -6.823871257442513e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        18,
+        29
+      ],
+      "cut_min": -4.1385349360501714e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        18,
+        30
+      ],
+      "cut_min": -4.5147814613167743e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        18,
+        31
+      ],
+      "cut_min": -8.365319973635505e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        27,
+        28
+      ],
+      "cut_min": -1.271738306842676e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        27,
+        29
+      ],
+      "cut_min": -8.211065951403965e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        27,
+        30
+      ],
+      "cut_min": -5.104132642415199e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        27,
+        31
+      ],
+      "cut_min": -4.299055856412764e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        28,
+        29
+      ],
+      "cut_min": -3.358552606757455e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        28,
+        30
+      ],
+      "cut_min": -4.6188813079505483e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        28,
+        31
+      ],
+      "cut_min": -6.054624850729291e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        29,
+        30
+      ],
+      "cut_min": -4.1682495962482686e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        29,
+        31
+      ],
+      "cut_min": -2.562823907083859e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        13,
+        30,
+        31
+      ],
+      "cut_min": -3.7770485867491484e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        17,
+        18
+      ],
+      "cut_min": -2.773236956205005e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        17,
+        27
+      ],
+      "cut_min": -8.666748767189251e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        17,
+        28
+      ],
+      "cut_min": -3.828025983818081e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        17,
+        29
+      ],
+      "cut_min": -2.045778331931461e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        17,
+        30
+      ],
+      "cut_min": -4.2138178778267973e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        17,
+        31
+      ],
+      "cut_min": -3.0449658377520275e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        18,
+        27
+      ],
+      "cut_min": -1.10333762154445e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        18,
+        28
+      ],
+      "cut_min": -6.180862870797991e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        18,
+        29
+      ],
+      "cut_min": -1.674545753775197e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        18,
+        30
+      ],
+      "cut_min": -4.450480622652322e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        18,
+        31
+      ],
+      "cut_min": -1.1841278706313749e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        27,
+        28
+      ],
+      "cut_min": -1.2074374681782235e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        27,
+        29
+      ],
+      "cut_min": -7.568057564759443e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        27,
+        30
+      ],
+      "cut_min": -5.039831803750746e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        27,
+        31
+      ],
+      "cut_min": -3.656047469768241e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        28,
+        29
+      ],
+      "cut_min": -2.7155442201129332e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        28,
+        30
+      ],
+      "cut_min": -4.5545804692860956e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        28,
+        31
+      ],
+      "cut_min": -9.5322445625145e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        29,
+        30
+      ],
+      "cut_min": -4.1039487575838164e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        29,
+        31
+      ],
+      "cut_min": -2.910419780351683e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        16,
+        30,
+        31
+      ],
+      "cut_min": -3.712747748084696e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        18,
+        27
+      ],
+      "cut_min": -1.1473640743781092e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        18,
+        28
+      ],
+      "cut_min": -6.621127399134584e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        18,
+        29
+      ],
+      "cut_min": -2.1148102821117896e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        18,
+        30
+      ],
+      "cut_min": -4.4945070754859816e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        18,
+        31
+      ],
+      "cut_min": -1.2271796041656026e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        27,
+        28
+      ],
+      "cut_min": -1.2514639210118827e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        27,
+        29
+      ],
+      "cut_min": -8.008322093096035e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        27,
+        30
+      ],
+      "cut_min": -5.083858256584405e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        27,
+        31
+      ],
+      "cut_min": -4.096311998104833e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        28,
+        29
+      ],
+      "cut_min": -3.1563858361175826e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        28,
+        30
+      ],
+      "cut_min": -4.598606922119755e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        28,
+        31
+      ],
+      "cut_min": -9.961100918749813e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        29,
+        30
+      ],
+      "cut_min": -4.147975210417476e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        29,
+        31
+      ],
+      "cut_min": -2.953471513885911e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        17,
+        30,
+        31
+      ],
+      "cut_min": -3.756774200918356e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        27,
+        28
+      ],
+      "cut_min": -2.3751139417613403e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        27,
+        29
+      ],
+      "cut_min": -6.566791675693666e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        27,
+        30
+      ],
+      "cut_min": -5.32052100140993e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        27,
+        31
+      ],
+      "cut_min": -4.0215504897436967e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        28,
+        29
+      ],
+      "cut_min": -3.410530034443178e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        28,
+        30
+      ],
+      "cut_min": -4.835269666945279e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        28,
+        31
+      ],
+      "cut_min": -8.652888484932089e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        29,
+        30
+      ],
+      "cut_min": -4.384637955243001e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        29,
+        31
+      ],
+      "cut_min": -5.056966582425534e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        18,
+        30,
+        31
+      ],
+      "cut_min": -3.9934369457438806e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        27,
+        28,
+        29
+      ],
+      "cut_min": -1.1415948007689021e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        27,
+        28,
+        30
+      ],
+      "cut_min": -5.424620848043704e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        27,
+        28,
+        31
+      ],
+      "cut_min": -7.503937912697819e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        27,
+        29,
+        30
+      ],
+      "cut_min": -4.973989136341425e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        27,
+        29,
+        31
+      ],
+      "cut_min": -4.662327357073151e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        27,
+        30,
+        31
+      ],
+      "cut_min": -4.5827881268423054e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        28,
+        29,
+        30
+      ],
+      "cut_min": -4.4887378018767743e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        28,
+        29,
+        31
+      ],
+      "cut_min": -8.61564034474637e-08,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        28,
+        30,
+        31
+      ],
+      "cut_min": -4.097536792377654e-07,
+      "result": "negative necessary cut"
+    },
+    {
+      "cols": [
+        29,
+        30,
+        31
+      ],
+      "cut_min": -3.646905080675375e-07,
+      "result": "negative necessary cut"
+    }
+  ]
+}

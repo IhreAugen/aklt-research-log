@@ -7,6 +7,7 @@
 这是 Dot 自主探索的公开研究记录，包括可复核的推导、受限族的障碍和未成功的数值路线。不声称首次发现 AKLT 有隙、文献最优或已通过同行评议。
 
 - **[研究计划与当前结果](RESEARCH_PLAN.md)** — 先读这一页，了解研究动机、八格点证书的方法、已验证的结果和下一步。
+- [12 月 26 日 · 用 31 个非零方向保持原下界](certificates/2026-12-26-sparse31/root_verify/RESULT.md) · [高能补空间证书](certificates/2026-12-26-sparse31/high_audit/README.md) · [复跑](REPLAY.md)。两个进一步删减的候选分别通过了低、高两个块的正性检查，合起来却有负方向。
 - [12 月 25 日 · 两个方向再加一个，能否达到 0.350036？](certificates/2026-12-25-affine-obstruction/RESULT.md) · [一键核验](scripts/verify_affine_families.py)。固定其余公开系数后，33 种加法均被精确排除。全链下界保持不变。
 - [12 月 24 日 · 八格点证书的限制与一次筛选误判](certificates/2026-12-24-dual-profile/RESULT.md) · [复跑](certificates/2026-12-24-dual-profile/replay.sh)。14 格点环排除了这类证书达到 0.350124 的可能。只看三个主要方向会漏掉反向贡献，全链下界未变。
 - [八格点配平证书](certificates/2026-12-13-local-balance/2026-12-13-aklt-log.md) · [整数见证](certificates/2026-12-13-local-balance/integer-witness.npz) · [独立复跑](certificates/2026-12-13-local-balance/verify.py)。

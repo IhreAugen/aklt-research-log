@@ -1,0 +1,14 @@
+blocks [(0, -1, 36), (0, 1, 55), (1, -1, 124), (1, 1, 108), (2, -1, 132), (2, 1, 148), (3, -1, 124), (3, 1, 114), (4, -1, 72), (4, 1, 82), (5, -1, 40), (5, 1, 36), (6, -1, 12), (6, 1, 16), (7, -1, 4), (7, 1, 3), (8, 1, 1)]
+archived public primal [(5.141806310879393e-10, 1, -1), (6.57697889078805e-09, 2, 1), (1.6487537462254268e-08, 1, 1), (4.302095554965803e-08, 0, 1), (6.681574204120373e-05, 2, -1)]
+{'it': 0, 'cut_count': 264, 'displacement': 2.2187270000140202e-06, 'min_eig': -8.888830827765993e-09, 'spin': 1, 'reflection': -1}
+{'it': 1, 'cut_count': 340, 'displacement': 3.556571800000796e-05, 'min_eig': -8.25546436997367e-09, 'spin': 1, 'reflection': 1}
+{'it': 2, 'cut_count': 416, 'displacement': 4.175798600000724e-05, 'min_eig': -5.040775255415373e-09, 'spin': 1, 'reflection': 1}
+{'it': 3, 'cut_count': 492, 'displacement': 6.289765300002137e-05, 'min_eig': -1.6858916943188354e-09, 'spin': 1, 'reflection': -1}
+{'it': 4, 'cut_count': 568, 'displacement': 7.009174600000612e-05, 'min_eig': -1.602687135521144e-09, 'spin': 1, 'reflection': -1}
+{'it': 5, 'cut_count': 644, 'displacement': 8.032280600001052e-05, 'min_eig': -6.423680298633742e-10, 'spin': 1, 'reflection': 1}
+{'it': 6, 'cut_count': 720, 'displacement': 8.622512900000046e-05, 'min_eig': -3.6705970159649206e-10, 'spin': 1, 'reflection': 1}
+{'it': 7, 'cut_count': 796, 'displacement': 8.860068500002316e-05, 'min_eig': -1.1645729189662162e-09, 'spin': 1, 'reflection': 1}
+{'it': 8, 'cut_count': 872, 'displacement': 9.276967700000416e-05, 'min_eig': 4.395675326918091e-11, 'spin': 1, 'reflection': 1}
+{'it': 9, 'cut_count': 948, 'displacement': 9.709876600000333e-05, 'min_eig': -2.526815901146169e-10, 'spin': 1, 'reflection': 1}
+{'it': 10, 'cut_count': 1024, 'displacement': 9.891157100000436e-05, 'min_eig': 2.806810991042984e-10, 'spin': 1, 'reflection': 1}
+STOP 2.806810991042984e-10 1.5317020416259766

@@ -1,0 +1,1493 @@
+{
+  "active": [
+    {
+      "spin": 0,
+      "reflection": 1,
+      "count": 1,
+      "vals": [
+        4.3020954976684896e-08
+      ]
+    },
+    {
+      "spin": 1,
+      "reflection": -1,
+      "count": 1,
+      "vals": [
+        5.141801558086652e-10
+      ]
+    },
+    {
+      "spin": 1,
+      "reflection": 1,
+      "count": 1,
+      "vals": [
+        1.6487536934487904e-08
+      ]
+    },
+    {
+      "spin": 2,
+      "reflection": 1,
+      "count": 1,
+      "vals": [
+        6.576979067193124e-09
+      ]
+    }
+  ],
+  "records": [
+    {
+      "tag": "public",
+      "zeros": [],
+      "true_min": [
+        5.141801558086652e-10,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        5.141801558086652e-10,
+        1,
+        -1
+      ],
+      "high_min": [
+        6.333866524940384e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0,
+        2,
+        1
+      ],
+      "schur_min": [
+        5.141801558086652e-10,
+        1,
+        -1
+      ],
+      "max_second_order": [
+        0.0,
+        2,
+        1
+      ],
+      "classification": "Schur positive"
+    },
+    {
+      "tag": "drop 0",
+      "zeros": [
+        0
+      ],
+      "true_min": [
+        -0.03465745795069855,
+        2,
+        1
+      ],
+      "low_diag_min": [
+        -0.0017994000816883462,
+        2,
+        1
+      ],
+      "high_min": [
+        -0.03442617201326213,
+        2,
+        -1
+      ],
+      "max_coupling": [
+        0.022772796569344795,
+        2,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 1",
+      "zeros": [
+        1
+      ],
+      "true_min": [
+        -0.019547395539909522,
+        0,
+        1
+      ],
+      "low_diag_min": [
+        -0.00032470597750313085,
+        2,
+        1
+      ],
+      "high_min": [
+        -0.014911596325405695,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.01913521337876005,
+        0,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 2",
+      "zeros": [
+        2
+      ],
+      "true_min": [
+        -0.00032532897465857667,
+        0,
+        1
+      ],
+      "low_diag_min": [
+        -0.00017628367423852136,
+        0,
+        1
+      ],
+      "high_min": [
+        -3.2257152802889787e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.007826759667276023,
+        0,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 3",
+      "zeros": [
+        3
+      ],
+      "true_min": [
+        -0.0840023857522474,
+        3,
+        -1
+      ],
+      "low_diag_min": [
+        -0.0078021846055144626,
+        0,
+        1
+      ],
+      "high_min": [
+        -0.0840023857522474,
+        3,
+        -1
+      ],
+      "max_coupling": [
+        0.01045259075659385,
+        1,
+        -1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 4",
+      "zeros": [
+        4
+      ],
+      "true_min": [
+        -0.0024633375125591977,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        -0.00020237830198176513,
+        2,
+        1
+      ],
+      "high_min": [
+        -0.0021379462738934244,
+        0,
+        1
+      ],
+      "max_coupling": [
+        0.0173987348354552,
+        1,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 5",
+      "zeros": [
+        5
+      ],
+      "true_min": [
+        -1.5681753221280176e-05,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        -7.151601421091969e-07,
+        2,
+        1
+      ],
+      "high_min": [
+        -1.4498717779960085e-05,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.001851000542831073,
+        0,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 6",
+      "zeros": [
+        6
+      ],
+      "true_min": [
+        -8.391865720802781e-07,
+        0,
+        1
+      ],
+      "low_diag_min": [
+        -4.366277310942275e-07,
+        0,
+        1
+      ],
+      "high_min": [
+        9.658698913709193e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0007052800604508512,
+        0,
+        1
+      ],
+      "schur_min": [
+        -8.39188746370513e-07,
+        0,
+        1
+      ],
+      "max_second_order": [
+        4.0256101527628553e-07,
+        0,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 7",
+      "zeros": [
+        7
+      ],
+      "true_min": [
+        -0.00897251464842148,
+        0,
+        1
+      ],
+      "low_diag_min": [
+        -9.611893751005059e-05,
+        2,
+        1
+      ],
+      "high_min": [
+        -0.00538381501376279,
+        0,
+        1
+      ],
+      "max_coupling": [
+        0.008461692555098429,
+        0,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 8",
+      "zeros": [
+        8
+      ],
+      "true_min": [
+        -0.0003500236736098879,
+        0,
+        1
+      ],
+      "low_diag_min": [
+        -0.00017210359231397394,
+        0,
+        1
+      ],
+      "high_min": [
+        -4.096619636303891e-05,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.01137625661453074,
+        0,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 9",
+      "zeros": [
+        9
+      ],
+      "true_min": [
+        -0.000558975116597626,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        -0.00029693830817038885,
+        0,
+        1
+      ],
+      "high_min": [
+        -0.00043978225016745,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.001395880042922394,
+        2,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 10",
+      "zeros": [
+        10
+      ],
+      "true_min": [
+        -0.001531509679781132,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        -0.00011575508409908789,
+        2,
+        1
+      ],
+      "high_min": [
+        -0.0014225423435967229,
+        2,
+        -1
+      ],
+      "max_coupling": [
+        0.001587764684627736,
+        2,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 11",
+      "zeros": [
+        11
+      ],
+      "true_min": [
+        -4.10656576807569e-05,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        -4.020309140326102e-06,
+        2,
+        1
+      ],
+      "high_min": [
+        -2.7070273067889914e-05,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0031777645262224172,
+        1,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 12",
+      "zeros": [
+        12
+      ],
+      "true_min": [
+        -1.8277751939799643e-07,
+        0,
+        1
+      ],
+      "low_diag_min": [
+        -1.0325696478550429e-07,
+        0,
+        1
+      ],
+      "high_min": [
+        7.579985458866039e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.00035472575049791817,
+        1,
+        1
+      ],
+      "schur_min": [
+        -1.8277759217021752e-07,
+        0,
+        1
+      ],
+      "max_second_order": [
+        1.0761428896277824e-07,
+        1,
+        -1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 13",
+      "zeros": [
+        13
+      ],
+      "true_min": [
+        -1.5068173670963976e-09,
+        2,
+        1
+      ],
+      "low_diag_min": [
+        -4.656992389629083e-10,
+        2,
+        1
+      ],
+      "high_min": [
+        6.265461576229971e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        6.211428465542687e-05,
+        0,
+        1
+      ],
+      "schur_min": [
+        -1.5068178134109904e-09,
+        2,
+        1
+      ],
+      "max_second_order": [
+        2.091238898110299e-09,
+        0,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 14",
+      "zeros": [
+        14
+      ],
+      "true_min": [
+        -0.0009339060243245133,
+        0,
+        1
+      ],
+      "low_diag_min": [
+        -0.0006233364295582823,
+        0,
+        1
+      ],
+      "high_min": [
+        -5.5359620258234e-05,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.006253171456178327,
+        1,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 15",
+      "zeros": [
+        15
+      ],
+      "true_min": [
+        -4.3254100529229665e-05,
+        0,
+        1
+      ],
+      "low_diag_min": [
+        -2.7454030112861865e-05,
+        0,
+        1
+      ],
+      "high_min": [
+        3.416477494139647e-05,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.003935538284492453,
+        1,
+        1
+      ],
+      "schur_min": [
+        -4.32713368550677e-05,
+        0,
+        1
+      ],
+      "max_second_order": [
+        1.6483472609611332e-05,
+        1,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 16",
+      "zeros": [
+        16
+      ],
+      "true_min": [
+        4.1123968659116945e-10,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        4.3306052899237747e-10,
+        1,
+        -1
+      ],
+      "high_min": [
+        6.3248609605512804e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        7.912596857294111e-06,
+        1,
+        1
+      ],
+      "schur_min": [
+        4.112390057487375e-10,
+        1,
+        -1
+      ],
+      "max_second_order": [
+        2.5774576003201916e-11,
+        0,
+        1
+      ],
+      "classification": "Schur positive"
+    },
+    {
+      "tag": "drop 17",
+      "zeros": [
+        17
+      ],
+      "true_min": [
+        -4.6004850141034135e-09,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        -2.0365034369349004e-10,
+        1,
+        -1
+      ],
+      "high_min": [
+        6.382494136667831e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.00013314405201014323,
+        1,
+        1
+      ],
+      "schur_min": [
+        -4.6006400537260685e-09,
+        1,
+        -1
+      ],
+      "max_second_order": [
+        6.613526055380087e-09,
+        1,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 18",
+      "zeros": [
+        18
+      ],
+      "true_min": [
+        -4.3339559656122287e-07,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        -2.210453513393061e-08,
+        2,
+        1
+      ],
+      "high_min": [
+        -4.194068445805059e-07,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.00039775675930214485,
+        0,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 19",
+      "zeros": [
+        19
+      ],
+      "true_min": [
+        -0.003370991719732072,
+        2,
+        1
+      ],
+      "low_diag_min": [
+        -0.00018735841951609695,
+        2,
+        1
+      ],
+      "high_min": [
+        -0.003363281533169695,
+        2,
+        1
+      ],
+      "max_coupling": [
+        0.0022839934972217627,
+        1,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 20",
+      "zeros": [
+        20
+      ],
+      "true_min": [
+        -9.376125907144178e-05,
+        0,
+        1
+      ],
+      "low_diag_min": [
+        -1.832895229802344e-05,
+        2,
+        1
+      ],
+      "high_min": [
+        3.791152262921314e-05,
+        1,
+        1
+      ],
+      "max_coupling": [
+        0.0015793335786521549,
+        0,
+        1
+      ],
+      "schur_min": [
+        -9.699311111510133e-05,
+        0,
+        1
+      ],
+      "max_second_order": [
+        0.00014651705410593084,
+        0,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 21",
+      "zeros": [
+        21
+      ],
+      "true_min": [
+        -5.5178128452037777e-05,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        -1.614568054557233e-05,
+        2,
+        1
+      ],
+      "high_min": [
+        -3.431070231875841e-05,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0032835006213722726,
+        0,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 22",
+      "zeros": [
+        22
+      ],
+      "true_min": [
+        -5.198225598909777e-06,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        -9.267407679659833e-07,
+        2,
+        1
+      ],
+      "high_min": [
+        -8.834356580813776e-07,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0018822812333683468,
+        0,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 23",
+      "zeros": [
+        23
+      ],
+      "true_min": [
+        -9.64647747355908e-05,
+        2,
+        1
+      ],
+      "low_diag_min": [
+        -4.74422689714393e-05,
+        2,
+        1
+      ],
+      "high_min": [
+        -1.2127500619659335e-05,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.004952644797239974,
+        0,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 24",
+      "zeros": [
+        24
+      ],
+      "true_min": [
+        -0.00020756050082861808,
+        0,
+        1
+      ],
+      "low_diag_min": [
+        -0.00019433970382960392,
+        0,
+        1
+      ],
+      "high_min": [
+        3.29894744035156e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.002953089522790888,
+        0,
+        1
+      ],
+      "schur_min": [
+        -0.00020757757593421495,
+        0,
+        1
+      ],
+      "max_second_order": [
+        6.994559360073541e-05,
+        1,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 25",
+      "zeros": [
+        25
+      ],
+      "true_min": [
+        -4.460780724888257e-06,
+        2,
+        1
+      ],
+      "low_diag_min": [
+        -4.129888976239764e-06,
+        2,
+        1
+      ],
+      "high_min": [
+        4.075661113288802e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.000533407272514964,
+        0,
+        1
+      ],
+      "schur_min": [
+        -4.463158689994744e-06,
+        2,
+        1
+      ],
+      "max_second_order": [
+        9.982014356071658e-07,
+        1,
+        -1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 26",
+      "zeros": [
+        26
+      ],
+      "true_min": [
+        -0.00021660471904820668,
+        2,
+        1
+      ],
+      "low_diag_min": [
+        -0.00011441195534419821,
+        2,
+        1
+      ],
+      "high_min": [
+        1.4999395676893688e-05,
+        2,
+        -1
+      ],
+      "max_coupling": [
+        0.0005954349347717931,
+        2,
+        1
+      ],
+      "schur_min": [
+        -0.0005347900590150005,
+        1,
+        1
+      ],
+      "max_second_order": [
+        0.0007858149569876477,
+        1,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 27",
+      "zeros": [
+        27
+      ],
+      "true_min": [
+        -1.377580958884579e-07,
+        2,
+        1
+      ],
+      "low_diag_min": [
+        -8.103965324284347e-08,
+        2,
+        1
+      ],
+      "high_min": [
+        5.233106236056057e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0003294100158010763,
+        1,
+        1
+      ],
+      "schur_min": [
+        -1.3775817873520934e-07,
+        2,
+        1
+      ],
+      "max_second_order": [
+        6.92473186145336e-08,
+        1,
+        -1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 28",
+      "zeros": [
+        28
+      ],
+      "true_min": [
+        -3.987186988663308e-08,
+        2,
+        1
+      ],
+      "low_diag_min": [
+        -3.251451980348153e-08,
+        2,
+        1
+      ],
+      "high_min": [
+        5.945652086690868e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.00017674119940148361,
+        0,
+        1
+      ],
+      "schur_min": [
+        -3.9871884925161576e-08,
+        2,
+        1
+      ],
+      "max_second_order": [
+        1.3241674811921128e-08,
+        0,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 29",
+      "zeros": [
+        29
+      ],
+      "true_min": [
+        -9.507862935734016e-08,
+        1,
+        1
+      ],
+      "low_diag_min": [
+        -3.143251390711528e-08,
+        1,
+        1
+      ],
+      "high_min": [
+        5.109004434710479e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0004221240577718034,
+        0,
+        1
+      ],
+      "schur_min": [
+        -9.50791115032003e-08,
+        1,
+        1
+      ],
+      "max_second_order": [
+        8.47800130203104e-08,
+        0,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 30",
+      "zeros": [
+        30
+      ],
+      "true_min": [
+        -9.703563256335075e-07,
+        2,
+        1
+      ],
+      "low_diag_min": [
+        -4.1575395336146e-07,
+        2,
+        1
+      ],
+      "high_min": [
+        8.416481572846073e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0009568624868945026,
+        1,
+        1
+      ],
+      "schur_min": [
+        -9.70357958204709e-07,
+        2,
+        1
+      ],
+      "max_second_order": [
+        8.171366514098924e-07,
+        1,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 31",
+      "zeros": [
+        31
+      ],
+      "true_min": [
+        -3.182009046886769e-07,
+        0,
+        1
+      ],
+      "low_diag_min": [
+        -3.05951607081698e-07,
+        0,
+        1
+      ],
+      "high_min": [
+        5.789328299477359e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0001534048638730334,
+        1,
+        1
+      ],
+      "schur_min": [
+        -3.1820123481802234e-07,
+        0,
+        1
+      ],
+      "max_second_order": [
+        1.4469020448393075e-08,
+        1,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 32",
+      "zeros": [
+        32
+      ],
+      "true_min": [
+        -2.8777295447009664e-06,
+        2,
+        1
+      ],
+      "low_diag_min": [
+        -2.2363321011126104e-06,
+        2,
+        1
+      ],
+      "high_min": [
+        3.2528652475711014e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.001205575856099704,
+        0,
+        1
+      ],
+      "schur_min": [
+        -2.8794560636491645e-06,
+        2,
+        1
+      ],
+      "max_second_order": [
+        1.0374646824115458e-06,
+        1,
+        -1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "drop 33",
+      "zeros": [
+        33
+      ],
+      "true_min": [
+        -7.128020662155641e-05,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        -4.1163792525264835e-05,
+        0,
+        1
+      ],
+      "high_min": [
+        -5.9918536014320804e-05,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0004999524841291732,
+        2,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "drop 34",
+      "zeros": [
+        34
+      ],
+      "true_min": [
+        -1.6188601312315312,
+        4,
+        1
+      ],
+      "low_diag_min": [
+        -0.00715223015136097,
+        1,
+        1
+      ],
+      "high_min": [
+        -1.6188601312315312,
+        4,
+        1
+      ],
+      "max_coupling": [
+        0.14798667854669365,
+        2,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "raw group [13, 16, 17]",
+      "zeros": [
+        13,
+        16,
+        17
+      ],
+      "true_min": [
+        -1.1007671586068862e-08,
+        2,
+        1
+      ],
+      "low_diag_min": [
+        -6.093533410216624e-09,
+        2,
+        1
+      ],
+      "high_min": [
+        6.3034522885394605e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.00012148523469311819,
+        1,
+        1
+      ],
+      "schur_min": [
+        -1.1007672154808198e-08,
+        2,
+        1
+      ],
+      "max_second_order": [
+        5.9450763949585716e-09,
+        1,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "raw group [13, 16, 17, 27, 28, 29]",
+      "zeros": [
+        13,
+        16,
+        17,
+        27,
+        28,
+        29
+      ],
+      "true_min": [
+        -3.060273217149156e-07,
+        2,
+        1
+      ],
+      "low_diag_min": [
+        -1.268299922876237e-07,
+        2,
+        1
+      ],
+      "high_min": [
+        2.27494056306307e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0008548909046712049,
+        0,
+        1
+      ],
+      "schur_min": [
+        -3.060274432222669e-07,
+        2,
+        1
+      ],
+      "max_second_order": [
+        3.392241175838992e-07,
+        0,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "raw group [25, 16, 2, 20, 33, 10]",
+      "zeros": [
+        2,
+        10,
+        16,
+        20,
+        25,
+        33
+      ],
+      "true_min": [
+        -0.0015520049818210776,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        -8.147221470056174e-05,
+        2,
+        1
+      ],
+      "high_min": [
+        -0.0014409597609168047,
+        2,
+        -1
+      ],
+      "max_coupling": [
+        0.006573145310080538,
+        0,
+        1
+      ],
+      "schur_min": null,
+      "max_second_order": null,
+      "classification": "high negative"
+    },
+    {
+      "tag": "refit [13, 16, 17, 28, 29]",
+      "zeros": [
+        13,
+        16,
+        17,
+        28,
+        29
+      ],
+      "true_min": [
+        -1.9192381443258e-08,
+        2,
+        1
+      ],
+      "low_diag_min": [
+        2.6795515942559048e-08,
+        2,
+        1
+      ],
+      "high_min": [
+        1.1419306372202158e-05,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0004907093578699778,
+        0,
+        1
+      ],
+      "schur_min": [
+        -1.919269914697199e-08,
+        2,
+        1
+      ],
+      "max_second_order": [
+        1.6890533976230273e-07,
+        0,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "refit [13, 16, 17, 28]",
+      "zeros": [
+        13,
+        16,
+        17,
+        28
+      ],
+      "true_min": [
+        2.2682659174077243e-10,
+        1,
+        1
+      ],
+      "low_diag_min": [
+        8.695981454862954e-09,
+        2,
+        1
+      ],
+      "high_min": [
+        5.962148825558231e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0001996737817836731,
+        0,
+        1
+      ],
+      "schur_min": [
+        2.2683001608570298e-10,
+        1,
+        1
+      ],
+      "max_second_order": [
+        1.493386070069899e-08,
+        1,
+        1
+      ],
+      "classification": "Schur positive"
+    },
+    {
+      "tag": "refit [13, 16, 17, 27, 28, 29]",
+      "zeros": [
+        13,
+        16,
+        17,
+        27,
+        28,
+        29
+      ],
+      "true_min": [
+        -1.108437185479513e-07,
+        1,
+        -1
+      ],
+      "low_diag_min": [
+        6.231341302893929e-08,
+        1,
+        -1
+      ],
+      "high_min": [
+        1.1860555301484193e-05,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.0007913608211610571,
+        0,
+        1
+      ],
+      "schur_min": [
+        -1.1084802087456064e-07,
+        1,
+        -1
+      ],
+      "max_second_order": [
+        4.1720117615769406e-07,
+        0,
+        1
+      ],
+      "classification": "Schur negative"
+    },
+    {
+      "tag": "refit [13, 16, 17]",
+      "zeros": [
+        13,
+        16,
+        17
+      ],
+      "true_min": [
+        2.8068180322031066e-10,
+        1,
+        1
+      ],
+      "low_diag_min": [
+        4.523223666988006e-09,
+        1,
+        -1
+      ],
+      "high_min": [
+        6.852296803848092e-06,
+        1,
+        -1
+      ],
+      "max_coupling": [
+        0.00012128523762249964,
+        1,
+        1
+      ],
+      "schur_min": [
+        2.806825915683403e-10,
+        1,
+        1
+      ],
+      "max_second_order": [
+        6.171650104357887e-09,
+        1,
+        1
+      ],
+      "classification": "Schur positive"
+    }
+  ]
+}
