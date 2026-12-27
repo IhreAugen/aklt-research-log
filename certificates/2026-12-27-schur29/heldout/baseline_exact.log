@@ -1,0 +1,12 @@
+{
+  "status": "PASS exact held-out PVBS primal",
+  "delta": "3/50",
+  "active": 12,
+  "word_slots": 12,
+  "dimension": 243,
+  "exact_open_kernel_dimension": 4,
+  "row_error": "98528302274407937900519999722140447533/7362296980125537114003652928654540800000000000000",
+  "row_error_decimal": 1.3382820951176558e-11,
+  "lifted_margin": "8372067903704274663859731429902717/16210998691975953960140800000000000000",
+  "lifted_margin_decimal": 0.0005164436851042523
+}

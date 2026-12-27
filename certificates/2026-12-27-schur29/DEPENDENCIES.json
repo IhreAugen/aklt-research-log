@@ -1,0 +1,7 @@
+{
+  "base_repository": "https://github.com/IhreAugen/aklt-research-log",
+  "base_commit": "fd8ee2694501daf748b1e130b4e8651bcedfeb47",
+  "sparse31_archive_sha256": "35f1375e37a36e7ac470d9361217e4a8101e45c46433eae9fec414704c6dcb28",
+  "high_audit_archive_sha256": "dd93f0dc2061c5990a759a8d3b8c5d1ae060f45115f6525dda698820ef9ed816",
+  "notes": "Requires existing public repository 2026-12-26-sparse31/root_verify and high_audit siblings; prior factors retained in original location and reused. Source paths adapted from original standalone checkpoint for repository layout."
+}

@@ -78,6 +78,16 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -B "$d/high_audit/replay.py"
 
 预期看到四次 `PASS exact primal`、两次四阶压缩正定但完整 Rayleigh 商为负、三次 `PASS exact complement`。[联合脚本](certificates/2026-12-26-sparse31/high_audit/replay.py)先执行原验证，再核对目标、字典、系数与四个整数向量。与[示例输出](certificates/2026-12-26-sparse31/high_audit/full_replay.log)比较即可，无需重跑数值优化。[原始实验](certificates/2026-12-26-sparse31/root_verify/RESULT.md)和[补充证明](certificates/2026-12-26-sparse31/high_audit/README.md)按时间先后阅读。
 
+## 12 月 27 日 · 耦合感知 29 项证书与 PVBS 验收
+
+从仓库根目录运行。[当天复跑入口](certificates/2026-12-27-schur29/replay.py)核对当日与前一天清单、原高块证书及正负低空间对照，调用不经改写的完整整数验证器重建 29 项证书，再以冻结的整数高空间近似解重建 exact Schur 残差夹逼，最后重跑已知可解 PVBS 模型的全部验收。无需数值优化或 SDP 求解器。
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -B certificates/2026-12-27-schur29/replay.py
+```
+
+预期结尾为 `PASS all exact AKLT certificate and PVBS acceptance checks`。29 非零系数的严格裕量 4.504374323231872e−11。PVBS 1275 个主子式、5 组端点/对偶、20 个周期与 20 个开链例全部通过。双种类 PVBS 留出试验另重建 108 个相邻主子式、严格 12 项基准和 7 个 10 项因子；结果绑定排序的 5/6、3/6、3/6 计数。参见[严格因子](certificates/2026-12-27-schur29/pass29/certificate.json)、[当日实验](certificates/2026-12-27-schur29/RESULT.md)、[验收数学推导](certificates/2026-12-27-schur29/PVBS_FIXTURE.md)。三种排序与后验修复属于可复现数值候选生成，在仓库完整副本内运行 `matched_selection.py`、`local_schur_refit.py`、`matched_repair.py`；浮点结果可能有平台差异。不要覆盖冻结证据。原基准和历史因子沿用 12 月 26 日目录。独立留出模型来源、预注册、全部失败及复跑见 [双种类结果](certificates/2026-12-27-schur29/heldout/RESULT.md)。
+
 ## 核对文件完整性
 
 在 Linux 用 `sha256sum -c SHA256SUMS`，在 macOS 用 `shasum -a 256 -c SHA256SUMS`。更改任一追踪文件后应更新清单，清单不包含自身。历史输出和当前证书不依赖私人路径或外部凭据。

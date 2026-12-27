@@ -1,0 +1,22 @@
+blocks [(0, -1, 36), (0, 1, 55), (1, -1, 124), (1, 1, 108), (2, -1, 132), (2, 1, 148), (3, -1, 124), (3, 1, 114), (4, -1, 72), (4, 1, 82), (5, -1, 40), (5, 1, 36), (6, -1, 12), (6, 1, 16), (7, -1, 4), (7, 1, 3), (8, 1, 1)]
+archived public primal [(5.141806310879393e-10, 1, -1), (6.57697889078805e-09, 2, 1), (1.6487537462254268e-08, 1, 1), (4.302095554965803e-08, 0, 1), (6.681574204120373e-05, 2, -1)]
+FROZEN rankings {'magnitude': [[2, 25], [20, 25], [25, 33], [10, 25], [2, 20], [9, 25]], 'diagonal': [[18, 31], [6, 27], [6, 12], [12, 18], [12, 31], [6, 18]], 'coupling': [[18, 31], [6, 27], [25, 31], [6, 29], [6, 12], [18, 25]]} low [{'label': [0, 1], 'eigenvalue': 2.533579144567727e-10, 'high_min': 0.004876299786345327}, {'label': [1, -1], 'eigenvalue': 2.583025758888383e-10, 'high_min': 5.962149294350715e-06}, {'label': [1, 1], 'eigenvalue': 2.2682728061402052e-10, 'high_min': 4.107645129014556e-05}, {'label': [2, 1], 'eigenvalue': 3.3489520275793356e-10, 'high_min': 0.00016539590638069406}] high_min 5.962149294350715e-06 setup 0.08422046800001226
+magnitude {'pair': [2, 25], 'lo': -2.358002032505319e-07, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 4.942589438000141}
+magnitude {'pair': [20, 25], 'lo': -9.55969333504879e-09, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 4.832972465000012}
+magnitude {'pair': [25, 33], 'lo': -1.0533182487682846e-06, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 5.15912345799984}
+magnitude {'pair': [10, 25], 'lo': -9.332655237312384e-07, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 5.078367078000156}
+magnitude {'pair': [2, 20], 'lo': -2.9232466585054564e-07, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 5.070360081000217}
+magnitude {'pair': [9, 25], 'lo': -9.371391111591811e-08, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 4.779896863999966}
+diagonal {'pair': [18, 31], 'lo': -7.2101801964664284e-09, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 4.742544895000037}
+diagonal {'pair': [6, 27], 'lo': -3.104526346703053e-08, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 4.771138135000001}
+diagonal {'pair': [6, 12], 'lo': -2.8741029026120847e-08, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 4.8720499159999235}
+diagonal {'pair': [12, 18], 'lo': -5.2144016742843394e-08, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 4.807428812999888}
+diagonal {'pair': [12, 31], 'lo': -2.2705636737649642e-08, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 4.5857026570001835}
+diagonal {'pair': [6, 18], 'lo': -2.7725154586975172e-08, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 4.500759174999985}
+coupling {'pair': [18, 31], 'lo': -7.2101801964664284e-09, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 4.742544895000037}
+coupling {'pair': [6, 27], 'lo': -3.104526346703053e-08, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 4.771138135000001}
+coupling {'pair': [25, 31], 'lo': -2.869224325118991e-10, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 4.812668970999994}
+coupling {'pair': [6, 29], 'lo': -2.8376217036289113e-08, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 6.187189020000005}
+coupling {'pair': [6, 12], 'lo': -2.8741029026120847e-08, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 4.8720499159999235}
+coupling {'pair': [18, 25], 'lo': -4.174043557426369e-09, 'rounds': 36, 'oracle': 37, 'status': 'bounded inconclusive', 'elapsed': 5.371776857999976}
+DONE 15

@@ -1,0 +1,4 @@
+fail5 negative exact upper enclosure lower -1.9192700764949458e-08 upper -1.9192698614455807e-08 error row 2.2577166953651106e-15
+fail6 negative exact upper enclosure lower -1.1084803402801301e-07 upper -1.1084803192305484e-07 error row 2.8250136996255193e-15
+pass31 positive exact lower enclosure lower 2.2682898574842737e-10 upper 2.2683066545407984e-10 error row 2.4157769460190988e-15
+PASS: exact residual enclosure on all three frozen matrices

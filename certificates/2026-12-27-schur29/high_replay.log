@@ -1,0 +1,10 @@
+PASS exact primal 35 nonzero directions 3500357/10000000 lifted_margin 2.3735350952947706e-10
+PASS exact primal 34 nonzero directions 3500357/10000000 lifted_margin 1.8434503090844204e-10
+PASS exact primal 32 nonzero directions 3500357/10000000 lifted_margin 1.187014220767677e-10
+PASS exact primal 31 nonzero directions 3500357/10000000 lifted_margin 9.32695325472966e-11
+PASS positive exact 4x4 compression, negative full Rayleigh [13, 16, 17, 28, 29] -1.9188792950450774e-08
+PASS positive exact 4x4 compression, negative full Rayleigh [13, 16, 17, 27, 28, 29] -1.1084049959214439e-07
+fail5 PASS exact complement gamma=9e-7 9.99976628158558e-07
+fail6 PASS exact complement gamma=9e-7 9.99976778957278e-07
+pass31 PASS exact complement gamma=9e-7 9.99977001248136e-07
+CONCLUSION: low and high strictly positive for both failed proposals; full quadratic form negative, so off-diagonal coupling is decisive for this exact split.

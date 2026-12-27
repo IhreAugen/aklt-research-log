@@ -1,0 +1,15 @@
+independent directions 12 [[0], [1], [2], [0, 1], [0, 2], [1, 2], [0, 1, 0], [0, 1, 2], [0, 2, 1], [1, 0, 1], [1, 2, 1], [2, 1, 2]]
+magnitude LS high invalid 5 relative high median 86.18237660993852 LP high invalid 0
+diagonal LS high invalid 4 relative high median 7.168706149920549 LP high invalid 2
+coupling LS high invalid 4 relative high median 7.168706149920549 LP high invalid 2
+(6, 7) LS high (0.009283714523780812, [0, 2]) relative (6.046820698110838, [0, 2]) LP high (0.004349887797092169, [1, 2]) LP Schur (-0.00017359610428436937, [1, 0]) numeric positive
+(1, 7) LS high (-0.041241047713238, [0, 2]) relative (15.680824593147799, [0, 2]) LP high (0.003263476654601708, [1, 2]) LP Schur (0.0009238683496550174, [2, 0]) already positive
+(1, 6) LS high (-0.0400165252598256, [0, 2]) relative (15.244749952093803, [0, 2]) LP high (0.006657731359023839, [1, 2]) LP Schur (0.00012801657614909144, [2, 0]) already positive
+(0, 7) LS high (-0.04211111453174234, [2, 2]) relative (209.29062172989788, [0, 2]) LP high (0.002903767636705102, [0, 1]) LP Schur (0.0002858394158110637, [1, 1]) already positive
+(0, 6) LS high (-0.07641229445785361, [2, 2]) relative (619.1436185255241, [0, 2]) LP high (0.0016567830575358444, [0, 3]) LP Schur (-0.0008507660673445069, [2, 1]) bounded not positive
+(0, 1) LS high (-0.05399211815164634, [0, 3]) relative (156.68392862672923, [0, 2]) LP high (0.0013289809727814743, [0, 1]) LP Schur (0.0001280119411275531, [1, 1]) already positive
+(4, 7) LS high (-0.0036411897553699094, [0, 3]) relative (2.3789532762921874, [0, 2]) LP high (0.0004256437177238432, [1, 2]) LP Schur (-0.00039285413066999695, [2, 0]) numeric positive
+(4, 6) LS high (0.009328666879899788, [0, 1]) relative (5.9640032117082535, [0, 2]) LP high (0.005596250011271087, [0, 1]) LP Schur (-0.00044259450341977476, [1, 0]) bounded not positive
+(4, 8) LS high (-0.016779035576030242, [0, 3]) relative (9.311461371308905, [0, 2]) LP high (-0.0013984203970426956, [2, 1]) LP Schur None inapplicable high negative
+(7, 8) LS high (-0.024691418147536448, [0, 2]) relative (8.290591601730261, [0, 2]) LP high (-6.954541274216842e-05, [2, 1]) LP Schur None inapplicable high negative
+(6, 8) LS high (-0.008337902854103466, [0, 3]) relative (14.442998097254304, [0, 2]) LP high (0.003957570280825978, [1, 2]) LP Schur (0.00042859441969203115, [2, 0]) already positive

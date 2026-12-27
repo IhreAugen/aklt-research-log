@@ -1,0 +1,10 @@
+PASS adjacent projector baseline 1/25, min-eigenvector witness, 108 minors
+PASS exact 12-direction baseline δ=3/50, margin 0.0005164436851042523
+PASS exact candidate [6, 7] margin 0.00043387442323892996
+PASS exact candidate [1, 7] margin 0.00046032372716566715
+PASS exact candidate [1, 6] margin 6.188729072210894e-05
+PASS exact candidate [0, 7] margin 0.00013895949390277203
+PASS exact candidate [0, 1] margin 6.153166311489274e-05
+PASS exact candidate [4, 7] margin 0.00034717788661184584
+PASS exact candidate [6, 8] margin 0.00020782434010836346
+PASS held-out comparison exact positives {'magnitude': 5, 'diagonal': 3, 'coupling': 3} (7 unique 10-word certificates)

@@ -1,0 +1,360 @@
+{
+  "cases": [
+    {
+      "lambda_": "1/2",
+      "delta_star": "1/5",
+      "adjacent_principal_minors": 255,
+      "zero_minors": 200,
+      "exact_8site_identity": true,
+      "disjoint_terms": 10,
+      "endpoint_modular_rank": 236,
+      "dual_marginal_match": true,
+      "dual_N": 14,
+      "dual_endpoint_expectation": "1/70",
+      "dual_delta_star": "0",
+      "dual_delta_star_plus_1_over_1000": "-1/70000",
+      "dual_delta_star_minus_1_over_1000": "1/70000",
+      "ring": [
+        {
+          "N": 3,
+          "periodic_gap": "1/5",
+          "uniform_one_particle_energy": "1/5",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 4,
+          "periodic_gap": "1/5",
+          "uniform_one_particle_energy": "1/5",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 7,
+          "periodic_gap": "1/5",
+          "uniform_one_particle_energy": "1/5",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 8,
+          "periodic_gap": "1/5",
+          "uniform_one_particle_energy": "1/5",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        }
+      ],
+      "open": [
+        {
+          "N": 2,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 2,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 3,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 6,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 5,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 30,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 8,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 254,
+          "gap_formula": "1-2s*cos(pi/N)"
+        }
+      ]
+    },
+    {
+      "lambda_": "2/3",
+      "delta_star": "1/13",
+      "adjacent_principal_minors": 255,
+      "zero_minors": 200,
+      "exact_8site_identity": true,
+      "disjoint_terms": 10,
+      "endpoint_modular_rank": 236,
+      "dual_marginal_match": true,
+      "dual_N": 14,
+      "dual_endpoint_expectation": "1/182",
+      "dual_delta_star": "0",
+      "dual_delta_star_plus_1_over_1000": "-1/182000",
+      "dual_delta_star_minus_1_over_1000": "1/182000",
+      "ring": [
+        {
+          "N": 3,
+          "periodic_gap": "1/13",
+          "uniform_one_particle_energy": "1/13",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 4,
+          "periodic_gap": "1/13",
+          "uniform_one_particle_energy": "1/13",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 7,
+          "periodic_gap": "1/13",
+          "uniform_one_particle_energy": "1/13",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 8,
+          "periodic_gap": "1/13",
+          "uniform_one_particle_energy": "1/13",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        }
+      ],
+      "open": [
+        {
+          "N": 2,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 2,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 3,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 6,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 5,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 30,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 8,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 254,
+          "gap_formula": "1-2s*cos(pi/N)"
+        }
+      ]
+    },
+    {
+      "lambda_": "3/2",
+      "delta_star": "1/13",
+      "adjacent_principal_minors": 255,
+      "zero_minors": 200,
+      "exact_8site_identity": true,
+      "disjoint_terms": 10,
+      "endpoint_modular_rank": 236,
+      "dual_marginal_match": true,
+      "dual_N": 14,
+      "dual_endpoint_expectation": "1/182",
+      "dual_delta_star": "0",
+      "dual_delta_star_plus_1_over_1000": "-1/182000",
+      "dual_delta_star_minus_1_over_1000": "1/182000",
+      "ring": [
+        {
+          "N": 3,
+          "periodic_gap": "1/13",
+          "uniform_one_particle_energy": "1/13",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 4,
+          "periodic_gap": "1/13",
+          "uniform_one_particle_energy": "1/13",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 7,
+          "periodic_gap": "1/13",
+          "uniform_one_particle_energy": "1/13",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 8,
+          "periodic_gap": "1/13",
+          "uniform_one_particle_energy": "1/13",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        }
+      ],
+      "open": [
+        {
+          "N": 2,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 2,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 3,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 6,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 5,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 30,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 8,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 254,
+          "gap_formula": "1-2s*cos(pi/N)"
+        }
+      ]
+    },
+    {
+      "lambda_": "9/10",
+      "delta_star": "1/181",
+      "adjacent_principal_minors": 255,
+      "zero_minors": 200,
+      "exact_8site_identity": true,
+      "disjoint_terms": 10,
+      "endpoint_modular_rank": 236,
+      "dual_marginal_match": true,
+      "dual_N": 14,
+      "dual_endpoint_expectation": "1/2534",
+      "dual_delta_star": "0",
+      "dual_delta_star_plus_1_over_1000": "-1/2534000",
+      "dual_delta_star_minus_1_over_1000": "1/2534000",
+      "ring": [
+        {
+          "N": 3,
+          "periodic_gap": "1/181",
+          "uniform_one_particle_energy": "1/181",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 4,
+          "periodic_gap": "1/181",
+          "uniform_one_particle_energy": "1/181",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 7,
+          "periodic_gap": "1/181",
+          "uniform_one_particle_energy": "1/181",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 8,
+          "periodic_gap": "1/181",
+          "uniform_one_particle_energy": "1/181",
+          "uniform_one_particle_is_excited": true,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        }
+      ],
+      "open": [
+        {
+          "N": 2,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 2,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 3,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 6,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 5,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 30,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 8,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 254,
+          "gap_formula": "1-2s*cos(pi/N)"
+        }
+      ]
+    },
+    {
+      "lambda_": "1",
+      "delta_star": "0",
+      "adjacent_principal_minors": 255,
+      "zero_minors": 200,
+      "exact_8site_identity": true,
+      "disjoint_terms": 10,
+      "endpoint_modular_rank": 236,
+      "dual_marginal_match": true,
+      "dual_N": 14,
+      "dual_endpoint_expectation": "0",
+      "dual_delta_star": "0",
+      "dual_delta_star_plus_1_over_1000": "0",
+      "dual_delta_star_minus_1_over_1000": "0",
+      "ring": [
+        {
+          "N": 3,
+          "periodic_gap": null,
+          "uniform_one_particle_energy": "0",
+          "uniform_one_particle_is_excited": false,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 4,
+          "periodic_gap": null,
+          "uniform_one_particle_energy": "0",
+          "uniform_one_particle_is_excited": false,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 7,
+          "periodic_gap": null,
+          "uniform_one_particle_energy": "0",
+          "uniform_one_particle_is_excited": false,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        },
+        {
+          "N": 8,
+          "periodic_gap": null,
+          "uniform_one_particle_energy": "0",
+          "uniform_one_particle_is_excited": false,
+          "spectrum_formula": "1-2s*cos(2*pi*m/N) (one-particle)"
+        }
+      ],
+      "open": [
+        {
+          "N": 2,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 2,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 3,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 6,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 5,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 30,
+          "gap_formula": "1-2s*cos(pi/N)"
+        },
+        {
+          "N": 8,
+          "exact_kernel_dimension": 2,
+          "modular_rank": 254,
+          "gap_formula": "1-2s*cos(pi/N)"
+        }
+      ]
+    }
+  ],
+  "status": "PASS all exact fixture checks"
+}
