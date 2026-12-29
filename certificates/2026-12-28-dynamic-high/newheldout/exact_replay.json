@@ -1,0 +1,310 @@
+[
+  {
+    "path": "factors/factor_0",
+    "aliases": [
+      "candidate_direct_0_1.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "3476591356021614560477044690517172301401/237947999960345109692002393455093644001280000000000",
+      "row_error_decimal": 1.4610718966332983e-11,
+      "lifted_margin": "12322298667000236858579658022369541/244046858708482801297543659520000000000",
+      "lifted_margin_decimal": 5.04915274558784e-05
+    }
+  },
+  {
+    "path": "factors/factor_1",
+    "aliases": [
+      "candidate_direct_0_9.json",
+      "candidate_guarded_0_9.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "114242777715505276374327530109184515331/7787863421482475923896051455583699599360000000000",
+      "row_error_decimal": 1.466933503229803e-11,
+      "lifted_margin": "20692603654185871936567271466691970815484669/7787863421482475923896051455583699599360000000000",
+      "lifted_margin_decimal": 2.6570321709939395e-06
+    }
+  },
+  {
+    "path": "factors/factor_2",
+    "aliases": [
+      "candidate_direct_1_10.json",
+      "candidate_guarded_1_10.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "871421748288465144759876362903807569919/64012848226886559539193085399725590446080000000000",
+      "row_error_decimal": 1.3613231912440543e-11,
+      "lifted_margin": "7263138458269226773168575179469577576192430081/64012848226886559539193085399725590446080000000000",
+      "lifted_margin_decimal": 0.00011346376015836421
+    }
+  },
+  {
+    "path": "factors/factor_3",
+    "aliases": [
+      "candidate_direct_1_6.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "24457441847060793312716453319764514715489/1826919614425571060206656013963310042972160000000000",
+      "row_error_decimal": 1.3387256699168355e-11,
+      "lifted_margin": "450295598941395220895104534956188953/2959068161840353965732716871680000000000",
+      "lifted_margin_decimal": 0.0001521747977110942
+    }
+  },
+  {
+    "path": "factors/factor_4",
+    "aliases": [
+      "candidate_direct_1_8.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "50090035373808463926476683747047479603/3759753897043698849377036684032852623360000000000",
+      "row_error_decimal": 1.332268992744295e-11,
+      "lifted_margin": "1040181845161076642030726976124379/9386417642633953896059371520000000000",
+      "lifted_margin_decimal": 0.00011081776719975436
+    }
+  },
+  {
+    "path": "factors/factor_5",
+    "aliases": [
+      "candidate_direct_8_9.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "1069352762146525545035372844941960920111/86646585795922431914545620773233114480640000000000",
+      "row_error_decimal": 1.234154528217832e-11,
+      "lifted_margin": "14526773572867921635665364953470651/122023429354241400648771829760000000000",
+      "lifted_margin_decimal": 0.00011904905188900911
+    }
+  },
+  {
+    "path": "factors/factor_6",
+    "aliases": [
+      "candidate_guarded_0_1.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "2057394258268250524362885759516295948559/153066345743949208654412156566655928893440000000000",
+      "row_error_decimal": 1.3441192760359475e-11,
+      "lifted_margin": "13994568509024734120535604121037084541304051441/153066345743949208654412156566655928893440000000000",
+      "lifted_margin_decimal": 9.142812184485658e-05
+    }
+  },
+  {
+    "path": "factors/factor_7",
+    "aliases": [
+      "candidate_guarded_1_6.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "120467623665042930622800523807616428883/9143785471281180616561299729244326199296000000000",
+      "row_error_decimal": 1.3174808622031639e-11,
+      "lifted_margin": "1322233037426399526964878531227829/24404685870848280129754365952000000000",
+      "lifted_margin_decimal": 5.417947374630314e-05
+    }
+  },
+  {
+    "path": "factors/factor_8",
+    "aliases": [
+      "candidate_guarded_1_8.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "24317377087214364245975213469010259715827/1603638721289637777859606668024784502128640000000000",
+      "row_error_decimal": 1.516387498280065e-11,
+      "lifted_margin": "41812481734534857225858934573102076589740284173/1603638721289637777859606668024784502128640000000000",
+      "lifted_margin_decimal": 2.607350469868268e-05
+    }
+  },
+  {
+    "path": "factors/factor_9",
+    "aliases": [
+      "candidate_guarded_8_9.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "103853527928838435257179709972818529143/8557019799731790637789508016209689313280000000000",
+      "row_error_decimal": 1.2136646912058519e-11,
+      "lifted_margin": "1526605963968271255944819616155688427181470857/8557019799731790637789508016209689313280000000000",
+      "lifted_margin_decimal": 0.00017840393030481487
+    }
+  },
+  {
+    "path": "factors/factor_10",
+    "aliases": [
+      "candidate_initial_1_11.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "231293186359338120001028927338827987069/18084309927973598951989388113039033630720000000000",
+      "row_error_decimal": 1.2789715907354792e-11,
+      "lifted_margin": "5361754549629157079576835022728679573172012931/18084309927973598951989388113039033630720000000000",
+      "lifted_margin_decimal": 0.0002964865439148088
+    }
+  },
+  {
+    "path": "factors/factor_11",
+    "aliases": [
+      "candidate_initial_1_4.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "20152178153031882913856792247079346939/1599525880807476944768833662773719203840000000000",
+      "row_error_decimal": 1.2598844691939967e-11,
+      "lifted_margin": "446409986378865369637649001691839/2515946996994668054613852160000000000",
+      "lifted_margin_decimal": 0.00017743219030929826
+    }
+  },
+  {
+    "path": "factors/factor_12",
+    "aliases": [
+      "candidate_initial_1_9.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "5756202596080338872834383154415351269/414061716501570009293202995912994979840000000000",
+      "row_error_decimal": 1.3901798612812622e-11,
+      "lifted_margin": "72385113993427921543632408001979085584648731/414061716501570009293202995912994979840000000000",
+      "lifted_margin_decimal": 0.00017481720987154692
+    }
+  },
+  {
+    "path": "factors/factor_13",
+    "aliases": [
+      "candidate_initial_4_8.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "1438390879842760552064763353687231399543/119359444079666951213096337326012429762560000000000",
+      "row_error_decimal": 1.2050918056242795e-11,
+      "lifted_margin": "42976859040237137218531995776537535912768600457/119359444079666951213096337326012429762560000000000",
+      "lifted_margin_decimal": 0.0003600624933503549
+    }
+  },
+  {
+    "path": "factors/factor_14",
+    "aliases": [
+      "candidate_initial_4_9.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "198157946972423628186978127597503047587/14645871400693039726414222472865151713280000000000",
+      "row_error_decimal": 1.352995267752022e-11,
+      "lifted_margin": "1197302356347922226132110103764421/122023429354241400648771829760000000000",
+      "lifted_margin_decimal": 9.812069392608865e-06
+    }
+  },
+  {
+    "path": "factors/factor_15",
+    "aliases": [
+      "candidate_initial_8_11.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "21676240275007507293042543007531451471/1703679610697144425641720043822099988480000000000",
+      "row_error_decimal": 1.2723190521800989e-11,
+      "lifted_margin": "140026334845271503695573445981643/2515946996994668054613852160000000000",
+      "lifted_margin_decimal": 5.5655518583076195e-05
+    }
+  },
+  {
+    "path": "factors/factor_16",
+    "aliases": [
+      "candidate_initial_9_11.json"
+    ],
+    "result": {
+      "status": "PASS exact held-out PVBS primal",
+      "delta": "3/50",
+      "active": 10,
+      "word_slots": 12,
+      "dimension": 243,
+      "exact_open_kernel_dimension": 4,
+      "row_error": "22207228954125237159487759363224323999/1687013860832739642153818700334728478720000000000",
+      "row_error_decimal": 1.316363159171873e-11,
+      "lifted_margin": "71885631357156169381074031012053/2515946996994668054613852160000000000",
+      "lifted_margin_decimal": 2.8571997519432843e-05
+    }
+  }
+]

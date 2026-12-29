@@ -91,3 +91,35 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -B certificates/2026-12-27-schu
 ## 核对文件完整性
 
 在 Linux 用 `sha256sum -c SHA256SUMS`，在 macOS 用 `shasum -a 256 -c SHA256SUMS`。更改任一追踪文件后应更新清单，清单不包含自身。历史输出和当前证书不依赖私人路径或外部凭据。
+
+## 12 月 28 日动态高块证书与新模型
+
+在仓库根路径执行（不重新求解 LP，不生成新因子）：
+
+```sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+cd certificates/2026-12-28-dynamic-high
+python exact_replay.py
+python exact_inverse_envelope.py
+cd newheldout
+python exact_certificate.py baseline_exact
+python exact_replay.py
+python exact_inverse_envelope.py
+```
+
+原模型 9 个唯一新因子、126 个逐扇区精确割线检查；新模型基准 12 词、17 个唯一 10 词因子、另外 126 个逐扇区检查。新模型的割线充分判据为 5/6，不能将其失败视为真正负性。复跑只读取保存的有理向量与完整因子；搜索代码另存。参见 [原模型与理论](certificates/2026-12-28-dynamic-high/RESULT.md) 和 [新参数对照](certificates/2026-12-28-dynamic-high/newheldout/RESULT.md)。
+
+## 12 月 29 日八格点精确分块与凸包核验
+
+在仓库根目录设 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1，执行：
+
+    python -B certificates/2026-12-29-exact-spin/exact_spin.py
+    python -B certificates/2026-12-29-exact-spin/exact_spin.py --reflection
+    python -B certificates/2026-12-29-exact-spin/exact_spin.py --reflection --family-audit
+    python -B certificates/2026-12-29-exact-spin/exact_spin_slow.py --reflection
+    python -B certificates/2026-12-29-exact-spin/exact_spin.py --reflection --high-hull
+    python -B certificates/2026-12-29-exact-spin/exact_spin.py --reflection --hull-repair
+    python -B certificates/2026-12-29-exact-spin/exact_spin.py --reflection --hull-scan
+    python -B certificates/2026-12-29-exact-spin/exact_spin.py --reflection --boundary-audit
+
+前四项精确重放 9/17 块正性及四个正负控制。第五项整体高块守护预期 False（失败保留），第六/七项预期 True 且 4 顶点正负符号正确，三线段夹逼宽度 2^-20，最后一项直接独立核验 3 个正端和 3 个负端。复跑不要加 --generate 或 --scan-generate。不调用生成阶段的 Cholesky/特征值算法。详见 [分块](certificates/2026-12-29-exact-spin/RESULT.md) 与 [高块](certificates/2026-12-29-exact-spin/HIGH_HULL.md)。

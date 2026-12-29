@@ -1,0 +1,18 @@
+0 ['candidate_direct_0_1.json'] 5.04915274558784e-05
+1 ['candidate_direct_0_9.json', 'candidate_guarded_0_9.json'] 2.6570321709939395e-06
+2 ['candidate_direct_1_10.json', 'candidate_guarded_1_10.json'] 0.00011346376015836421
+3 ['candidate_direct_1_6.json'] 0.0001521747977110942
+4 ['candidate_direct_1_8.json'] 0.00011081776719975436
+5 ['candidate_direct_8_9.json'] 0.00011904905188900911
+6 ['candidate_guarded_0_1.json'] 9.142812184485658e-05
+7 ['candidate_guarded_1_6.json'] 5.417947374630314e-05
+8 ['candidate_guarded_1_8.json'] 2.607350469868268e-05
+9 ['candidate_guarded_8_9.json'] 0.00017840393030481487
+10 ['candidate_initial_1_11.json'] 0.0002964865439148088
+11 ['candidate_initial_1_4.json'] 0.00017743219030929826
+12 ['candidate_initial_1_9.json'] 0.00017481720987154692
+13 ['candidate_initial_4_8.json'] 0.0003600624933503549
+14 ['candidate_initial_4_9.json'] 9.812069392608865e-06
+15 ['candidate_initial_8_11.json'] 5.5655518583076195e-05
+16 ['candidate_initial_9_11.json'] 2.8571997519432843e-05
+PASS exact unique candidates 17

@@ -1,0 +1,1460 @@
+[
+  {
+    "pair": [
+      6,
+      7
+    ],
+    "actual": 0.0006777734460097224,
+    "original_anchor_high_min": 0.8024482311789431,
+    "adaptive_lower": 0.0005985312693758792,
+    "true_schur": 0.000681000628075139,
+    "sectors": [
+      {
+        "label": [
+          0,
+          0
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          1
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.8166163996203235,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          2
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.81661639962032,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          3
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.943433847939388,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          4
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9795523376146034,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          5
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          1,
+          0
+        ],
+        "low": 1,
+        "high": 4,
+        "relative_high": 0.959339295129563,
+        "adaptive_schur_lower": 0.0006102669514627344,
+        "actual_schur": 0.0006810006280754046
+      },
+      {
+        "label": [
+          1,
+          1
+        ],
+        "low": 1,
+        "high": 19,
+        "relative_high": 0.8097434238440133,
+        "adaptive_schur_lower": 0.001084258730183176,
+        "actual_schur": 0.0013761961756747526
+      },
+      {
+        "label": [
+          1,
+          2
+        ],
+        "low": 0,
+        "high": 30,
+        "relative_high": 0.8024482311789431,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          1,
+          3
+        ],
+        "low": 0,
+        "high": 20,
+        "relative_high": 0.9446623333244684,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          1,
+          4
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9780370149903419,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          2,
+          0
+        ],
+        "low": 1,
+        "high": 9,
+        "relative_high": 0.9467616286802599,
+        "adaptive_schur_lower": 0.0005985312693758792,
+        "actual_schur": 0.000681000628075139
+      },
+      {
+        "label": [
+          2,
+          1
+        ],
+        "low": 1,
+        "high": 29,
+        "relative_high": 0.8774403453655363,
+        "adaptive_schur_lower": 0.0009771086621000648,
+        "actual_schur": 0.001133262274046765
+      },
+      {
+        "label": [
+          2,
+          2
+        ],
+        "low": 0,
+        "high": 30,
+        "relative_high": 0.8746771005537107,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          2,
+          3
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9734581257065127,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          0
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9467616286802607,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          1
+        ],
+        "low": 0,
+        "high": 20,
+        "relative_high": 0.9465223767732494,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          2
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9734581257065127,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          4,
+          0
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9784341368923639,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          4,
+          1
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9780370149903419,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          5,
+          0
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      }
+    ]
+  },
+  {
+    "pair": [
+      0,
+      6
+    ],
+    "actual": 8.746782559695134e-06,
+    "original_anchor_high_min": 0.5045004328441399,
+    "adaptive_lower": -8.34838861416011e-05,
+    "true_schur": 8.788469211481949e-06,
+    "sectors": [
+      {
+        "label": [
+          0,
+          0
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          1
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.801533356848308,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          2
+        ],
+        "low": 1,
+        "high": 9,
+        "relative_high": 0.8015333568483128,
+        "adaptive_schur_lower": 0.00012089105247030244,
+        "actual_schur": 0.00018736748461036027
+      },
+      {
+        "label": [
+          0,
+          3
+        ],
+        "low": 1,
+        "high": 9,
+        "relative_high": 0.9507690146937022,
+        "adaptive_schur_lower": 0.00017107373128038796,
+        "actual_schur": 0.00018736748461077
+      },
+      {
+        "label": [
+          0,
+          4
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9858209673462862,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          5
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          1,
+          0
+        ],
+        "low": 1,
+        "high": 4,
+        "relative_high": 0.5045004328441406,
+        "adaptive_schur_lower": -8.34838861416011e-05,
+        "actual_schur": 3.4073110338021133e-05
+      },
+      {
+        "label": [
+          1,
+          1
+        ],
+        "low": 1,
+        "high": 19,
+        "relative_high": 0.7290765012239361,
+        "adaptive_schur_lower": -8.941097500106236e-06,
+        "actual_schur": 8.788469211481949e-06
+      },
+      {
+        "label": [
+          1,
+          2
+        ],
+        "low": 1,
+        "high": 29,
+        "relative_high": 0.6933560295913624,
+        "adaptive_schur_lower": 0.0021211744701570877,
+        "actual_schur": 0.002188770619795048
+      },
+      {
+        "label": [
+          1,
+          3
+        ],
+        "low": 0,
+        "high": 20,
+        "relative_high": 0.7748504660304416,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          1,
+          4
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.98554736334496,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          2,
+          0
+        ],
+        "low": 1,
+        "high": 9,
+        "relative_high": 0.5045004328441399,
+        "adaptive_schur_lower": -8.348388614136984e-05,
+        "actual_schur": 3.407311033825391e-05
+      },
+      {
+        "label": [
+          2,
+          1
+        ],
+        "low": 1,
+        "high": 29,
+        "relative_high": 0.5492917435788002,
+        "adaptive_schur_lower": -2.5271432289240017e-05,
+        "actual_schur": 9.618062745227981e-05
+      },
+      {
+        "label": [
+          2,
+          2
+        ],
+        "low": 0,
+        "high": 30,
+        "relative_high": 0.788121174123581,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          2,
+          3
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9407239609897514,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          0
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.7889747390523961,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          1
+        ],
+        "low": 0,
+        "high": 20,
+        "relative_high": 0.7933232684780218,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          2
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.940723960989751,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          4,
+          0
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9856277684806299,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          4,
+          1
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9855473633449597,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          5,
+          0
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      }
+    ]
+  },
+  {
+    "pair": [
+      4,
+      7
+    ],
+    "actual": 0.00047755959529252156,
+    "original_anchor_high_min": 0.6464034359041069,
+    "adaptive_lower": 0.0003999928481515535,
+    "true_schur": 0.0004802115131484591,
+    "sectors": [
+      {
+        "label": [
+          0,
+          0
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          1
+        ],
+        "low": 1,
+        "high": 4,
+        "relative_high": 0.927993288027458,
+        "adaptive_schur_lower": 0.005367049436790387,
+        "actual_schur": 0.005453914936044018
+      },
+      {
+        "label": [
+          0,
+          2
+        ],
+        "low": 1,
+        "high": 9,
+        "relative_high": 0.9014396452809196,
+        "adaptive_schur_lower": 0.0053331384823057,
+        "actual_schur": 0.005453914936044098
+      },
+      {
+        "label": [
+          0,
+          3
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9014396452809194,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          4
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9857810124416376,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          5
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          1,
+          0
+        ],
+        "low": 1,
+        "high": 4,
+        "relative_high": 0.9429245386104931,
+        "adaptive_schur_lower": 0.0004204598852505082,
+        "actual_schur": 0.0004802115131484591
+      },
+      {
+        "label": [
+          1,
+          1
+        ],
+        "low": 1,
+        "high": 19,
+        "relative_high": 0.6464034359041069,
+        "adaptive_schur_lower": 0.004114495943339424,
+        "actual_schur": 0.0047402562611666655
+      },
+      {
+        "label": [
+          1,
+          2
+        ],
+        "low": 1,
+        "high": 29,
+        "relative_high": 0.744111246201003,
+        "adaptive_schur_lower": 0.002242606563552582,
+        "actual_schur": 0.0025588432560725485
+      },
+      {
+        "label": [
+          1,
+          3
+        ],
+        "low": 0,
+        "high": 20,
+        "relative_high": 0.9059508889833516,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          1,
+          4
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9875508713859994,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          2,
+          0
+        ],
+        "low": 1,
+        "high": 9,
+        "relative_high": 0.9226226101138643,
+        "adaptive_schur_lower": 0.0003999928481515535,
+        "actual_schur": 0.00048021151314871214
+      },
+      {
+        "label": [
+          2,
+          1
+        ],
+        "low": 1,
+        "high": 29,
+        "relative_high": 0.7336593555778356,
+        "adaptive_schur_lower": 0.0008007890595374111,
+        "actual_schur": 0.0011347402561545864
+      },
+      {
+        "label": [
+          2,
+          2
+        ],
+        "low": 0,
+        "high": 30,
+        "relative_high": 0.7407456834940919,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          2,
+          3
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9210831242366767,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          0
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9226226101138643,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          1
+        ],
+        "low": 0,
+        "high": 20,
+        "relative_high": 0.9184875977222774,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          2
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9210831242366763,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          4,
+          0
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9871208764230442,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          4,
+          1
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9875508713859994,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          5,
+          0
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      }
+    ]
+  },
+  {
+    "pair": [
+      4,
+      6
+    ],
+    "actual": 0.0008097580450027167,
+    "original_anchor_high_min": 0.39076991404487527,
+    "adaptive_lower": -0.001204303800119248,
+    "true_schur": 0.0009010880229357132,
+    "sectors": [
+      {
+        "label": [
+          0,
+          0
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          1
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.39076991404487527,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          2
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.3907699140448939,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          3
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9750336862181882,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          4
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9833449756153786,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          5
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          1,
+          0
+        ],
+        "low": 1,
+        "high": 4,
+        "relative_high": 0.8964884225252748,
+        "adaptive_schur_lower": 0.0004205329063326035,
+        "actual_schur": 0.0009010880229358734
+      },
+      {
+        "label": [
+          1,
+          1
+        ],
+        "low": 1,
+        "high": 19,
+        "relative_high": 0.46760368039795874,
+        "adaptive_schur_lower": -0.001204303800119248,
+        "actual_schur": 0.0020030325373779833
+      },
+      {
+        "label": [
+          1,
+          2
+        ],
+        "low": 0,
+        "high": 30,
+        "relative_high": 0.5748467424619792,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          1,
+          3
+        ],
+        "low": 0,
+        "high": 20,
+        "relative_high": 0.9655228234968752,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          1,
+          4
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9840684808597883,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          2,
+          0
+        ],
+        "low": 1,
+        "high": 9,
+        "relative_high": 0.8964884225252767,
+        "adaptive_schur_lower": 0.00042053290633245,
+        "actual_schur": 0.0009010880229357132
+      },
+      {
+        "label": [
+          2,
+          1
+        ],
+        "low": 1,
+        "high": 29,
+        "relative_high": 0.8195688082813782,
+        "adaptive_schur_lower": 0.0009761286617846173,
+        "actual_schur": 0.001636112872079476
+      },
+      {
+        "label": [
+          2,
+          2
+        ],
+        "low": 0,
+        "high": 30,
+        "relative_high": 0.8419469488508808,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          2,
+          3
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9680649918751291,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          0
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9699786231968018,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          1
+        ],
+        "low": 0,
+        "high": 20,
+        "relative_high": 0.9677162234541933,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          2
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9680649918751292,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          4,
+          0
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9838736534410547,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          4,
+          1
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9840684808597887,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          5,
+          0
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      }
+    ]
+  },
+  {
+    "pair": [
+      4,
+      8
+    ],
+    "actual": 0.0004799197070199042,
+    "original_anchor_high_min": 0.6251149658114051,
+    "adaptive_lower": 0.0003590588937191924,
+    "true_schur": 0.0005036127267439106,
+    "sectors": [
+      {
+        "label": [
+          0,
+          0
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          1
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.6251149658114079,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          2
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.6251149658114051,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          3
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9639637671989233,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          4
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9829274211942751,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          5
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          1,
+          0
+        ],
+        "low": 1,
+        "high": 4,
+        "relative_high": 0.8160362030347525,
+        "adaptive_schur_lower": 0.0003590588937191924,
+        "actual_schur": 0.0005036127267439106
+      },
+      {
+        "label": [
+          1,
+          1
+        ],
+        "low": 2,
+        "high": 18,
+        "relative_high": 0.6875586971524736,
+        "adaptive_schur_lower": 0.0005408541349784573,
+        "actual_schur": 0.0010137301092224423
+      },
+      {
+        "label": [
+          1,
+          2
+        ],
+        "low": 1,
+        "high": 29,
+        "relative_high": 0.7470464778230452,
+        "adaptive_schur_lower": 0.0057939046253736685,
+        "actual_schur": 0.005987984858851228
+      },
+      {
+        "label": [
+          1,
+          3
+        ],
+        "low": 0,
+        "high": 20,
+        "relative_high": 0.9607090613994957,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          1,
+          4
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9845293237358822,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          2,
+          0
+        ],
+        "low": 2,
+        "high": 8,
+        "relative_high": 0.8160362030347547,
+        "adaptive_schur_lower": 0.0003590588937198987,
+        "actual_schur": 0.0005036127267446136
+      },
+      {
+        "label": [
+          2,
+          1
+        ],
+        "low": 3,
+        "high": 27,
+        "relative_high": 0.8090313225843286,
+        "adaptive_schur_lower": 0.0009786070073971535,
+        "actual_schur": 0.0011196782009591077
+      },
+      {
+        "label": [
+          2,
+          2
+        ],
+        "low": 0,
+        "high": 30,
+        "relative_high": 0.953834974818864,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          2,
+          3
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.97120705313581,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          0
+        ],
+        "low": 1,
+        "high": 9,
+        "relative_high": 0.9751915352987116,
+        "adaptive_schur_lower": 0.0019600109264785288,
+        "actual_schur": 0.001963115858811441
+      },
+      {
+        "label": [
+          3,
+          1
+        ],
+        "low": 1,
+        "high": 19,
+        "relative_high": 0.9705610302215653,
+        "adaptive_schur_lower": 0.00443116851707667,
+        "actual_schur": 0.0044351500832331735
+      },
+      {
+        "label": [
+          3,
+          2
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9712070531358098,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          4,
+          0
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9841231470212127,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          4,
+          1
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.984529323735882,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          5,
+          0
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      }
+    ]
+  },
+  {
+    "pair": [
+      7,
+      8
+    ],
+    "actual": 0.0005012681899725652,
+    "original_anchor_high_min": 0.2832852340860852,
+    "adaptive_lower": -3.122007537315107e-06,
+    "true_schur": 0.0005040239368486487,
+    "sectors": [
+      {
+        "label": [
+          0,
+          0
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          1
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.6633163456510016,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          2
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.28328523408618195,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          3
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.2832852340860852,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          4
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9821577908948571,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          0,
+          5
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          1,
+          0
+        ],
+        "low": 1,
+        "high": 4,
+        "relative_high": 0.9155427788466436,
+        "adaptive_schur_lower": 0.00035921671974675773,
+        "actual_schur": 0.0005040239368488183
+      },
+      {
+        "label": [
+          1,
+          1
+        ],
+        "low": 1,
+        "high": 19,
+        "relative_high": 0.6562814250635162,
+        "adaptive_schur_lower": 0.0013152440736389679,
+        "actual_schur": 0.0022507663407640563
+      },
+      {
+        "label": [
+          1,
+          2
+        ],
+        "low": 1,
+        "high": 29,
+        "relative_high": 0.6431446798228655,
+        "adaptive_schur_lower": -3.122007537315107e-06,
+        "actual_schur": 0.0006829691660229487
+      },
+      {
+        "label": [
+          1,
+          3
+        ],
+        "low": 1,
+        "high": 19,
+        "relative_high": 0.9385311448245579,
+        "adaptive_schur_lower": 0.00230998992549502,
+        "actual_schur": 0.0024111472081589065
+      },
+      {
+        "label": [
+          1,
+          4
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9825216868792511,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          2,
+          0
+        ],
+        "low": 2,
+        "high": 8,
+        "relative_high": 0.9155427788466431,
+        "adaptive_schur_lower": 0.0003592167197466241,
+        "actual_schur": 0.0005040239368486487
+      },
+      {
+        "label": [
+          2,
+          1
+        ],
+        "low": 2,
+        "high": 28,
+        "relative_high": 0.7352255646450012,
+        "adaptive_schur_lower": 0.0006562417763876295,
+        "actual_schur": 0.0011092702170957646
+      },
+      {
+        "label": [
+          2,
+          2
+        ],
+        "low": 0,
+        "high": 30,
+        "relative_high": 0.7393593508898012,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          2,
+          3
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.9404456452354394,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          3,
+          0
+        ],
+        "low": 1,
+        "high": 9,
+        "relative_high": 0.940660646908117,
+        "adaptive_schur_lower": 0.007605437096263835,
+        "actual_schur": 0.007700056788730127
+      },
+      {
+        "label": [
+          3,
+          1
+        ],
+        "low": 1,
+        "high": 19,
+        "relative_high": 0.9399114824603577,
+        "adaptive_schur_lower": 0.004470073759422694,
+        "actual_schur": 0.004567831958944445
+      },
+      {
+        "label": [
+          3,
+          2
+        ],
+        "low": 0,
+        "high": 10,
+        "relative_high": 0.940445645235439,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          4,
+          0
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9824633530035143,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          4,
+          1
+        ],
+        "low": 0,
+        "high": 5,
+        "relative_high": 0.9825216868792513,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      },
+      {
+        "label": [
+          5,
+          0
+        ],
+        "low": 0,
+        "high": 1,
+        "relative_high": 1.0,
+        "adaptive_schur_lower": null,
+        "actual_schur": null
+      }
+    ]
+  }
+]

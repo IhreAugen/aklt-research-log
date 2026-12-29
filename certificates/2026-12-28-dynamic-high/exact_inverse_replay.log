@@ -1,0 +1,7 @@
+[6, 7] exact lower0 True exact lower1 True sectors 21 secs 1.5804469469999276
+[0, 6] exact lower0 False exact lower1 True sectors 21 secs 3.929446993000056
+[4, 7] exact lower0 True exact lower1 True sectors 21 secs 6.251601532999985
+[4, 6] exact lower0 False exact lower1 True sectors 21 secs 7.799736037999992
+[4, 8] exact lower0 True exact lower1 True sectors 21 secs 10.394885219999878
+[7, 8] exact lower0 False exact lower1 True sectors 21 secs 13.065199896999957
+PASS exact rational first-order inverse envelopes 6 naive 3

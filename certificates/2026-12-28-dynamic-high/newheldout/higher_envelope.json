@@ -1,0 +1,1730 @@
+[
+  {
+    "pair": [
+      0,
+      1
+    ],
+    "pass_m_0_to_4": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "sectors": [
+      {
+        "label": [
+          0,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          4
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          5
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          4
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          4,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          4,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          5,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      1,
+      6
+    ],
+    "pass_m_0_to_4": [
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "sectors": [
+      {
+        "label": [
+          0,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          1
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          2
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          4
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          5
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          0
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          1
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          4
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          0
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          4,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          4,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          5,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      0,
+      9
+    ],
+    "pass_m_0_to_4": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "sectors": [
+      {
+        "label": [
+          0,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          4
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          5
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          1
+        ],
+        "positivity": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          4
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          1
+        ],
+        "positivity": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "label": [
+          2,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          4,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          4,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          5,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      8,
+      9
+    ],
+    "pass_m_0_to_4": [
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "sectors": [
+      {
+        "label": [
+          0,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          1
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          2
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          4
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          5
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          0
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          1
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          4
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          0
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          1
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          4,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          4,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          5,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      1,
+      8
+    ],
+    "pass_m_0_to_4": [
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "sectors": [
+      {
+        "label": [
+          0,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          1
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          2
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          4
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          5
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          0
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          4
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          0
+        ],
+        "positivity": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          4,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          4,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          5,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      1,
+      10
+    ],
+    "pass_m_0_to_4": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "sectors": [
+      {
+        "label": [
+          0,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          4
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          0,
+          5
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          1,
+          4
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          2,
+          3
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          3,
+          2
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          4,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          4,
+          1
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "label": [
+          5,
+          0
+        ],
+        "positivity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  }
+]

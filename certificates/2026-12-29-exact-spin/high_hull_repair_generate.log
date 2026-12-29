@@ -1,0 +1,38 @@
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 1.327666540999985
+exact commutator and block compressions PASS 4.821218890000068
+family cache: all 38 ingredients commute and are exact 3.9416700570000103
+J0R-1 low False hull interval 0.6101674777970206 1.473182411295705
+J0R1 low True hull interval 0.2279906330918228 2.4165875506066365
+  pass29 scalar/secant first resolved 0 0 final positive
+  pass31 scalar/secant first resolved 2 2 final positive
+  fail5 scalar/secant first resolved 1 1 final negative
+  fail6 scalar/secant first resolved 1 1 final negative
+J1R-1 low True hull interval -0.9917407350311594 3.7997591709704266
+  repaired exact hull floor 0.049999999996016294
+  pass29 scalar/secant first resolved 0 0 final positive
+  pass31 scalar/secant first resolved 5 5 final positive
+  fail5 scalar/secant first resolved 1 1 final negative
+  fail6 scalar/secant first resolved 1 1 final negative
+J1R1 low True hull interval 0.42761569524603094 1.5373844422535312
+  pass29 scalar/secant first resolved 0 0 final positive
+  pass31 scalar/secant first resolved 1 1 final positive
+  fail5 scalar/secant first resolved 1 1 final negative
+  fail6 scalar/secant first resolved 1 1 final negative
+J2R-1 low False hull interval 0.41304088859659494 1.558228485093375
+J2R1 low True hull interval 0.38611449028542527 1.5849699357330687
+  pass29 scalar/secant first resolved 0 0 final positive
+  pass31 scalar/secant first resolved 1 1 final positive
+  fail5 scalar/secant first resolved 1 1 final negative
+  fail6 scalar/secant first resolved 1 1 final negative
+J3R-1 low False hull interval 0.42364002832228376 1.5282786530904238
+J3R1 low False hull interval 0.441807940800438 1.5038454008898647
+J4R-1 low False hull interval 0.5459931187965137 1.4284317561659834
+J4R1 low False hull interval 0.5370242385610896 1.4504672535195997
+J5R-1 low False hull interval 0.6403166046369341 1.3961123330245602
+J5R1 low False hull interval 0.641666928715908 1.301179535252446
+J6R-1 low False hull interval 0.8255290845896461 1.2088597313036047
+J6R1 low False hull interval 0.815176292848266 1.231747242403943
+J7R-1 low False hull interval 0.8833644009415045 1.0904228686681972
+J7R1 low False hull interval 0.8826167168918225 1.089160173833627
+J8R1 low False hull interval 0.9999999987675258 0.9999999987675258
+EXACT HULL AUDIT True [('pass29', 'positive'), ('pass31', 'positive'), ('fail5', 'negative'), ('fail6', 'negative')] 9.429641113000002

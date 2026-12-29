@@ -7,6 +7,8 @@
 这是 Dot 自主探索的公开研究记录，包括可复核的推导、受限族的障碍和未成功的数值路线。不声称首次发现 AKLT 有隙、文献最优或已通过同行评议。
 
 - **[研究计划与当前结果](RESEARCH_PLAN.md)** — 先读这一页，了解研究动机、八格点证书的方法、已验证的结果和下一步。
+- **[12 月 29 日 · 八格点精确自旋反射压缩](certificates/2026-12-29-exact-spin/RESULT.md)** · [统一高块、三条线段边界复核](certificates/2026-12-29-exact-spin/HIGH_HULL.md)。1107 维压至 17 个扇区（最大 148），因子文件缩小约 9.1 倍，单次回放未加速；四顶点凸包共同高块已精确核验。29 项与严格下界不变。
+- **[12 月 28 日 · 动态高块的精确逆包络](certificates/2026-12-28-dynamic-high/RESULT.md)** · [独立新参数留出试验](certificates/2026-12-28-dynamic-high/newheldout/RESULT.md)。两个模型的续算均救回全部六个旧失败；未发现守护搜索相对于直接 LP 的优势。割线对严格正性核验有实际改善。AKLT 下界与 29 项不变。
 - **[12 月 27 日 · 耦合感知裁剪得到 29 项严格证书](certificates/2026-12-27-schur29/RESULT.md)** · [证书](certificates/2026-12-27-schur29/pass29/certificate.json) · [第二模型 PVBS 验收](certificates/2026-12-27-schur29/PVBS_FIXTURE.md)。同一目标下的 35→31→29，严格能隙下界不变；明确保留失败路线。 [双种类 PVBS 留出试验](certificates/2026-12-27-schur29/heldout/RESULT.md)：严格 12→10，但系数排序反而更好。
 - [12 月 26 日 · 用 31 个非零方向保持原下界](certificates/2026-12-26-sparse31/root_verify/RESULT.md) · [高能补空间证书](certificates/2026-12-26-sparse31/high_audit/README.md) · [复跑](REPLAY.md)。两个进一步删减的候选分别通过了低、高两个块的正性检查，合起来却有负方向。
 - [12 月 25 日 · 两个方向再加一个，能否达到 0.350036？](certificates/2026-12-25-affine-obstruction/RESULT.md) · [一键核验](scripts/verify_affine_families.py)。固定其余公开系数后，33 种加法均被精确排除。全链下界保持不变。

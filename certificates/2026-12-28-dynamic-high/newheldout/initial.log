@@ -1,0 +1,18 @@
+independent directions 12 [[0], [1], [2], [0, 1], [0, 2], [1, 2], [0, 1, 0], [0, 1, 2], [0, 2, 1], [1, 0, 1], [1, 2, 1], [2, 1, 2]]
+FROZEN {'magnitude': [[1, 9], [1, 11], [0, 1], [1, 6], [9, 11], [0, 9]], 'diagonal': [[4, 8], [1, 4], [8, 9], [1, 9], [4, 9], [1, 8]], 'coupling': [[1, 9], [8, 9], [1, 8], [8, 11], [1, 10], [9, 11]]} [[1, 0], [0, 1], [0, 2], [2, 0]]
+[1, 9] 16 0.00034963444754644465 already positive
+[1, 11] 25 0.0005929731134094421 already positive
+[0, 1] 25 -0.00575127727408019 initial LP nonpositive
+[1, 6] 25 -0.002427438122341416 initial LP nonpositive
+[9, 11] 21 5.7144021366572445e-05 already positive
+[0, 9] 25 -0.0004898462646063934 initial LP nonpositive
+[4, 8] 25 0.0007201250108034496 already positive
+[1, 4] 14 0.0003548644058162866 already positive
+[8, 9] 25 -0.002800934487681454 initial LP nonpositive
+[4, 9] 25 1.962416584477554e-05 already positive
+[1, 8] 25 -0.0022934902878906952 initial LP nonpositive
+[8, 11] 24 0.00011131106261309035 already positive
+[1, 10] 25 -0.0015821304036818195 initial LP nonpositive
+magnitude direct 3 repair 0 LP rounds 137
+diagonal direct 4 repair 0 LP rounds 130
+coupling direct 3 repair 0 LP rounds 136

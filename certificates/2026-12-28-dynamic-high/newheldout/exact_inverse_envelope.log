@@ -1,0 +1,7 @@
+[0, 1] exact lower0 True exact lower1 True sectors 21 secs 2.7995251160000407
+[1, 6] exact lower0 False exact lower1 True sectors 21 secs 5.735929515000066
+[0, 9] exact lower0 False exact lower1 False sectors 21 secs 7.700390944000105
+[8, 9] exact lower0 False exact lower1 True sectors 21 secs 10.46775286500008
+[1, 8] exact lower0 False exact lower1 True sectors 21 secs 13.374678313000004
+[1, 10] exact lower0 True exact lower1 True sectors 21 secs 16.220066622000104
+Exact interval checks complete; secant sufficient 5 of 6 constant 2
