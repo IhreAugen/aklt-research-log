@@ -123,3 +123,59 @@ python exact_inverse_envelope.py
     python -B certificates/2026-12-29-exact-spin/exact_spin.py --reflection --boundary-audit
 
 前四项精确重放 9/17 块正性及四个正负控制。第五项整体高块守护预期 False（失败保留），第六/七项预期 True 且 4 顶点正负符号正确，三线段夹逼宽度 2^-20，最后一项直接独立核验 3 个正端和 3 个负端。复跑不要加 --generate 或 --scan-generate。不调用生成阶段的 Cholesky/特征值算法。详见 [分块](certificates/2026-12-29-exact-spin/RESULT.md) 与 [高块](certificates/2026-12-29-exact-spin/HIGH_HULL.md)。
+
+
+## 12 月 30 日曲率及自旋分区
+
+仓库根目录设单线程，然后进行既有高块守护及新证明的精确重放（均不调用 LP/浮点谱/Cholesky）：
+
+```sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -B scripts/verify_z7.py
+python -B certificates/2026-12-29-exact-spin/exact_spin.py --reflection --hull-repair
+python -B certificates/2026-12-29-exact-spin/exact_spin.py --reflection --curvature-audit
+python -B certificates/2026-12-29-exact-spin/exact_spin.py --reflection --dual-expand --full-j1-audit --full-space-audit
+```
+
+预期最后一项完整核验 18 个低自旋过滤种子、20 个新增非零过滤方向与原 35 方向的独立性、旧字典高块限制满秩、43 项及 36 项精确因子各 17 块、36 项的独立 1107 维积基因子、纯自旋 0 的全族障碍和七个选定自旋 1 方向的无盒限制对偶，并从原积基核对 8 个整数见证；再核验三个对偶引导三次字构成的纯自旋 1 扩展正证书与完整自旋 1 基的对偶响应。物理提升裕量严格大于 10⁻⁸，原 29 项解的精确上估计 1.3316610994×10⁻¹⁰。最后的精确对偶值约 8.932508775×10⁻⁹，严格低于目标。参见 [当日说明](certificates/2026-12-30-curvature/RESULT.md)。不加 `--generate`、`--sparse-generate` 或 `--j1-generate`。
+
+## 12 月 31 日重数秩、逆二次型锥及端项
+
+从仓库根目录执行（所有冻结向量、整数合同、因子和有理解重新核验，不执行数值搜索）：
+
+```sh
+sh certificates/2026-12-31-multiplet/replay.sh
+```
+
+如只需新秩一较强裕量与两端的独立复跑：
+
+```sh
+OPENBLAS_NUM_THREADS=1 python -B certificates/2026-12-29-exact-spin/exact_spin.py --reflection --multiplet-target-sweep
+OPENBLAS_NUM_THREADS=1 python -B certificates/2026-12-29-exact-spin/exact_spin.py --reflection --multiplet-sweep-boundary
+```
+
+预期 17 块严格正裕量超过 2×10⁻⁷，两端超过 19×10⁻⁶。其他检查包括 2016 维对偶秩及物理价格、四/三方向对照、四负基准与低秩 Schur 惯性、六固定单方向全域系数排除、真正秩一候选的连续区间、全部 j=1 消去见证、邻接通道价格、实际九格点融合秩，以及全自旋纯态核枚举所得三个精确见证和 97 个核在 0.38 处的严格分离证书。只有带相应 --generate 标志时才重做冻结证书候选生成，发布核验不要使用该标志。另有明确命名的 --multiplet-escape-preflight 与 --multiplet-escape-search 是有界数值探索（不是本复跑入口的一部分）。[结果和适用范围](certificates/2026-12-31-multiplet/RESULT.md)。
+
+## 12 月 31 日第二阶段：对偶秩、必要扇区与权重
+
+从仓库根目录运行：
+
+    sh certificates/2026-12-31-multiplet/replay_block2.sh
+
+独立核验单块秩一/二重构、跨块秩二见证、17 个独立正证书、群/对/三元覆盖、14 环全部磁级、模素数满秩、两种定量权重界、0.3502 三必要块、两个精确秩三见证、0.350124 的已有覆盖；以及 45 个已知可解 PVBS 对照。不要加生成选项。有限有理网格的未通过分支不作为精确不可行性结论。[第二阶段](certificates/2026-12-31-multiplet/RESULT_BLOCK2.md)。
+
+
+## 2027-01-01 第一阶段：完整通道消元与结构化缺陷
+
+[结果](certificates/2027-01-01-core/RESULT.md) · [结构证明](certificates/2027-01-01-core/STRUCTURE.md)。在原 requirements.txt 基础上安装新目录 requirements-extra.txt 的 FLINT/MPMath。
+
+```bash
+sh certificates/2027-01-01-core/replay.sh
+```
+
+默认只独立重建已有证据、系数和精确 Gram 因子；不启动新优化。完整缺陷约束与 Krylov 商为整数重放，主子式不依赖浮点广义本征值。数值 Newton 候选、失败及线搜索记录单独保留。
+
+
+## 2027-01-01 第二阶段：有限 LTI 对偶非提升族
+
+[结果](certificates/2027-01-01-core/RESULT_BLOCK2.md) · [精确提升判据](certificates/2027-01-01-core/PROJECTED_LIFT.md) · [确定性缝合障碍](certificates/2027-01-01-core/SEWING_OBSTRUCTION.md)。同一 replay.sh 新增完整四扇区严格正性复核和五个偶数窗口的整数反例、四格点线性提升/Schur 复核、有理 MPS 迹距离和质量夹逼；无重新运行数值优化。

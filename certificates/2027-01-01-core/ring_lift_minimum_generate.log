@@ -1,0 +1,15 @@
+exact ground-excited invariant block 0 15 max integer 2
+exact ground-excited invariant block 1 42 max integer 1
+exact ground/excited cross response 10 of 57
+exact ground/excited cross response 20 of 57
+exact ground/excited cross response 30 of 57
+exact ground/excited cross response 40 of 57
+exact ground/excited cross response 50 of 57
+Gram rows 10
+Gram rows 20
+Gram rows 30
+Gram rows 40
+Gram rows 50
+exact full Gram rank 47
+minimum exact ground trace/endpoint 22.716153352372693 actual 22.717946590555467 rank 47
+PASS complete invariant raw lift minimum

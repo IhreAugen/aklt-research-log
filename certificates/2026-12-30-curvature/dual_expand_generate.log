@@ -1,0 +1,112 @@
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 1.8408515060000354
+exact commutator and block compressions PASS 6.619791189000011
+family cache: all 38 ingredients commute and are exact 5.107023066000011
+filter 2 0 entries 542294 affected [[1, -1], [1, 1], [2, -1], [2, 1], [3, -1], [3, 1], [4, -1], [4, 1], [5, -1], [5, 1], [6, -1], [6, 1], [7, -1], [7, 1]]
+filter 2 1 entries 539112 affected [[1, -1], [1, 1], [2, -1], [2, 1], [3, -1], [3, 1], [4, -1], [4, 1], [5, -1], [5, 1], [6, -1], [6, 1], [7, -1], [7, 1]]
+filter 3 0 entries 547026 affected [[2, -1], [2, 1], [3, -1], [3, 1], [4, -1], [4, 1], [5, -1], [5, 1], [6, -1], [6, 1], [7, -1], [7, 1]]
+filter 3 1 entries 543992 affected [[2, -1], [2, 1], [3, -1], [3, 1], [4, -1], [4, 1], [5, -1], [5, 1], [6, -1], [6, 1], [7, -1], [7, 1]]
+filter 4 0 entries 547026 affected [[3, -1], [3, 1], [4, -1], [4, 1], [5, -1], [5, 1], [6, -1], [6, 1], [7, -1], [7, 1]]
+filter 4 1 entries 543992 affected [[3, -1], [3, 1], [4, -1], [4, 1], [5, -1], [5, 1], [6, -1], [6, 1], [7, -1], [7, 1]]
+filter 5 0 entries 547026 affected [[4, -1], [4, 1], [5, -1], [5, 1], [6, -1], [6, 1], [7, -1], [7, 1]]
+filter 5 1 entries 543992 affected [[4, -1], [4, 1], [5, -1], [5, 1], [6, -1], [6, 1], [7, -1], [7, 1]]
+filter 6 0 entries 497094 affected [[5, -1], [5, 1], [6, -1], [6, 1], [7, -1], [7, 1]]
+filter 6 1 entries 492744 affected [[5, -1], [5, 1], [6, -1], [6, 1], [7, -1], [7, 1]]
+filter 7 0 entries 0 affected []
+filter 7 1 entries 0 affected []
+high-spin rank lower bound 41 new pivot columns [35, 36, 37, 38, 39, 40]
+PASS exact spin-support filters
+low-only filter 0 0 221052 [[1, -1], [1, 1]]
+low-only filter 0 1 221376 [[1, -1], [1, 1]]
+low-only filter 0 2 222048 [[1, -1], [1, 1]]
+low-only filter 0 3 272704 [[1, -1], [1, 1]]
+low-only filter 0 4 259264 [[1, -1], [1, 1]]
+low-only filter 0 5 276008 [[1, -1], [1, 1]]
+low-only filter 0 6 0 []
+low-only filter 0 7 259404 [[1, -1], [1, 1]]
+low-only filter 0 8 0 []
+low-only filter 1 0 475294 [[0, -1], [0, 1], [1, -1], [1, 1], [2, -1], [2, 1]]
+low-only filter 1 1 470368 [[0, -1], [0, 1], [1, -1], [1, 1], [2, -1], [2, 1]]
+low-only filter 1 2 472284 [[0, -1], [0, 1], [1, -1], [1, 1], [2, -1], [2, 1]]
+low-only filter 1 3 633528 [[0, -1], [0, 1], [1, -1], [1, 1], [2, -1], [2, 1]]
+low-only filter 1 4 568524 [[0, -1], [0, 1], [1, -1], [1, 1], [2, -1], [2, 1]]
+low-only filter 1 5 649422 [[0, -1], [0, 1], [1, -1], [1, 1], [2, -1], [2, 1]]
+low-only filter 1 6 0 []
+low-only filter 1 7 568830 [[0, -1], [0, 1], [1, -1], [1, 1], [2, -1], [2, 1]]
+low-only filter 1 8 0 []
+low-only rank 55
+PASS independent seven-site pair/Clebsch reconstruction: all 18 seeds, exact tensor embedding 3.50938111500011
+old correction restriction 100003 J>=3 35
+old correction restriction 100003 J>=4 35
+old correction restriction 100003 J>=5 35
+old correction restriction 100003 J<=2 35
+old correction restriction 100003 J=0 35
+old correction restriction 100003 J=1 35
+old correction restriction 100003 J=2 35
+old correction restriction 100003 J=3 35
+old correction restriction 100003 J=4 35
+old correction restriction 100003 J=5 35
+old correction restriction 100003 J=6 27
+old correction restriction 100003 J=7 8
+old correction restriction 100003 J=8 0
+old correction restriction 100019 J>=3 35
+old correction restriction 100019 J>=4 35
+old correction restriction 100019 J>=5 35
+old correction restriction 100019 J<=2 35
+old correction restriction 100019 J=0 35
+old correction restriction 100019 J=1 35
+old correction restriction 100019 J=2 35
+old correction restriction 100019 J=3 35
+old correction restriction 100019 J=4 35
+old correction restriction 100019 J=5 35
+old correction restriction 100019 J=6 27
+old correction restriction 100019 J=7 8
+old correction restriction 100019 J=8 0
+PASS old-dictionary exact sector-restriction rank audit
+candidate selected: nonzero added 14 numeric min 5.0280209629294765e-08
+PASS targeted block (0, -1) 9.681414003886832e-12
+PASS targeted block (0, 1) 9.603624941613917e-12
+PASS targeted block (1, -1) 8.81288463319951e-12
+PASS targeted block (1, 1) 9.070104664461178e-12
+PASS targeted block (2, -1) 8.848430707786698e-12
+PASS targeted block (2, 1) 8.639927058163447e-12
+PASS targeted block (3, -1) 8.869560397223438e-12
+PASS targeted block (3, 1) 9.042493426863314e-12
+PASS targeted block (4, -1) 9.39281461426131e-12
+PASS targeted block (4, 1) 9.352714019066773e-12
+PASS targeted block (5, -1) 9.631975720687467e-12
+PASS targeted block (5, 1) 9.634432575434013e-12
+PASS targeted block (6, -1) 9.884311654251405e-12
+PASS targeted block (6, 1) 9.870821235624867e-12
+PASS targeted block (7, -1) 9.9432897412807e-12
+PASS targeted block (7, 1) 9.953174738544767e-12
+PASS targeted block (8, 1) 9.995136000958356e-12
+PASS target margin > 1e-08 old margin <= 1.3316610993882256e-10
+sparse candidate: new terms 7 selection greedy
+PASS sparse targeted (0, -1) 9.741209836983884e-12
+PASS sparse targeted (0, 1) 9.597370038345066e-12
+PASS sparse targeted (1, -1) 8.812894048985364e-12
+PASS sparse targeted (1, 1) 9.094973631883618e-12
+PASS sparse targeted (2, -1) 8.921828811945749e-12
+PASS sparse targeted (2, 1) 8.822293207100218e-12
+PASS sparse targeted (3, -1) 8.869560397223438e-12
+PASS sparse targeted (3, 1) 9.042493426863314e-12
+PASS sparse targeted (4, -1) 9.39281461426131e-12
+PASS sparse targeted (4, 1) 9.352714019066773e-12
+PASS sparse targeted (5, -1) 9.631975720687467e-12
+PASS sparse targeted (5, 1) 9.634432575434013e-12
+PASS sparse targeted (6, -1) 9.884311654251405e-12
+PASS sparse targeted (6, 1) 9.870821235624867e-12
+PASS sparse targeted (7, -1) 9.9432897412807e-12
+PASS sparse targeted (7, 1) 9.953174738544767e-12
+PASS sparse targeted (8, 1) 9.995136000958356e-12
+PASS sparse targeted lift and full j=0-only obstruction 7
+PASS full product-basis contractions: all 8 weighted rays and seven directions
+PASS independent rational j1-only seven-direction upper bound 8.932508774998471e-09
+dual expand: exact nonzero responses 17 out of 17
+expanded group dual [[1, 0, 1], [0, 1, 2], [1, 3, 2]]
+expanded group lex [[0, 1, 0], [0, 1, 2], [0, 1, 3]]
+dual expansion refit dual 0.01 best 1.6525979526715443e-08
+dual expansion refit dual 0.1 best 2.5701836758726045e-08
+dual expansion refit lex 0.01 best 9.86062978979774e-09
+dual expansion refit lex 0.1 best 1.6086917553712757e-08
+PASS exact expanded pure j1 certificate dual 10

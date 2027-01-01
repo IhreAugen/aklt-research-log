@@ -55,6 +55,12 @@ p=Path(__file__).resolve().parent
 src=p.parent/'2026-12-26-sparse31'
 cases=[('pass29',dpath/'certificate.json'),('pass31',src/'root_verify/omit13_16_17_28/certificate.json'),
        ('fail5',src/'high_audit/fail5/certificate.json'),('fail6',src/'high_audit/fail6/certificate.json')]
+if args.spin_filter_audit or args.targeted_audit:
+    exec(compile((p.parent/'2026-12-30-curvature'/'spin_filter_audit.py').read_text(),'spin_filter_audit.py','exec'))
+    sys.exit(0)
+if args.curvature_audit:
+    exec(compile((p.parent/'2026-12-30-curvature'/'curvature_audit.py').read_text(),'curvature_audit.py','exec'))
+    sys.exit(0)
 if args.boundary_audit:
     exec(compile((p/'boundary_audit.py').read_text(),'boundary_audit.py','exec'))
     sys.exit(0)

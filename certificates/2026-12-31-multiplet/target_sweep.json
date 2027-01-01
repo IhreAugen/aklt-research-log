@@ -1,0 +1,111 @@
+{
+  "records": [
+    {
+      "target": "1/50000000",
+      "status": "candidate_gate_pass",
+      "minimum": 6.20591000154306e-08,
+      "even_sign_count": 8,
+      "odd_sign_count": 8,
+      "overlapping_pairs": 10,
+      "file": "target_sweep_00.json"
+    },
+    {
+      "target": "1/20000000",
+      "status": "candidate_gate_pass",
+      "minimum": 1.8480584489981478e-07,
+      "even_sign_count": 8,
+      "odd_sign_count": 8,
+      "overlapping_pairs": 8,
+      "file": "target_sweep_01.json"
+    },
+    {
+      "target": "1/10000000",
+      "status": "candidate_gate_pass",
+      "minimum": 2.415976628782251e-07,
+      "even_sign_count": 8,
+      "odd_sign_count": 7,
+      "overlapping_pairs": 6,
+      "file": "target_sweep_02.json"
+    },
+    {
+      "target": "1/5000000",
+      "status": "candidate_gate_pass",
+      "minimum": 3.055477346616777e-07,
+      "even_sign_count": 5,
+      "odd_sign_count": 5,
+      "overlapping_pairs": 2,
+      "file": "target_sweep_03.json"
+    },
+    {
+      "target": "1/2500000",
+      "status": "bounded_search_no_gate_pass",
+      "minimum": 0.0,
+      "even_sign_count": 3,
+      "odd_sign_count": 2,
+      "overlapping_pairs": 0,
+      "file": "target_sweep_04.json"
+    },
+    {
+      "target": "1/1250000",
+      "status": "bounded_search_no_gate_pass",
+      "minimum": 0.0,
+      "even_sign_count": 2,
+      "odd_sign_count": 1,
+      "overlapping_pairs": 0,
+      "file": "target_sweep_05.json"
+    },
+    {
+      "target": "1/1000000",
+      "status": "bounded_search_no_gate_pass",
+      "minimum": 0.0,
+      "even_sign_count": 2,
+      "odd_sign_count": 1,
+      "overlapping_pairs": 0,
+      "file": "target_sweep_06.json"
+    },
+    {
+      "target": "3/2000000",
+      "status": "bounded_search_no_gate_pass",
+      "minimum": 0.0,
+      "even_sign_count": 2,
+      "odd_sign_count": 0,
+      "overlapping_pairs": 0,
+      "file": "target_sweep_07.json"
+    },
+    {
+      "target": "1/500000",
+      "status": "bounded_search_no_gate_pass",
+      "minimum": 0.0,
+      "even_sign_count": 1,
+      "odd_sign_count": 0,
+      "overlapping_pairs": 0,
+      "file": "target_sweep_08.json"
+    },
+    {
+      "target": "1/400000",
+      "status": "bounded_search_no_gate_pass",
+      "minimum": 0.0,
+      "even_sign_count": 1,
+      "odd_sign_count": 0,
+      "overlapping_pairs": 0,
+      "file": "target_sweep_09.json"
+    },
+    {
+      "target": "7/2500000",
+      "status": "bounded_search_no_gate_pass",
+      "minimum": 0.0,
+      "even_sign_count": 1,
+      "odd_sign_count": 0,
+      "overlapping_pairs": 0,
+      "file": "target_sweep_10.json"
+    },
+    {
+      "target": "29/10000000",
+      "status": "universal_rank_one_excluded",
+      "rank_ceiling": "1424457/500000000000"
+    }
+  ],
+  "selected_target": "1/5000000",
+  "selection": "largest predefined grid level whose best numeric margin exceeds 1.05 times that level (and 2e-8 absolute floor)",
+  "universal_rank_ceiling": "1424457/500000000000"
+}

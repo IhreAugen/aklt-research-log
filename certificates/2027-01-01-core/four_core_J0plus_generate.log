@@ -1,0 +1,49 @@
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 2.352109034000023
+exact commutator and block compressions PASS 9.528641407000123
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821919e-09 1.14617336e-09 7.66744395e-10 1.47119976e-11
+ 1.40668033e-17 6.43773374e-18] Gram condition 371170.3535943291 162.09757940600022
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 26.172362894000116
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+exclusive channel restriction E {'side': 'E', 'original_dimension': 148, 'exact_channel_rank': 45, 'restriction_dimension': 103}
+exclusive channel restriction O {'side': 'O', 'original_dimension': 148, 'exact_channel_rank': 39, 'restriction_dimension': 109}
+four_core_J0plus warm seed exclusive_core -0.0046431241073339
+four_core_J0plus LBFGS {'method': 'LBFGS', 'iterations': 600, 'minimum': -2.627525347485905e-06, 'best': -2.5993315208187266e-06, 'loss': 8.39565736857031e-12, 'grad': 3.046767369337817e-08}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 0, 'minimum': -2.6272336895628667e-06, 'best': -2.5993315208187266e-06, 'loss': 8.395270977140433e-12, 'grad': 3.631303466685201e-08, 'step': 0.0001220703125, 'damping': 1e-09, 'hvp': 499, 'cg_status': 0, 'negative_modes': [1, 1, 1, 1, 1]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 1, 'minimum': -2.461693440863854e-06, 'best': -2.299577967062234e-06, 'loss': 7.399254271144652e-12, 'grad': 1.0459913876710327e-07, 'step': 0.125, 'damping': 2e-09, 'hvp': 607, 'cg_status': 0, 'negative_modes': [1, 1, 1, 1, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 2, 'minimum': -2.3382360327488688e-06, 'best': -2.299577967062234e-06, 'loss': 7.137643988424909e-12, 'grad': 1.0343769436548949e-06, 'step': 0.125, 'damping': 4e-09, 'hvp': 607, 'cg_status': 0, 'negative_modes': [1, 1, 1, 1, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 3, 'minimum': -2.0335953493851983e-06, 'best': -2.0335953493851983e-06, 'loss': 5.1657765600897115e-12, 'grad': 5.914927075315642e-07, 'step': 0.5, 'damping': 8e-09, 'hvp': 709, 'cg_status': 0, 'negative_modes': [1, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 4, 'minimum': -1.962558400444069e-06, 'best': -1.962558400444069e-06, 'loss': 4.7443118014827865e-12, 'grad': 5.244172947944365e-07, 'step': 0.125, 'damping': 2.8e-09, 'hvp': 709, 'cg_status': 0, 'negative_modes': [1, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 5, 'minimum': -1.937406423177239e-06, 'best': -1.937406423177239e-06, 'loss': 4.594041766875177e-12, 'grad': 4.932658149142492e-07, 'step': 0.0625, 'damping': 5.6e-09, 'hvp': 709, 'cg_status': 0, 'negative_modes': [1, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 6, 'minimum': -1.9192720029349552e-06, 'best': -1.9192720029349552e-06, 'loss': 4.483016696381552e-12, 'grad': 4.6385973837031484e-07, 'step': 0.0625, 'damping': 1.12e-08, 'hvp': 709, 'cg_status': 0, 'negative_modes': [1, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 7, 'minimum': -1.9160298608920314e-06, 'best': -1.912797635294744e-06, 'loss': 4.462318742536538e-12, 'grad': 4.5669338794627636e-07, 'step': 0.015625, 'damping': 2.24e-08, 'hvp': 709, 'cg_status': 0, 'negative_modes': [1, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 8, 'minimum': -1.913645297103603e-06, 'best': -1.9112687407668387e-06, 'loss': 4.446304393800285e-12, 'grad': 4.4962622931307245e-07, 'step': 0.015625, 'damping': 4.48e-08, 'hvp': 709, 'cg_status': 0, 'negative_modes': [1, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 9, 'minimum': -1.9131997807796136e-06, 'best': -1.9112687407668387e-06, 'loss': 4.443138532917444e-12, 'grad': 4.4787342523024085e-07, 'step': 0.00390625, 'damping': 8.96e-08, 'hvp': 709, 'cg_status': 0, 'negative_modes': [1, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 10, 'minimum': -1.91286056123228e-06, 'best': -1.9104961333555357e-06, 'loss': 4.441015768412234e-12, 'grad': 4.672804784916939e-07, 'step': 0.00390625, 'damping': 1.792e-07, 'hvp': 709, 'cg_status': 0, 'negative_modes': [1, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 11, 'minimum': -1.86190380257292e-06, 'best': -1.86190380257292e-06, 'loss': 4.124266908589918e-12, 'grad': 3.155231652423427e-07, 'step': 1.0, 'damping': 3.584e-07, 'hvp': 832, 'cg_status': 0, 'negative_modes': [2, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 12, 'minimum': -1.80859954425633e-06, 'best': -1.80859954425633e-06, 'loss': 3.9425288906909004e-12, 'grad': 7.300236771688327e-07, 'step': 1.0, 'damping': 1.2544e-07, 'hvp': 832, 'cg_status': 0, 'negative_modes': [2, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 13, 'minimum': -1.757504650531109e-06, 'best': -1.757504650531109e-06, 'loss': 3.615804859767693e-12, 'grad': 3.1573223620747404e-07, 'step': 1.0, 'damping': 4.3903999999999994e-08, 'hvp': 832, 'cg_status': 0, 'negative_modes': [2, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 14, 'minimum': -1.6936824413506853e-06, 'best': -1.630958898115432e-06, 'loss': 3.390130682947671e-12, 'grad': 6.184068817204121e-07, 'step': 0.5, 'damping': 1.53664e-08, 'hvp': 832, 'cg_status': 0, 'negative_modes': [2, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 15, 'minimum': -1.5401274073348858e-06, 'best': -1.5401274073348858e-06, 'loss': 2.7463813788566584e-12, 'grad': 1.811286189155698e-07, 'step': 1.0, 'damping': 5.378239999999999e-09, 'hvp': 832, 'cg_status': 0, 'negative_modes': [2, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 16, 'minimum': -1.2528644237629805e-06, 'best': -1.2528644237629805e-06, 'loss': 2.124757110847697e-12, 'grad': 1.1508261784658401e-06, 'step': 1.0, 'damping': 1.8823839999999995e-09, 'hvp': 832, 'cg_status': 0, 'negative_modes': [2, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 17, 'minimum': -8.940580023179552e-07, 'best': -8.940580023179552e-07, 'loss': 1.24838898477496e-12, 'grad': 6.326440635614525e-07, 'step': 1.0, 'damping': 6.588343999999997e-10, 'hvp': 832, 'cg_status': 0, 'negative_modes': [2, 1, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 18, 'minimum': -6.909305313586321e-07, 'best': -6.909305313586321e-07, 'loss': 7.22844871832433e-13, 'grad': 7.277628343990635e-07, 'step': 0.5, 'damping': 2.305920399999999e-10, 'hvp': 939, 'cg_status': 0, 'negative_modes': [2, 2, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 19, 'minimum': -3.150450664838987e-07, 'best': -3.150450664838987e-07, 'loss': 1.4889569651718006e-13, 'grad': 7.006056259515206e-08, 'step': 1.0, 'damping': 8.070721399999995e-11, 'hvp': 939, 'cg_status': 0, 'negative_modes': [2, 2, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 20, 'minimum': -4.094362942544473e-07, 'best': -3.150450664838987e-07, 'loss': 1.2688673466151146e-13, 'grad': 5.226040450931278e-07, 'step': 1.0, 'damping': 2.8247524899999983e-11, 'hvp': 939, 'cg_status': 0, 'negative_modes': [2, 2, 1, 2, 2]}
+four_core_J0plus Newton {'method': 'Newton', 'iteration': 21, 'minimum': 8.766773621129183e-09, 'best': 8.766773621129183e-09, 'loss': 5.498362352788137e-16, 'grad': 2.0004298799353887e-08, 'step': 1.0, 'damping': 1e-11, 'hvp': 939, 'cg_status': 0, 'negative_modes': [2, 2, 1, 2, 2]}
+PASS core Newton record [('four_core_J0plus', 'rounding_failed_no_certificate')]

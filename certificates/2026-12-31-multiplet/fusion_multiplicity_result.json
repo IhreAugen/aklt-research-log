@@ -1,0 +1,351 @@
+{
+  "records": [
+    {
+      "exterior_sites": 1,
+      "site_count": 8,
+      "magnetization_zero_dimension": 1107,
+      "total_spin": 0,
+      "reflection": -1,
+      "fusion_multiplicity": 1,
+      "branch_ranks": [
+        {
+          "exterior_spin": 1,
+          "rank": 1,
+          "allowed": true
+        }
+      ],
+      "response_rank_lower_mod_100019": 1,
+      "response_rank_upper_by_exact_branch_sum": 1,
+      "exact_reflection_sign": true,
+      "vector_norm2": "24016115760"
+    },
+    {
+      "exterior_sites": 1,
+      "site_count": 8,
+      "magnetization_zero_dimension": 1107,
+      "total_spin": 0,
+      "reflection": 1,
+      "fusion_multiplicity": 1,
+      "branch_ranks": [
+        {
+          "exterior_spin": 1,
+          "rank": 1,
+          "allowed": true
+        }
+      ],
+      "response_rank_lower_mod_100019": 1,
+      "response_rank_upper_by_exact_branch_sum": 1,
+      "exact_reflection_sign": true,
+      "vector_norm2": "284716913040"
+    },
+    {
+      "exterior_sites": 1,
+      "site_count": 8,
+      "magnetization_zero_dimension": 1107,
+      "total_spin": 1,
+      "reflection": -1,
+      "fusion_multiplicity": 1,
+      "branch_ranks": [
+        {
+          "exterior_spin": 1,
+          "rank": 1,
+          "allowed": true
+        }
+      ],
+      "response_rank_lower_mod_100019": 1,
+      "response_rank_upper_by_exact_branch_sum": 1,
+      "exact_reflection_sign": true,
+      "vector_norm2": "55680387840"
+    },
+    {
+      "exterior_sites": 1,
+      "site_count": 8,
+      "magnetization_zero_dimension": 1107,
+      "total_spin": 1,
+      "reflection": 1,
+      "fusion_multiplicity": 1,
+      "branch_ranks": [
+        {
+          "exterior_spin": 1,
+          "rank": 1,
+          "allowed": true
+        }
+      ],
+      "response_rank_lower_mod_100019": 1,
+      "response_rank_upper_by_exact_branch_sum": 1,
+      "exact_reflection_sign": true,
+      "vector_norm2": "38175790800"
+    },
+    {
+      "exterior_sites": 1,
+      "site_count": 8,
+      "magnetization_zero_dimension": 1107,
+      "total_spin": 2,
+      "reflection": -1,
+      "fusion_multiplicity": 1,
+      "branch_ranks": [
+        {
+          "exterior_spin": 1,
+          "rank": 1,
+          "allowed": true
+        }
+      ],
+      "response_rank_lower_mod_100019": 1,
+      "response_rank_upper_by_exact_branch_sum": 1,
+      "exact_reflection_sign": true,
+      "vector_norm2": "3450647760"
+    },
+    {
+      "exterior_sites": 1,
+      "site_count": 8,
+      "magnetization_zero_dimension": 1107,
+      "total_spin": 2,
+      "reflection": 1,
+      "fusion_multiplicity": 1,
+      "branch_ranks": [
+        {
+          "exterior_spin": 1,
+          "rank": 1,
+          "allowed": true
+        }
+      ],
+      "response_rank_lower_mod_100019": 1,
+      "response_rank_upper_by_exact_branch_sum": 1,
+      "exact_reflection_sign": true,
+      "vector_norm2": "3947474782944"
+    },
+    {
+      "exterior_sites": 2,
+      "site_count": 9,
+      "magnetization_zero_dimension": 3139,
+      "total_spin": 0,
+      "reflection": -1,
+      "fusion_multiplicity": 1,
+      "branch_ranks": [
+        {
+          "exterior_spin": 0,
+          "rank": 0,
+          "allowed": false
+        },
+        {
+          "exterior_spin": 1,
+          "rank": 1,
+          "allowed": true
+        },
+        {
+          "exterior_spin": 2,
+          "rank": 0,
+          "allowed": false
+        }
+      ],
+      "response_rank_lower_mod_100019": 1,
+      "response_rank_upper_by_exact_branch_sum": 1,
+      "exact_reflection_sign": true,
+      "vector_norm2": "57508920"
+    },
+    {
+      "exterior_sites": 2,
+      "site_count": 9,
+      "magnetization_zero_dimension": 3139,
+      "total_spin": 0,
+      "reflection": 1,
+      "fusion_multiplicity": 1,
+      "branch_ranks": [
+        {
+          "exterior_spin": 0,
+          "rank": 0,
+          "allowed": false
+        },
+        {
+          "exterior_spin": 1,
+          "rank": 1,
+          "allowed": true
+        },
+        {
+          "exterior_spin": 2,
+          "rank": 0,
+          "allowed": false
+        }
+      ],
+      "response_rank_lower_mod_100019": 1,
+      "response_rank_upper_by_exact_branch_sum": 1,
+      "exact_reflection_sign": true,
+      "vector_norm2": "42731640"
+    },
+    {
+      "exterior_sites": 2,
+      "site_count": 9,
+      "magnetization_zero_dimension": 3139,
+      "total_spin": 1,
+      "reflection": -1,
+      "fusion_multiplicity": 3,
+      "branch_ranks": [
+        {
+          "exterior_spin": 0,
+          "rank": 1,
+          "allowed": true
+        },
+        {
+          "exterior_spin": 1,
+          "rank": 1,
+          "allowed": true
+        },
+        {
+          "exterior_spin": 2,
+          "rank": 1,
+          "allowed": true
+        }
+      ],
+      "response_rank_lower_mod_100019": 3,
+      "response_rank_upper_by_exact_branch_sum": 3,
+      "exact_reflection_sign": true,
+      "vector_norm2": "152626068000"
+    },
+    {
+      "exterior_sites": 2,
+      "site_count": 9,
+      "magnetization_zero_dimension": 3139,
+      "total_spin": 1,
+      "reflection": 1,
+      "fusion_multiplicity": 3,
+      "branch_ranks": [
+        {
+          "exterior_spin": 0,
+          "rank": 1,
+          "allowed": true
+        },
+        {
+          "exterior_spin": 1,
+          "rank": 1,
+          "allowed": true
+        },
+        {
+          "exterior_spin": 2,
+          "rank": 1,
+          "allowed": true
+        }
+      ],
+      "response_rank_lower_mod_100019": 3,
+      "response_rank_upper_by_exact_branch_sum": 3,
+      "exact_reflection_sign": true,
+      "vector_norm2": "18619458469920"
+    },
+    {
+      "exterior_sites": 2,
+      "site_count": 9,
+      "magnetization_zero_dimension": 3139,
+      "total_spin": 2,
+      "reflection": -1,
+      "fusion_multiplicity": 2,
+      "branch_ranks": [
+        {
+          "exterior_spin": 0,
+          "rank": 0,
+          "allowed": false
+        },
+        {
+          "exterior_spin": 1,
+          "rank": 1,
+          "allowed": true
+        },
+        {
+          "exterior_spin": 2,
+          "rank": 1,
+          "allowed": true
+        }
+      ],
+      "response_rank_lower_mod_100019": 2,
+      "response_rank_upper_by_exact_branch_sum": 2,
+      "exact_reflection_sign": true,
+      "vector_norm2": "8843220628704"
+    },
+    {
+      "exterior_sites": 2,
+      "site_count": 9,
+      "magnetization_zero_dimension": 3139,
+      "total_spin": 2,
+      "reflection": 1,
+      "fusion_multiplicity": 2,
+      "branch_ranks": [
+        {
+          "exterior_spin": 0,
+          "rank": 0,
+          "allowed": false
+        },
+        {
+          "exterior_spin": 1,
+          "rank": 1,
+          "allowed": true
+        },
+        {
+          "exterior_spin": 2,
+          "rank": 1,
+          "allowed": true
+        }
+      ],
+      "response_rank_lower_mod_100019": 2,
+      "response_rank_upper_by_exact_branch_sum": 2,
+      "exact_reflection_sign": true,
+      "vector_norm2": "6037494480864"
+    },
+    {
+      "exterior_sites": 2,
+      "site_count": 9,
+      "magnetization_zero_dimension": 3139,
+      "total_spin": 3,
+      "reflection": -1,
+      "fusion_multiplicity": 1,
+      "branch_ranks": [
+        {
+          "exterior_spin": 0,
+          "rank": 0,
+          "allowed": false
+        },
+        {
+          "exterior_spin": 1,
+          "rank": 0,
+          "allowed": false
+        },
+        {
+          "exterior_spin": 2,
+          "rank": 1,
+          "allowed": true
+        }
+      ],
+      "response_rank_lower_mod_100019": 1,
+      "response_rank_upper_by_exact_branch_sum": 1,
+      "exact_reflection_sign": true,
+      "vector_norm2": "4219107215400"
+    },
+    {
+      "exterior_sites": 2,
+      "site_count": 9,
+      "magnetization_zero_dimension": 3139,
+      "total_spin": 3,
+      "reflection": 1,
+      "fusion_multiplicity": 1,
+      "branch_ranks": [
+        {
+          "exterior_spin": 0,
+          "rank": 0,
+          "allowed": false
+        },
+        {
+          "exterior_spin": 1,
+          "rank": 0,
+          "allowed": false
+        },
+        {
+          "exterior_spin": 2,
+          "rank": 1,
+          "allowed": true
+        }
+      ],
+      "response_rank_lower_mod_100019": 1,
+      "response_rank_upper_by_exact_branch_sum": 1,
+      "exact_reflection_sign": true,
+      "vector_norm2": "607774772353320"
+    }
+  ],
+  "scope": "selected exact definite J/reflection pure states; a two-site exterior has fusion multiplicity 3 at J=1, so the one-site rank-one theorem does not extend unchanged"
+}

@@ -1,0 +1,126 @@
+{
+  "status": "bounded_search_failure",
+  "target": 1.5e-06,
+  "minimum": 0.0,
+  "active": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "even_sign_patterns": [
+    {
+      "signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.2661214095459905,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -6.592589918419378e-09,
+      "accepted": true
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -3.1791817877482815,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.2811752579269087,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.6268200871430913,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.2692001464025067,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.3081464800279718e-09,
+      "accepted": true
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -2.0603358178664957,
+      "accepted": false
+    }
+  ],
+  "odd_sign_patterns": [
+    {
+      "accepted": false,
+      "reason": "nonnegative smallest numerical inverse-form eigenvalue",
+      "key": [
+        1,
+        -1
+      ],
+      "numerical_minimum": 0.024273924944521588
+    }
+  ],
+  "overlapping_pairs": 0,
+  "tests": []
+}

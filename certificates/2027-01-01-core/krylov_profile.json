@@ -1,0 +1,1532 @@
+{
+  "source": "krylov_defect.json",
+  "scope": "exact integer N=14 momentum-pi spin-1 reflection-odd Krylov vector; SU2/reflection-twirled, ground-projected local covariance; ranks via exact integer range and checked left-nullspace",
+  "results": [
+    {
+      "krylov_dimension": 1,
+      "exact_ratio": "88573/199290",
+      "decimal": 0.4444427718400321,
+      "support": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "sector_count": 4,
+      "multiplicity_rank": 4,
+      "twirled_physical_rank": 12,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "dimension": 36,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 36
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "dimension": 55,
+          "rank": 1,
+          "modular_rank_lower": 1,
+          "exact_left_null_dimension": 54
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 1,
+          "modular_rank_lower": 1,
+          "exact_left_null_dimension": 123
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "dimension": 108,
+          "rank": 1,
+          "modular_rank_lower": 1,
+          "exact_left_null_dimension": 107
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "dimension": 132,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 132
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "dimension": 148,
+          "rank": 1,
+          "modular_rank_lower": 1,
+          "exact_left_null_dimension": 147
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 124
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "dimension": 114,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 114
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "dimension": 72,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 72
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "dimension": 82,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 82
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "dimension": 40,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 40
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "dimension": 36,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 36
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "dimension": 12,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 12
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "dimension": 16,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 16
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "dimension": 4,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 4
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "dimension": 3,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 3
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "dimension": 1,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 1
+        }
+      ]
+    },
+    {
+      "krylov_dimension": 3,
+      "exact_ratio": "62673711940937822866034188148142073148709446274108322406747825163647240560939006702705183304050894696154943533659156653935831835499818319429218966937069501/178891102345651019893882615128866279241946215751824220546461766136493273465246880414514813528701778426257092410194134338909091056549538467026394487007112190",
+      "decimal": 0.35034560757438066,
+      "support": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "sector_count": 8,
+      "multiplicity_rank": 20,
+      "twirled_physical_rank": 76,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "dimension": 36,
+          "rank": 1,
+          "modular_rank_lower": 1,
+          "exact_left_null_dimension": 35
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "dimension": 55,
+          "rank": 2,
+          "modular_rank_lower": 2,
+          "exact_left_null_dimension": 53
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 4,
+          "modular_rank_lower": 4,
+          "exact_left_null_dimension": 120
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "dimension": 108,
+          "rank": 4,
+          "modular_rank_lower": 4,
+          "exact_left_null_dimension": 104
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "dimension": 132,
+          "rank": 3,
+          "modular_rank_lower": 3,
+          "exact_left_null_dimension": 129
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "dimension": 148,
+          "rank": 4,
+          "modular_rank_lower": 4,
+          "exact_left_null_dimension": 144
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 1,
+          "modular_rank_lower": 1,
+          "exact_left_null_dimension": 123
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "dimension": 114,
+          "rank": 1,
+          "modular_rank_lower": 1,
+          "exact_left_null_dimension": 113
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "dimension": 72,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 72
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "dimension": 82,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 82
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "dimension": 40,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 40
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "dimension": 36,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 36
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "dimension": 12,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 12
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "dimension": 16,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 16
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "dimension": 4,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 4
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "dimension": 3,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 3
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "dimension": 1,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 1
+        }
+      ]
+    },
+    {
+      "krylov_dimension": 5,
+      "exact_ratio": "7852436273378320689056484806840526168393345468443856922021924309473679614653420150282339113660804018001702630624737142562230602823695147928731403513319239/22427311422785856919193078484128221626079469475128689929599968454162189434842266850136966251497289419722714968204749282975568307210582299148675878435320445",
+      "decimal": 0.3501282933718193,
+      "support": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "sector_count": 8,
+      "multiplicity_rank": 48,
+      "twirled_physical_rank": 188,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "dimension": 36,
+          "rank": 3,
+          "modular_rank_lower": 3,
+          "exact_left_null_dimension": 33
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "dimension": 55,
+          "rank": 4,
+          "modular_rank_lower": 4,
+          "exact_left_null_dimension": 51
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 9,
+          "modular_rank_lower": 9,
+          "exact_left_null_dimension": 115
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "dimension": 108,
+          "rank": 9,
+          "modular_rank_lower": 9,
+          "exact_left_null_dimension": 99
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "dimension": 132,
+          "rank": 8,
+          "modular_rank_lower": 8,
+          "exact_left_null_dimension": 124
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "dimension": 148,
+          "rank": 9,
+          "modular_rank_lower": 9,
+          "exact_left_null_dimension": 139
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 3,
+          "modular_rank_lower": 3,
+          "exact_left_null_dimension": 121
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "dimension": 114,
+          "rank": 3,
+          "modular_rank_lower": 3,
+          "exact_left_null_dimension": 111
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "dimension": 72,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 72
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "dimension": 82,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 82
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "dimension": 40,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 40
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "dimension": 36,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 36
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "dimension": 12,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 12
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "dimension": 16,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 16
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "dimension": 4,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 4
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "dimension": 3,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 3
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "dimension": 1,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 1
+        }
+      ]
+    },
+    {
+      "krylov_dimension": 6,
+      "exact_ratio": "11286420470086721748585243722717068830609557856676254895894366720023876484801286996981714423662063888443634278698219518202785574286625172057680747676543195/32235438401635216806422015404110225556273720678884451994522387142468896220973461888194451184733552477602006954637182928316095648673509545973453498057938506",
+      "decimal": 0.35012461532132266,
+      "support": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "sector_count": 10,
+      "multiplicity_rank": 80,
+      "twirled_physical_rank": 332,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "dimension": 36,
+          "rank": 5,
+          "modular_rank_lower": 5,
+          "exact_left_null_dimension": 31
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "dimension": 55,
+          "rank": 6,
+          "modular_rank_lower": 6,
+          "exact_left_null_dimension": 49
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 14,
+          "modular_rank_lower": 14,
+          "exact_left_null_dimension": 110
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "dimension": 108,
+          "rank": 14,
+          "modular_rank_lower": 14,
+          "exact_left_null_dimension": 94
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "dimension": 132,
+          "rank": 13,
+          "modular_rank_lower": 13,
+          "exact_left_null_dimension": 119
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "dimension": 148,
+          "rank": 14,
+          "modular_rank_lower": 14,
+          "exact_left_null_dimension": 134
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 6,
+          "modular_rank_lower": 6,
+          "exact_left_null_dimension": 118
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "dimension": 114,
+          "rank": 6,
+          "modular_rank_lower": 6,
+          "exact_left_null_dimension": 108
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "dimension": 72,
+          "rank": 1,
+          "modular_rank_lower": 1,
+          "exact_left_null_dimension": 71
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "dimension": 82,
+          "rank": 1,
+          "modular_rank_lower": 1,
+          "exact_left_null_dimension": 81
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "dimension": 40,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 40
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "dimension": 36,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 36
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "dimension": 12,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 12
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "dimension": 16,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 16
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "dimension": 4,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 4
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "dimension": 3,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 3
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "dimension": 1,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 1
+        }
+      ]
+    },
+    {
+      "krylov_dimension": 7,
+      "exact_ratio": "2042823786508630121898356449539460968122874979313011761463472737523517235108548446143508760485377064042906487266738921023220978289479631198942289270655884/5834574065310337561485655048699723204052769005790090757410419566543863578179270456087278821616000632238624836542501278451095550739020663743749603419352463",
+      "decimal": 0.350123893131173,
+      "support": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "sector_count": 10,
+      "multiplicity_rank": 112,
+      "twirled_physical_rank": 476,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "dimension": 36,
+          "rank": 7,
+          "modular_rank_lower": 7,
+          "exact_left_null_dimension": 29
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "dimension": 55,
+          "rank": 8,
+          "modular_rank_lower": 8,
+          "exact_left_null_dimension": 47
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 19,
+          "modular_rank_lower": 19,
+          "exact_left_null_dimension": 105
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "dimension": 108,
+          "rank": 19,
+          "modular_rank_lower": 19,
+          "exact_left_null_dimension": 89
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "dimension": 132,
+          "rank": 18,
+          "modular_rank_lower": 18,
+          "exact_left_null_dimension": 114
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "dimension": 148,
+          "rank": 19,
+          "modular_rank_lower": 19,
+          "exact_left_null_dimension": 129
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 9,
+          "modular_rank_lower": 9,
+          "exact_left_null_dimension": 115
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "dimension": 114,
+          "rank": 9,
+          "modular_rank_lower": 9,
+          "exact_left_null_dimension": 105
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "dimension": 72,
+          "rank": 2,
+          "modular_rank_lower": 2,
+          "exact_left_null_dimension": 70
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "dimension": 82,
+          "rank": 2,
+          "modular_rank_lower": 2,
+          "exact_left_null_dimension": 80
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "dimension": 40,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 40
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "dimension": 36,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 36
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "dimension": 12,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 12
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "dimension": 16,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 16
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "dimension": 4,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 4
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "dimension": 3,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 3
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "dimension": 1,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 1
+        }
+      ]
+    },
+    {
+      "krylov_dimension": 9,
+      "exact_ratio": "1345024922235878578679847458598992299773262994512239700556111827609457218624033456396717113992176133641836287480500053217562882844987257097746603831803201/3841571211210776837294747169659149848492198390057058332311534392480033455458795024736005250692515816507032633069278009580760047366719786620406010655891620",
+      "decimal": 0.35012364688456654,
+      "support": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "sector_count": 10,
+      "multiplicity_rank": 221,
+      "twirled_physical_rank": 955,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "dimension": 36,
+          "rank": 14,
+          "modular_rank_lower": 14,
+          "exact_left_null_dimension": 22
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "dimension": 55,
+          "rank": 16,
+          "modular_rank_lower": 16,
+          "exact_left_null_dimension": 39
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 37,
+          "modular_rank_lower": 37,
+          "exact_left_null_dimension": 87
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "dimension": 108,
+          "rank": 35,
+          "modular_rank_lower": 35,
+          "exact_left_null_dimension": 73
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "dimension": 132,
+          "rank": 34,
+          "modular_rank_lower": 34,
+          "exact_left_null_dimension": 98
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "dimension": 148,
+          "rank": 37,
+          "modular_rank_lower": 37,
+          "exact_left_null_dimension": 111
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 20,
+          "modular_rank_lower": 20,
+          "exact_left_null_dimension": 104
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "dimension": 114,
+          "rank": 19,
+          "modular_rank_lower": 19,
+          "exact_left_null_dimension": 95
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "dimension": 72,
+          "rank": 4,
+          "modular_rank_lower": 4,
+          "exact_left_null_dimension": 68
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "dimension": 82,
+          "rank": 5,
+          "modular_rank_lower": 5,
+          "exact_left_null_dimension": 77
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "dimension": 40,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 40
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "dimension": 36,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 36
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "dimension": 12,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 12
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "dimension": 16,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 16
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "dimension": 4,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 4
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "dimension": 3,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 3
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "dimension": 1,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 1
+        }
+      ]
+    },
+    {
+      "krylov_dimension": 13,
+      "exact_ratio": "600109848557746918085277973926650644101423048473058400137722354299996188140666839289693028074816483606262728579819172053219750397381380319399659611157455/1713994161897328243635317219897507878245661745229354167503683192043359864446964956411309256148152634956910927307087794925179613304192796341329591725817494",
+      "decimal": 0.3501236246297639,
+      "support": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "sector_count": 13,
+      "multiplicity_rank": 387,
+      "twirled_physical_rank": 2107,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "dimension": 36,
+          "rank": 15,
+          "modular_rank_lower": 15,
+          "exact_left_null_dimension": 21
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "dimension": 55,
+          "rank": 21,
+          "modular_rank_lower": 21,
+          "exact_left_null_dimension": 34
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 49,
+          "modular_rank_lower": 49,
+          "exact_left_null_dimension": 75
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "dimension": 108,
+          "rank": 42,
+          "modular_rank_lower": 42,
+          "exact_left_null_dimension": 66
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "dimension": 132,
+          "rank": 51,
+          "modular_rank_lower": 51,
+          "exact_left_null_dimension": 81
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "dimension": 148,
+          "rank": 54,
+          "modular_rank_lower": 54,
+          "exact_left_null_dimension": 94
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "dimension": 124,
+          "rank": 45,
+          "modular_rank_lower": 45,
+          "exact_left_null_dimension": 79
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "dimension": 114,
+          "rank": 39,
+          "modular_rank_lower": 39,
+          "exact_left_null_dimension": 75
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "dimension": 72,
+          "rank": 24,
+          "modular_rank_lower": 24,
+          "exact_left_null_dimension": 48
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "dimension": 82,
+          "rank": 25,
+          "modular_rank_lower": 25,
+          "exact_left_null_dimension": 57
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "dimension": 40,
+          "rank": 12,
+          "modular_rank_lower": 12,
+          "exact_left_null_dimension": 28
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "dimension": 36,
+          "rank": 9,
+          "modular_rank_lower": 9,
+          "exact_left_null_dimension": 27
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "dimension": 12,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 12
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "dimension": 16,
+          "rank": 1,
+          "modular_rank_lower": 1,
+          "exact_left_null_dimension": 15
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "dimension": 4,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 4
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "dimension": 3,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 3
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "dimension": 1,
+          "rank": 0,
+          "modular_rank_lower": 0,
+          "exact_left_null_dimension": 1
+        }
+      ]
+    }
+  ]
+}

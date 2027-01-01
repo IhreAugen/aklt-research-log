@@ -1,0 +1,205 @@
+{
+  "status": "bounded_search_failure",
+  "target": 2e-06,
+  "minimum": 0.0,
+  "active": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "even_sign_patterns": [
+    {
+      "signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.1866171890288895,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.9187040330015641,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.1164237974127558,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.2813998996159883,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.1837829401990594,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "solver_success": true,
+      "minimum_slack": -7.30526750203353e-14,
+      "accepted": true
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.1280564602300147,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.2174666295865102,
+      "accepted": false
+    }
+  ],
+  "odd_sign_patterns": [
+    {
+      "signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.2096930580114817,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -2.244462645322218,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.5337539081006213e-06,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.756219832148057,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.683689490309943,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -2.2166914866003564,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "solver_success": true,
+      "minimum_slack": -4.698463840213662e-13,
+      "accepted": true
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.6611675256598266,
+      "accepted": false
+    }
+  ],
+  "overlapping_pairs": 0,
+  "tests": []
+}

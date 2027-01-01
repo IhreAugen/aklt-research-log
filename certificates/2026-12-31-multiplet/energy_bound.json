@@ -1,0 +1,122 @@
+{
+  "target_delta": "9/25",
+  "scope": "paired with exact mass_bound complement certificate; q(2,+)+L(P+eta I)>0; for any dual upper<=U, [P-weight(2,+)+eta trace(2,+)]/total P-weight >= (target-U)/L",
+  "whitening": [
+    {
+      "j": 0,
+      "side": "E",
+      "shift": 62,
+      "dim": 15
+    },
+    {
+      "j": 0,
+      "side": "O",
+      "shift": 60,
+      "dim": 20
+    },
+    {
+      "j": 1,
+      "side": "E",
+      "shift": 58,
+      "dim": 48
+    },
+    {
+      "j": 1,
+      "side": "O",
+      "shift": 59,
+      "dim": 42
+    },
+    {
+      "j": 2,
+      "side": "E",
+      "shift": 59,
+      "dim": 51
+    },
+    {
+      "j": 2,
+      "side": "O",
+      "shift": 58,
+      "dim": 54
+    },
+    {
+      "j": 3,
+      "side": "E",
+      "shift": 62,
+      "dim": 45
+    },
+    {
+      "j": 3,
+      "side": "O",
+      "shift": 58,
+      "dim": 39
+    },
+    {
+      "j": 4,
+      "side": "E",
+      "shift": 60,
+      "dim": 24
+    },
+    {
+      "j": 4,
+      "side": "O",
+      "shift": 61,
+      "dim": 25
+    },
+    {
+      "j": 5,
+      "side": "E",
+      "shift": 62,
+      "dim": 12
+    },
+    {
+      "j": 5,
+      "side": "O",
+      "shift": 60,
+      "dim": 9
+    },
+    {
+      "j": 6,
+      "side": "E",
+      "shift": 62,
+      "dim": 3
+    },
+    {
+      "j": 6,
+      "side": "O",
+      "shift": 61,
+      "dim": 3
+    }
+  ],
+  "eta": "1/10",
+  "L": "87/1000",
+  "trials": [
+    {
+      "eta": "0",
+      "status": "no_positive_test"
+    },
+    {
+      "eta": "1/10000",
+      "status": "no_positive_test"
+    },
+    {
+      "eta": "1/1000",
+      "status": "no_positive_test"
+    },
+    {
+      "eta": "1/100",
+      "L": "383/500",
+      "numeric_min": 6.212178823317766e-05,
+      "status": "proposal"
+    },
+    {
+      "eta": "1/10",
+      "L": "87/1000",
+      "numeric_min": 0.0001586774280643546,
+      "status": "proposal"
+    }
+  ],
+  "exact_scaled_margin": "3525185054383065351500906498283777069462561567374855886435940428503/420912471551300040442661231822289509660908572377088000000000000000000000000000",
+  "assumed_upper": "87531/250000",
+  "required_weight_ratio": "823/7250",
+  "decimal": 0.11351724137931034
+}

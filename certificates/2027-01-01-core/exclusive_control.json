@@ -1,0 +1,47 @@
+{
+  "W": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "cross_responses": [
+    0,
+    0
+  ],
+  "simultaneous_kernel_intersections": [
+    {
+      "choices": [
+        0,
+        0
+      ],
+      "determinant": 1
+    },
+    {
+      "choices": [
+        0,
+        1
+      ],
+      "determinant": -1
+    },
+    {
+      "choices": [
+        1,
+        0
+      ],
+      "determinant": -1
+    },
+    {
+      "choices": [
+        1,
+        1
+      ],
+      "determinant": -1
+    }
+  ],
+  "conclusion": "one exclusive channel PSD splitting is lossless; splitting two arbitrary channels simultaneously into common one-parity kernels can lose every feasible nonzero state"
+}

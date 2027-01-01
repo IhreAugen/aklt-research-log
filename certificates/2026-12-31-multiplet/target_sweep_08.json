@@ -1,0 +1,126 @@
+{
+  "status": "bounded_search_failure",
+  "target": 2e-06,
+  "minimum": 0.0,
+  "active": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "even_sign_patterns": [
+    {
+      "signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.2046722689691076,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.3313825042438054e-08,
+      "accepted": true
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -5.53357191266179,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.5230381022870587,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.6080456570732427,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.5716405750450269,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "solver_success": false,
+      "minimum_slack": -1.4355110089364853,
+      "accepted": false
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver_success": false,
+      "minimum_slack": -2.367359908176136,
+      "accepted": false
+    }
+  ],
+  "odd_sign_patterns": [
+    {
+      "accepted": false,
+      "reason": "nonnegative smallest numerical inverse-form eigenvalue",
+      "key": [
+        1,
+        -1
+      ],
+      "numerical_minimum": 0.02496757351037976
+    }
+  ],
+  "overlapping_pairs": 0,
+  "tests": []
+}

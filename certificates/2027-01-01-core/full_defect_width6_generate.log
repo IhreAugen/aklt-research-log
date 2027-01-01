@@ -1,0 +1,14 @@
+orbit basis dimension 43989 even orbits, H/O/Casimir built exactly
+width 1 active 4 kernel dimension 3 physical independent 1
+width 1 exact ratio 0.4444427718400321 rank 8 8
+width 2 active 10 kernel dimension 6 physical independent 2
+width 2 exact ratio 0.35350703421332724 rank 24 32
+width 3 active 26 kernel dimension 13 physical independent 3
+width 3 exact ratio 0.35034560757438066 rank 40 56
+width 4 active 70 kernel dimension 34 physical independent 8
+width 4 exact ratio 0.35014998409918635 rank 88 128
+width 5 active 192 kernel dimension 86 physical independent 16
+width 5 exact ratio 0.35012724424001557 rank 136 200
+width 6 active 534 kernel dimension 235 physical independent 43
+width 6 exact ratio 0.3501241862208196 rank 268 416
+PASS full exact defect-space constraint and quotient audit

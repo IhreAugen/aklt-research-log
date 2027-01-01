@@ -1,0 +1,613 @@
+=== quick_rank ===
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 18.224027462999857
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+four low-mode response factor ranks 4 4
+search one balanced four-mode dirs 1 best 1.342554904647e-10 iters 2
+search adaptive dirs 1 best 1.334291657372428e-10 iters 2
+search adaptive dirs 2 best 1.3440644802345147e-10 iters 2
+search adaptive dirs 3 best 1.3457303243727352e-10 iters 2
+search adaptive dirs 4 best 3.2185513277015853e-08 iters 16
+search matched basis-unit control dirs 4 best 6.797028857866733e-10 iters 19
+search matched static SVD dirs 4 best 1.740628512902983e-08 iters 19
+selected adaptive 4 numeric 3.2185513277015853e-08
+PASS exact ranked multiplet margin (0, -1) 9.758958441961622e-12
+PASS exact ranked multiplet margin (0, 1) 9.470288917898456e-12
+PASS exact ranked multiplet margin (1, -1) 8.729177184148006e-12
+PASS exact ranked multiplet margin (1, 1) 9.04007601463341e-12
+PASS exact ranked multiplet margin (2, -1) 8.843278506465133e-12
+PASS exact ranked multiplet margin (2, 1) 8.381459199042776e-12
+PASS exact ranked multiplet margin (3, -1) 8.869560397223438e-12
+PASS exact ranked multiplet margin (3, 1) 9.042461513126574e-12
+PASS exact ranked multiplet margin (4, -1) 9.39281461426131e-12
+PASS exact ranked multiplet margin (4, 1) 9.352714019066773e-12
+PASS exact ranked multiplet margin (5, -1) 9.635162754218152e-12
+PASS exact ranked multiplet margin (5, 1) 9.634432575434013e-12
+PASS exact ranked multiplet margin (6, -1) 9.884311654251405e-12
+PASS exact ranked multiplet margin (6, 1) 9.870821235624867e-12
+PASS exact ranked multiplet margin (7, -1) 9.9432897412807e-12
+PASS exact ranked multiplet margin (7, 1) 9.953174738544767e-12
+PASS exact ranked multiplet margin (8, 1) 9.995136000958356e-12
+PASS full 17-block physical margin with rank-one multiplicity dictionary 4 time 32.10716546499998
+
+=== inertia_gen ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 1.48355780699967
+exact commutator and block compressions PASS 5.425848932000008
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 13.286366292999901
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+four low-mode response factor ranks 4 4
+base inertia (0, -1) 0 inverse bound 82.81309363896554
+base inertia (0, 1) 1 inverse bound 64809551.71965507
+base inertia (1, -1) 1 inverse bound 44270736.27526003
+base inertia (1, 1) 1 inverse bound 44550895.6875034
+base inertia (2, -1) 0 inverse bound 6112.052774018782
+base inertia (2, 1) 1 inverse bound 47921441.813248396
+base inertia (3, -1) 0 inverse bound 57.593666875137934
+base inertia (3, 1) 0 inverse bound 42.98074866708985
+base inertia (4, -1) 0 inverse bound 1.3995249151118418
+base inertia (4, 1) 0 inverse bound 1.664617291888346
+base inertia (5, -1) 0 inverse bound 0.718067407728093
+base inertia (5, 1) 0 inverse bound 0.5202821156253652
+base inertia (6, -1) 0 inverse bound 0.21084241252412939
+base inertia (6, 1) 0 inverse bound 0.22469189239914428
+base inertia (7, -1) 0 inverse bound 0.10804984961860215
+base inertia (7, 1) 0 inverse bound 0.10766158032199444
+base inertia (8, 1) 0 inverse bound 0.025158926220140203
+low rank inertia selected (0, -1) update rank 8 negative 0 small gap 3584.0034402863944 quadratic error 1.1194302763125771e-21
+low rank inertia selected (0, 1) update rank 8 negative 0 small gap 1.3141693734416782 quadratic error 1.6656239616439454e-08
+low rank inertia selected (1, -1) update rank 8 negative 0 small gap 5.763734895596657 quadratic error 2.5238329243314436e-08
+low rank inertia selected (1, 1) update rank 8 negative 0 small gap 4.651864811304271 quadratic error 2.423087543453977e-08
+low rank inertia selected (2, -1) update rank 8 negative 0 small gap 1603.1363244252611 quadratic error 5.532288663364989e-19
+low rank inertia selected (2, 1) update rank 8 negative 0 small gap 2.2693733848827935 quadratic error 1.1188742934450556e-08
+low rank inertia small_control (0, -1) update rank 8 negative 0 small gap 3584902.422692025 quadratic error 1.1194302763125771e-21
+low rank inertia small_control (0, 1) update rank 8 negative 1 small gap 542791.9398034113 quadratic error 1.6656239616439454e-08
+low rank inertia small_control (1, -1) update rank 8 negative 1 small gap 2464233.8009098945 quadratic error 2.5238329243314436e-08
+low rank inertia small_control (1, 1) update rank 8 negative 1 small gap 1694130.9420480265 quadratic error 2.423087543453977e-08
+low rank inertia small_control (2, -1) update rank 8 negative 0 small gap 1792281.0800775774 quadratic error 5.532288663364989e-19
+low rank inertia small_control (2, 1) update rank 8 negative 1 small gap 977395.2069937998 quadratic error 1.1188742934450556e-08
+PASS reusable rank-two inertia: selected strictly positive, scaled controls strictly negative
+
+=== compress_gen ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 1.5353072019997853
+exact commutator and block compressions PASS 5.526616140999977
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 23.271879931000058
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+compression rank 1 initial -3.715062094850898e-06 best 1.334344206349559e-10 iterations 4
+compression rank 2 initial -7.216536230786619e-07 best 1.3359201755605084e-10 iterations 5
+compression rank 3 initial 3.2183198506145584e-08 best 3.222078149738943e-08 iterations 3
+compression rank 4 initial 3.212389474257042e-08 best 8.147511924762671e-08 iterations 17
+selected primal_SVD_rank_3 3 numeric 3.222078149738943e-08
+PASS exact ranked multiplet margin (0, -1) 9.692413276488748e-12
+PASS exact ranked multiplet margin (0, 1) 9.478354542736568e-12
+PASS exact ranked multiplet margin (1, -1) 8.816418853839025e-12
+PASS exact ranked multiplet margin (1, 1) 9.082166040034381e-12
+PASS exact ranked multiplet margin (2, -1) 8.883646132610082e-12
+PASS exact ranked multiplet margin (2, 1) 8.440891781606392e-12
+PASS exact ranked multiplet margin (3, -1) 8.869560397223438e-12
+PASS exact ranked multiplet margin (3, 1) 9.042493426863314e-12
+PASS exact ranked multiplet margin (4, -1) 9.39281461426131e-12
+PASS exact ranked multiplet margin (4, 1) 9.352714019066773e-12
+PASS exact ranked multiplet margin (5, -1) 9.635162754218152e-12
+PASS exact ranked multiplet margin (5, 1) 9.634432575434013e-12
+PASS exact ranked multiplet margin (6, -1) 9.884311654251405e-12
+PASS exact ranked multiplet margin (6, 1) 9.870821235624867e-12
+PASS exact ranked multiplet margin (7, -1) 9.9432897412807e-12
+PASS exact ranked multiplet margin (7, 1) 9.953174738544767e-12
+PASS exact ranked multiplet margin (8, 1) 9.995136000958356e-12
+PASS full 17-block physical margin with rank-one multiplicity dictionary 3 time 32.33309024900018
+
+=== cone_gen ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 1.6478277080000225
+exact commutator and block compressions PASS 6.086602975999995
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 23.87963922100016
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+inverse cone feasible numerical sign patterns 8 8
+inverse cone pair 0 coefficient 0.000246605434 minimum 6.01798893229253e-08
+inverse cone pair 1 coefficient -0.000246606321 minimum 6.017988831459496e-08
+inverse cone pair 2 coefficient 0.000338981417 minimum 2.1374995926953265e-08
+inverse cone pair 3 coefficient -0.000338981417 minimum 2.1374995926953265e-08
+inverse cone pair 4 coefficient 0.001588843613 minimum 2.331508990716925e-08
+inverse cone pair 5 coefficient -0.001588680118 minimum 2.3315090728027058e-08
+inverse cone pair 6 coefficient 0.009999999093 minimum 4.938560412838772e-08
+inverse cone pair 7 coefficient -0.009999999093 minimum 4.938560412838772e-08
+selected inverse_cone_rank_one 1 numeric 6.01798893229253e-08
+PASS exact ranked multiplet margin (0, -1) 9.700893409315887e-12
+PASS exact ranked multiplet margin (0, 1) 9.49868760033788e-12
+PASS exact ranked multiplet margin (1, -1) 8.793912525284198e-12
+PASS exact ranked multiplet margin (1, 1) 9.001428445375229e-12
+PASS exact ranked multiplet margin (2, -1) 8.90748334080118e-12
+PASS exact ranked multiplet margin (2, 1) 8.350993573177884e-12
+PASS exact ranked multiplet margin (3, -1) 8.869560397223438e-12
+PASS exact ranked multiplet margin (3, 1) 9.042493426863314e-12
+PASS exact ranked multiplet margin (4, -1) 9.39281461426131e-12
+PASS exact ranked multiplet margin (4, 1) 9.352714019066773e-12
+PASS exact ranked multiplet margin (5, -1) 9.635162754218152e-12
+PASS exact ranked multiplet margin (5, 1) 9.634432575434013e-12
+PASS exact ranked multiplet margin (6, -1) 9.884311654251405e-12
+PASS exact ranked multiplet margin (6, 1) 9.870821235624867e-12
+PASS exact ranked multiplet margin (7, -1) 9.9432897412807e-12
+PASS exact ranked multiplet margin (7, 1) 9.953174738544767e-12
+PASS exact ranked multiplet margin (8, 1) 9.995136000958356e-12
+PASS full 17-block physical margin with rank-one multiplicity dictionary 1 time 34.85325615600004
+
+=== cone_intervals_gen ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 3.4696599210001295
+exact commutator and block compressions PASS 13.938840935999906
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 27.838691262999873
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+exact reciprocal cone adaptive_0 all-scale rejected True necessary outer [325.4230652405621, -180733.62741740877] safe intervals []
+exact reciprocal cone adaptive_1 all-scale rejected True necessary outer [46966.752335036734, -107.77382600227115] safe intervals []
+exact reciprocal cone adaptive_2 all-scale rejected True necessary outer [61231.673685354115, -3441.5932933896547] safe intervals []
+exact reciprocal cone adaptive_3 all-scale rejected True necessary outer [123569.87907083078, -44.84469613302882] safe intervals []
+exact reciprocal cone balanced all-scale rejected True necessary outer [250.6892745484305, -3714.8557709922575] safe intervals []
+exact reciprocal cone sharp_old_dual all-scale rejected True necessary outer [526.0536497793187, -241732.4067244327] safe intervals []
+exact reciprocal cone inverse_cone all-scale rejected False necessary outer [1988.359025615949, 34733.51002999614] safe intervals [[1988.3590530306774, 34733.510023402916]]
+PASS exact all-real-scale rejection of 6 fixed rank-one controls and sufficient interval for new rank-one direction
+
+=== boundary_gen ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 1.6878067190000365
+exact commutator and block compressions PASS 6.372989596000025
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 25.533108742999957
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+PASS rank-one open endpoint center margin 1.999996233929243e-05
+PASS rank-one open endpoint interval_left margin 1.9999961354897418e-05
+PASS rank-one open endpoint interval_right margin 1.999996343962606e-05
+PASS both reflected open endpoint certificates; same bulk coefficient, no new fit
+
+=== ceiling_gen ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 2.859035425000002
+exact commutator and block compressions PASS 10.886694651000198
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 23.750196632000097
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+PASS universal multiplicity-rank ceiling 0 threshold 1.35e-10 sector (1, -1) negative dimension 1
+PASS universal multiplicity-rank ceiling 1 threshold 2.848914e-06 sector (1, -1) negative dimension 2
+PASS universal multiplicity-rank ceiling 2 threshold 0.003572421828 sector (1, -1) negative dimension 3
+PASS universal multiplicity-rank ceiling 3 threshold 0.009661541395 sector (3, -1) negative dimension 1
+PASS universal multiplicity-rank ceiling 4 threshold 0.009661541395 sector (3, -1) negative dimension 1
+PASS universal finite-rank necessary margins (not sufficient)
+
+=== sweep_gen ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 1.5223074900000029
+exact commutator and block compressions PASS 5.720175247000043
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 13.696561249000297
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+inverse cone feasible numerical sign patterns 8 8
+inverse cone pair 0 coefficient 0.000248455471 minimum 6.20591000154306e-08
+inverse cone pair 1 coefficient -0.000248455459 minimum 6.205909986485553e-08
+inverse cone pair 2 coefficient 0.000712360488 minimum 2.4294710028004994e-08
+inverse cone pair 3 coefficient -0.000712360488 minimum 2.4294710028004994e-08
+inverse cone pair 4 coefficient 0.002095300438 minimum 2.574563405190151e-08
+inverse cone pair 5 coefficient -0.002095162536 minimum 2.5745634951509138e-08
+inverse cone pair 6 coefficient 0.009999999001 minimum 4.8961090753428276e-08
+inverse cone pair 7 coefficient -0.009999999001 minimum 4.8961090753428276e-08
+target sweep {'target': '1/50000000', 'status': 'candidate_gate_pass', 'minimum': 6.20591000154306e-08, 'even_sign_count': 8, 'odd_sign_count': 8, 'overlapping_pairs': 10, 'file': 'target_sweep_00.json'}
+inverse cone feasible numerical sign patterns 8 8
+inverse cone pair 0 coefficient 0.001012115784 minimum 1.8480584489981478e-07
+inverse cone pair 1 coefficient -0.001012116737 minimum 1.8480584478308332e-07
+inverse cone pair 4 coefficient 0.009999999533 minimum 5.15229126754637e-08
+inverse cone pair 5 coefficient -0.009999999533 minimum 5.15229126754637e-08
+target sweep {'target': '1/20000000', 'status': 'candidate_gate_pass', 'minimum': 1.8480584489981478e-07, 'even_sign_count': 8, 'odd_sign_count': 8, 'overlapping_pairs': 8, 'file': 'target_sweep_01.json'}
+inverse cone feasible numerical sign patterns 8 7
+inverse cone pair 0 coefficient 0.001243789095 minimum 2.415976628782251e-07
+inverse cone pair 1 coefficient -0.001243771134 minimum 2.4159766251629266e-07
+target sweep {'target': '1/10000000', 'status': 'candidate_gate_pass', 'minimum': 2.415976628782251e-07, 'even_sign_count': 8, 'odd_sign_count': 7, 'overlapping_pairs': 6, 'file': 'target_sweep_02.json'}
+inverse cone feasible numerical sign patterns 5 5
+inverse cone pair 0 coefficient 0.001494342208 minimum 3.055477341699378e-07
+inverse cone pair 1 coefficient -0.001494342844 minimum 3.055477346616777e-07
+target sweep {'target': '1/5000000', 'status': 'candidate_gate_pass', 'minimum': 3.055477346616777e-07, 'even_sign_count': 5, 'odd_sign_count': 5, 'overlapping_pairs': 2, 'file': 'target_sweep_03.json'}
+inverse cone feasible numerical sign patterns 3 2
+no jointly feasible candidate interval in this bounded search
+target sweep {'target': '1/2500000', 'status': 'bounded_search_no_gate_pass', 'minimum': 0.0, 'even_sign_count': 3, 'odd_sign_count': 2, 'overlapping_pairs': 0, 'file': 'target_sweep_04.json'}
+inverse cone feasible numerical sign patterns 2 1
+no jointly feasible candidate interval in this bounded search
+target sweep {'target': '1/1250000', 'status': 'bounded_search_no_gate_pass', 'minimum': 0.0, 'even_sign_count': 2, 'odd_sign_count': 1, 'overlapping_pairs': 0, 'file': 'target_sweep_05.json'}
+inverse cone feasible numerical sign patterns 2 1
+no jointly feasible candidate interval in this bounded search
+target sweep {'target': '1/1000000', 'status': 'bounded_search_no_gate_pass', 'minimum': 0.0, 'even_sign_count': 2, 'odd_sign_count': 1, 'overlapping_pairs': 0, 'file': 'target_sweep_06.json'}
+inverse cone feasible numerical sign patterns 2 0
+no jointly feasible candidate interval in this bounded search
+target sweep {'target': '3/2000000', 'status': 'bounded_search_no_gate_pass', 'minimum': 0.0, 'even_sign_count': 2, 'odd_sign_count': 0, 'overlapping_pairs': 0, 'file': 'target_sweep_07.json'}
+inverse cone feasible numerical sign patterns 1 0
+no jointly feasible candidate interval in this bounded search
+target sweep {'target': '1/500000', 'status': 'bounded_search_no_gate_pass', 'minimum': 0.0, 'even_sign_count': 1, 'odd_sign_count': 0, 'overlapping_pairs': 0, 'file': 'target_sweep_08.json'}
+inverse cone feasible numerical sign patterns 1 0
+no jointly feasible candidate interval in this bounded search
+target sweep {'target': '1/400000', 'status': 'bounded_search_no_gate_pass', 'minimum': 0.0, 'even_sign_count': 1, 'odd_sign_count': 0, 'overlapping_pairs': 0, 'file': 'target_sweep_09.json'}
+inverse cone feasible numerical sign patterns 1 0
+no jointly feasible candidate interval in this bounded search
+target sweep {'target': '7/2500000', 'status': 'bounded_search_no_gate_pass', 'minimum': 0.0, 'even_sign_count': 1, 'odd_sign_count': 0, 'overlapping_pairs': 0, 'file': 'target_sweep_10.json'}
+selected inverse_cone_grid_rank_one 1 numeric 3.055477346616777e-07
+PASS exact ranked multiplet margin (0, -1) 9.725962053193769e-12
+PASS exact ranked multiplet margin (0, 1) 9.476020029837767e-12
+PASS exact ranked multiplet margin (1, -1) 8.693364302863474e-12
+PASS exact ranked multiplet margin (1, 1) 9.061687510509534e-12
+PASS exact ranked multiplet margin (2, -1) 8.853696567681281e-12
+PASS exact ranked multiplet margin (2, 1) 8.368028567945554e-12
+PASS exact ranked multiplet margin (3, -1) 8.945399213332029e-12
+PASS exact ranked multiplet margin (3, 1) 9.025604762866204e-12
+PASS exact ranked multiplet margin (4, -1) 9.321211367706415e-12
+PASS exact ranked multiplet margin (4, 1) 9.310498687108783e-12
+PASS exact ranked multiplet margin (5, -1) 9.629796959662464e-12
+PASS exact ranked multiplet margin (5, 1) 9.664005894650102e-12
+PASS exact ranked multiplet margin (6, -1) 9.880546968140599e-12
+PASS exact ranked multiplet margin (6, 1) 9.84280525141927e-12
+PASS exact ranked multiplet margin (7, -1) 9.933330510853972e-12
+PASS exact ranked multiplet margin (7, 1) 9.944609238547539e-12
+PASS exact ranked multiplet margin (8, 1) 9.971038585946322e-12
+PASS full 17-block physical margin with rank-one multiplicity dictionary 1 time 38.14830619600025
+
+=== sweep_boundary_gen ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 6.929422393000095
+exact commutator and block compressions PASS 16.9430889639998
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 14.821151563000058
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+PASS rank-one open endpoint center margin 1.9999960417994245e-05
+PASS both reflected open endpoint certificates; same bulk coefficient, no new fit
+
+=== fusion_gen ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 2.3905166929998813
+exact commutator and block compressions PASS 9.108877686000142
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 36.31008595100002
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+PASS fusion multiplicity 1 0 -1 exact response rank 1
+PASS fusion multiplicity 1 0 1 exact response rank 1
+PASS fusion multiplicity 1 1 -1 exact response rank 1
+PASS fusion multiplicity 1 1 1 exact response rank 1
+PASS fusion multiplicity 1 2 -1 exact response rank 1
+PASS fusion multiplicity 1 2 1 exact response rank 1
+PASS fusion multiplicity 2 0 -1 exact response rank 1
+PASS fusion multiplicity 2 0 1 exact response rank 1
+PASS fusion multiplicity 2 1 -1 exact response rank 3
+PASS fusion multiplicity 2 1 1 exact response rank 3
+PASS fusion multiplicity 2 2 -1 exact response rank 2
+PASS fusion multiplicity 2 2 1 exact response rank 2
+PASS fusion multiplicity 2 3 -1 exact response rank 1
+PASS fusion multiplicity 2 3 1 exact response rank 1
+PASS exact one-site and two-site fusion-multiplicity countercheck
+
+=== annihilator_gen ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 1.5747754940002778
+exact commutator and block compressions PASS 6.062224015000538
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 20.168026877999182
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+PASS pure exact all-j1 annihilator (1, -1) O Rayleigh 1.2526309190665754e-06 strict upper threshold 1.252632e-06
+
+=== channel_price_gen ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 4.1820894880002015
+exact commutator and block compressions PASS 14.29192634499941
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 31.71405791199959
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+PASS adjacent-channel rank-one price 0 0.001035964387251237 fraction upper 0.9999899999987518
+PASS adjacent-channel rank-one price 2 0.1079171510802941 fraction upper 0.9999900000981912
+PASS exact adjacent-channel escape pricing (not yet full feasibility)
+
+=== escape_preflight ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 2.9133815269997285
+exact commutator and block compressions PASS 11.369532830000026
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 15.193511518999912
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+PASS adjacent-channel rank-one price 0 0.001035964387251237 fraction upper 0.9999899999987518
+PASS adjacent-channel rank-one price 2 0.1079171510802941 fraction upper 0.9999900000981912
+PASS exact adjacent-channel escape pricing (not yet full feasibility)
+adjacent escape preflight 0 1.1 x 0.0007935658784643084 index eligible True negative sectors 4 min -1.0060234508617911e-05
+adjacent escape preflight 0 2.0 x 0.001442847051753288 index eligible True negative sectors 4 min -2.213583332187502e-05
+adjacent escape preflight 0 4.0 x 0.002885694103506576 index eligible True negative sectors 4 min -5.5928960851238835e-05
+adjacent escape preflight 0 8.0 x 0.005771388207013152 index eligible True negative sectors 4 min -0.00015134894627471764
+adjacent escape preflight 2 1.1 x 7.61793635948647e-06 index eligible True negative sectors 4 min -1.7836635033059994e-06
+adjacent escape preflight 2 2.0 x 1.3850793380884491e-05 index eligible True negative sectors 4 min -4.183066200017546e-06
+adjacent escape preflight 2 4.0 x 2.7701586761768982e-05 index eligible True negative sectors 4 min -9.776859057026042e-06
+adjacent escape preflight 2 8.0 x 5.5403173523537964e-05 index eligible True negative sectors 4 min -2.113259365954521e-05
+adjacent escape preflight 2 16.0 x 0.00011080634704707593 index eligible True negative sectors 4 min -4.399051497978168e-05
+adjacent escape preflight 2 32.0 x 0.00022161269409415186 index eligible True negative sectors 4 min -9.002866480768033e-05
+
+=== escape_search ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 2.432245949999924
+exact commutator and block compressions PASS 10.60972071499964
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 24.39328065800055
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+PASS adjacent-channel rank-one price 0 0.001035964387251237 fraction upper 0.9999899999987518
+PASS adjacent-channel rank-one price 2 0.1079171510802941 fraction upper 0.9999900000981912
+PASS exact adjacent-channel escape pricing (not yet full feasibility)
+adjacent escape preflight 0 1.1 x 0.0007935658784643084 index eligible True negative sectors 4 min -1.0060234508617911e-05
+adjacent escape preflight 0 2.0 x 0.001442847051753288 index eligible True negative sectors 4 min -2.213583332187502e-05
+adjacent escape preflight 0 4.0 x 0.002885694103506576 index eligible True negative sectors 4 min -5.5928960851238835e-05
+adjacent escape preflight 0 8.0 x 0.005771388207013152 index eligible True negative sectors 4 min -0.00015134894627471764
+adjacent escape preflight 2 1.1 x 7.61793635948647e-06 index eligible True negative sectors 4 min -1.7836635033059994e-06
+adjacent escape preflight 2 2.0 x 1.3850793380884491e-05 index eligible True negative sectors 4 min -4.183066200017546e-06
+adjacent escape preflight 2 4.0 x 2.7701586761768982e-05 index eligible True negative sectors 4 min -9.776859057026042e-06
+adjacent escape preflight 2 8.0 x 5.5403173523537964e-05 index eligible True negative sectors 4 min -2.113259365954521e-05
+adjacent escape preflight 2 16.0 x 0.00011080634704707593 index eligible True negative sectors 4 min -4.399051497978168e-05
+adjacent escape preflight 2 32.0 x 0.00022161269409415186 index eligible True negative sectors 4 min -9.002866480768033e-05
+inverse cone feasible numerical sign patterns 2 0
+no jointly feasible candidate interval in this bounded search
+adjacent plus j1 cone 0 0.000793565878 bounded_search_failure 0.0 0
+inverse cone feasible numerical sign patterns 1 1
+no jointly feasible candidate interval in this bounded search
+adjacent plus j1 cone 0 0.001442847052 bounded_search_failure 0.0 0
+inverse cone feasible numerical sign patterns 1 2
+no jointly feasible candidate interval in this bounded search
+adjacent plus j1 cone 0 0.002885694104 bounded_search_failure 0.0 0
+inverse cone feasible numerical sign patterns 1 2
+no jointly feasible candidate interval in this bounded search
+adjacent plus j1 cone 0 0.005771388207 bounded_search_failure 0.0 0
+inverse cone feasible numerical sign patterns 1 1
+no jointly feasible candidate interval in this bounded search
+adjacent plus j1 cone 2 7.617936e-06 bounded_search_failure 0.0 0
+inverse cone feasible numerical sign patterns 1 1
+no jointly feasible candidate interval in this bounded search
+adjacent plus j1 cone 2 1.3850793e-05 bounded_search_failure 0.0 0
+inverse cone feasible numerical sign patterns 1 2
+no jointly feasible candidate interval in this bounded search
+adjacent plus j1 cone 2 2.7701587e-05 bounded_search_failure 0.0 0
+inverse cone feasible numerical sign patterns 1 2
+no jointly feasible candidate interval in this bounded search
+adjacent plus j1 cone 2 5.5403174e-05 bounded_search_failure 0.0 0
+inverse cone feasible numerical sign patterns 1 2
+no jointly feasible candidate interval in this bounded search
+adjacent plus j1 cone 2 0.000110806347 bounded_search_failure 0.0 0
+inverse cone feasible numerical sign patterns 1 2
+no jointly feasible candidate interval in this bounded search
+adjacent plus j1 cone 2 0.000221612694 bounded_search_failure 0.0 0
+
+=== full_pure_gen ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 2.033696331000101
+exact commutator and block compressions PASS 15.837047509000513
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 18.774498584999492
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+pure dual sector (0, -1) cases 2
+pure dual sector (0, 1) cases 4
+pure dual sector (1, -1) cases 12
+pure dual sector (1, 1) cases 20
+pure dual sector (2, -1) cases 28
+pure dual sector (2, 1) cases 36
+pure dual sector (3, -1) cases 44
+pure dual sector (3, 1) cases 52
+pure dual sector (4, -1) cases 60
+pure dual sector (4, 1) cases 68
+pure dual sector (5, -1) cases 76
+pure dual sector (5, 1) cases 84
+pure dual sector (6, -1) cases 88
+pure dual sector (6, 1) cases 92
+pure dual sector (7, -1) cases 94
+pure dual sector (7, 1) cases 96
+pure dual sector (8, 1) cases 97
+PASS full pure dual witness (1, -1) [(0, 'O'), (1, 'O'), (2, 'O')] physical delta upper 0.3853189884354085
+PASS full pure dual witness (2, 1) [(1, 'O'), (2, 'O'), (3, 'O')] physical delta upper 1.06825637546886
+PASS full pure dual witness (0, 1) [(1, 'O')] physical delta upper 1.2495219427784816
+PASS full-family pure subspace dual exact witness subset
+
+=== pure_separation_gen ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 1.6029248029999508
+exact commutator and block compressions PASS 6.2491021969999565
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 17.41746907400011
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+PASS real-pure dual subspace positivity C000 (0, -1) [(1, 'E')] kernel dimension at most 1 alpha 0.00390625
+PASS real-pure dual subspace positivity C001 (0, -1) [(1, 'O')] kernel dimension at most 4 alpha 0.00390625
+PASS real-pure dual subspace positivity C002 (0, 1) [(1, 'E')] kernel dimension at most 10 alpha 0.00390625
+PASS real-pure dual subspace positivity C003 (0, 1) [(1, 'O')] kernel dimension at most 13 alpha 0.00390625
+PASS real-pure dual subspace positivity C004 (1, -1) [(0, 'E'), (1, 'E'), (2, 'E')] kernel dimension at most 18 alpha 0.03125
+PASS real-pure dual subspace positivity C005 (1, -1) [(0, 'E'), (1, 'E'), (2, 'O')] kernel dimension at most 6 alpha 0.03125
+PASS real-pure dual subspace positivity C006 (1, -1) [(0, 'E'), (1, 'O'), (2, 'E')] kernel dimension at most 21 alpha 0.03125
+PASS real-pure dual subspace positivity C007 (1, -1) [(0, 'E'), (1, 'O'), (2, 'O')] kernel dimension at most 12 alpha 0.03125
+PASS real-pure dual subspace positivity C008 (1, -1) [(0, 'O'), (1, 'E'), (2, 'E')] kernel dimension at most 5 alpha 0.03125
+PASS real-pure dual subspace positivity C009 (1, -1) [(0, 'O'), (1, 'E'), (2, 'O')] kernel dimension at most 1 alpha 0.03125
+PASS real-pure dual subspace positivity C010 (1, -1) [(0, 'O'), (1, 'O'), (2, 'E')] kernel dimension at most 10 alpha 0.015625
+PASS real-pure dual subspace positivity C011 (1, -1) [(0, 'O'), (1, 'O'), (2, 'O')] kernel dimension at most 17 alpha 8.0
+PASS real-pure dual subspace positivity C012 (1, 1) [(0, 'E'), (1, 'E'), (2, 'E')] kernel dimension at most 10 alpha 0.015625
+PASS real-pure dual subspace positivity C015 (1, 1) [(0, 'E'), (1, 'O'), (2, 'O')] kernel dimension at most 1 alpha 0.015625
+PASS real-pure dual subspace positivity C017 (1, 1) [(0, 'O'), (1, 'E'), (2, 'O')] kernel dimension at most 6 alpha 0.015625
+PASS real-pure dual subspace positivity C019 (1, 1) [(0, 'O'), (1, 'O'), (2, 'O')] kernel dimension at most 9 alpha 0.015625
+PASS real-pure dual subspace positivity C020 (2, -1) [(1, 'E'), (2, 'E'), (3, 'E')] kernel dimension at most 12 alpha 0.015625
+PASS real-pure dual subspace positivity C027 (2, -1) [(1, 'O'), (2, 'O'), (3, 'O')] kernel dimension at most 17 alpha 0.03125
+PASS real-pure dual subspace positivity C028 (2, 1) [(1, 'E'), (2, 'E'), (3, 'E')] kernel dimension at most 20 alpha 0.015625
+PASS real-pure dual subspace positivity C029 (2, 1) [(1, 'E'), (2, 'E'), (3, 'O')] kernel dimension at most 10 alpha 0.015625
+PASS real-pure dual subspace positivity C030 (2, 1) [(1, 'E'), (2, 'O'), (3, 'E')] kernel dimension at most 1 alpha 0.015625
+PASS real-pure dual subspace positivity C031 (2, 1) [(1, 'E'), (2, 'O'), (3, 'O')] kernel dimension at most 7 alpha 0.015625
+PASS real-pure dual subspace positivity C032 (2, 1) [(1, 'O'), (2, 'E'), (3, 'E')] kernel dimension at most 10 alpha 0.03125
+PASS real-pure dual subspace positivity C033 (2, 1) [(1, 'O'), (2, 'E'), (3, 'O')] kernel dimension at most 16 alpha 0.03125
+PASS real-pure dual subspace positivity C034 (2, 1) [(1, 'O'), (2, 'O'), (3, 'E')] kernel dimension at most 7 alpha 0.015625
+PASS real-pure dual subspace positivity C035 (2, 1) [(1, 'O'), (2, 'O'), (3, 'O')] kernel dimension at most 25 alpha 0.03125
+PASS real-pure dual subspace positivity C036 (3, -1) [(2, 'E'), (3, 'E'), (4, 'E')] kernel dimension at most 16 alpha 0.0078125
+PASS real-pure dual subspace positivity C037 (3, -1) [(2, 'E'), (3, 'E'), (4, 'O')] kernel dimension at most 3 alpha 0.0078125
+PASS real-pure dual subspace positivity C038 (3, -1) [(2, 'E'), (3, 'O'), (4, 'E')] kernel dimension at most 10 alpha 0.0078125
+PASS real-pure dual subspace positivity C039 (3, -1) [(2, 'E'), (3, 'O'), (4, 'O')] kernel dimension at most 9 alpha 0.0078125
+PASS real-pure dual subspace positivity C040 (3, -1) [(2, 'O'), (3, 'E'), (4, 'E')] kernel dimension at most 1 alpha 0.0078125
+PASS real-pure dual subspace positivity C042 (3, -1) [(2, 'O'), (3, 'O'), (4, 'E')] kernel dimension at most 7 alpha 0.0078125
+PASS real-pure dual subspace positivity C043 (3, -1) [(2, 'O'), (3, 'O'), (4, 'O')] kernel dimension at most 17 alpha 0.0078125
+PASS real-pure dual subspace positivity C044 (3, 1) [(2, 'E'), (3, 'E'), (4, 'E')] kernel dimension at most 11 alpha 0.00390625
+PASS real-pure dual subspace positivity C051 (3, 1) [(2, 'O'), (3, 'O'), (4, 'O')] kernel dimension at most 12 alpha 0.00390625
+PASS real-pure dual subspace positivity C052 (4, -1) [(3, 'E'), (4, 'E'), (5, 'E')] kernel dimension at most 6 alpha 0.00390625
+PASS real-pure dual subspace positivity C059 (4, -1) [(3, 'O'), (4, 'O'), (5, 'O')] kernel dimension at most 10 alpha 0.00390625
+PASS real-pure dual subspace positivity C060 (4, 1) [(3, 'E'), (4, 'E'), (5, 'E')] kernel dimension at most 11 alpha 0.00390625
+PASS real-pure dual subspace positivity C061 (4, 1) [(3, 'E'), (4, 'E'), (5, 'O')] kernel dimension at most 4 alpha 0.00390625
+PASS real-pure dual subspace positivity C063 (4, 1) [(3, 'E'), (4, 'O'), (5, 'O')] kernel dimension at most 3 alpha 0.00390625
+PASS real-pure dual subspace positivity C064 (4, 1) [(3, 'O'), (4, 'E'), (5, 'E')] kernel dimension at most 7 alpha 0.00390625
+PASS real-pure dual subspace positivity C065 (4, 1) [(3, 'O'), (4, 'E'), (5, 'O')] kernel dimension at most 10 alpha 0.00390625
+PASS real-pure dual subspace positivity C066 (4, 1) [(3, 'O'), (4, 'O'), (5, 'E')] kernel dimension at most 6 alpha 0.00390625
+PASS real-pure dual subspace positivity C067 (4, 1) [(3, 'O'), (4, 'O'), (5, 'O')] kernel dimension at most 15 alpha 0.00390625
+PASS real-pure dual subspace positivity C068 (5, -1) [(4, 'E'), (5, 'E'), (6, 'E')] kernel dimension at most 5 alpha 0.00390625
+PASS real-pure dual subspace positivity C069 (5, -1) [(4, 'E'), (5, 'E'), (6, 'O')] kernel dimension at most 2 alpha 0.00390625
+PASS real-pure dual subspace positivity C070 (5, -1) [(4, 'E'), (5, 'O'), (6, 'E')] kernel dimension at most 4 alpha 0.00390625
+PASS real-pure dual subspace positivity C071 (5, -1) [(4, 'E'), (5, 'O'), (6, 'O')] kernel dimension at most 4 alpha 0.00390625
+PASS real-pure dual subspace positivity C074 (5, -1) [(4, 'O'), (5, 'O'), (6, 'E')] kernel dimension at most 3 alpha 0.00390625
+PASS real-pure dual subspace positivity C075 (5, -1) [(4, 'O'), (5, 'O'), (6, 'O')] kernel dimension at most 6 alpha 0.00390625
+PASS real-pure dual subspace positivity C076 (5, 1) [(4, 'E'), (5, 'E'), (6, 'E')] kernel dimension at most 3 alpha 0.00390625
+PASS real-pure dual subspace positivity C082 (5, 1) [(4, 'O'), (5, 'O'), (6, 'E')] kernel dimension at most 1 alpha 0.00390625
+PASS real-pure dual subspace positivity C083 (5, 1) [(4, 'O'), (5, 'O'), (6, 'O')] kernel dimension at most 4 alpha 0.00390625
+PASS real-pure dual subspace positivity C087 (6, -1) [(5, 'O'), (6, 'O'), (7, 'O')] kernel dimension at most 2 alpha 0.00390625
+PASS real-pure dual subspace positivity C088 (6, 1) [(5, 'E'), (6, 'E'), (7, 'O')] kernel dimension at most 2 alpha 0.00390625
+PASS real-pure dual subspace positivity C089 (6, 1) [(5, 'E'), (6, 'O'), (7, 'O')] kernel dimension at most 1 alpha 0.00390625
+PASS real-pure dual subspace positivity C090 (6, 1) [(5, 'O'), (6, 'E'), (7, 'O')] kernel dimension at most 4 alpha 0.00390625
+PASS real-pure dual subspace positivity C091 (6, 1) [(5, 'O'), (6, 'O'), (7, 'O')] kernel dimension at most 4 alpha 0.00390625
+PASS real-pure dual subspace positivity C092 (7, -1) [(6, 'E'), (7, 'O')] kernel dimension at most 1 alpha 0.00390625
+PASS real-pure dual subspace positivity C093 (7, -1) [(6, 'O'), (7, 'O')] kernel dimension at most 1 alpha 0.00390625
+PASS real-pure dual subspace positivity C096 (8, 1) [(7, 'O')] kernel dimension at most 1 alpha 0.00390625
+PASS real-pure vs mixed dual separation 97 exact empty 36 exact positive 61

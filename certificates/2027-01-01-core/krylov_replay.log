@@ -1,0 +1,27 @@
+power 1 max 448 gcd 2
+power 2 max 448 gcd 2
+power 3 max 2880 gcd 1
+power 4 max 38592 gcd 1
+power 5 max 549632 gcd 1
+power 6 max 8999424 gcd 1
+power 7 max 155043840 gcd 1
+power 8 max 2644185600 gcd 1
+power 9 max 45135512576 gcd 1
+power 10 max 931512221760 gcd 1
+power 11 max 19754933736768 gcd 1
+power 12 max 419666072863904 gcd 1
+power 13 max 8943323737323648 gcd 1
+dimension 1 ratio 0.4444427718400321 rank 8 8
+dimension 2 ratio 0.35350703421332724 rank 24 32
+dimension 3 ratio 0.35034560757438066 rank 40 56
+dimension 4 ratio 0.3501521733911009 rank 72 128
+dimension 5 ratio 0.3501282933718193 rank 120 200
+dimension 6 ratio 0.35012461532132266 rank 168 416
+dimension 7 ratio 0.350123893131173 rank 264 729
+dimension 8 ratio 0.3501237151157005 rank 376 729
+dimension 9 ratio 0.35012364688456654 rank 547 729
+dimension 10 ratio 0.3501236283014082 rank 655 729
+dimension 11 ratio 0.35012362484526305 rank 698 729
+dimension 12 ratio 0.3501236246355061 rank 717 729
+dimension 13 ratio 0.3501236246297639 rank 727 729
+PASS independently reconstructed all exact moments, all pre-twirl rank controls, global spin 1 and reflection, and saved rational candidate quotients

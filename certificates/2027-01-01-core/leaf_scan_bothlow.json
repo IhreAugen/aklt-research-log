@@ -1,0 +1,1183 @@
+{
+  "target_delta": "87531/250000",
+  "scope": "Necessary core plus (2, -1) and (0,1). No exclusive channel; full common matrix. Exact positive outcomes require original full-block integer certificate; other outcomes neither disprove nor prove feasibility.",
+  "whitening": [
+    {
+      "j": 0,
+      "side": "E",
+      "shift": 62,
+      "dim": 15
+    },
+    {
+      "j": 0,
+      "side": "O",
+      "shift": 60,
+      "dim": 20
+    },
+    {
+      "j": 1,
+      "side": "E",
+      "shift": 58,
+      "dim": 48
+    },
+    {
+      "j": 1,
+      "side": "O",
+      "shift": 59,
+      "dim": 42
+    },
+    {
+      "j": 2,
+      "side": "E",
+      "shift": 59,
+      "dim": 51
+    },
+    {
+      "j": 2,
+      "side": "O",
+      "shift": 58,
+      "dim": 54
+    },
+    {
+      "j": 3,
+      "side": "E",
+      "shift": 62,
+      "dim": 45
+    },
+    {
+      "j": 3,
+      "side": "O",
+      "shift": 58,
+      "dim": 39
+    },
+    {
+      "j": 4,
+      "side": "E",
+      "shift": 60,
+      "dim": 24
+    },
+    {
+      "j": 4,
+      "side": "O",
+      "shift": 61,
+      "dim": 25
+    },
+    {
+      "j": 5,
+      "side": "E",
+      "shift": 62,
+      "dim": 12
+    },
+    {
+      "j": 5,
+      "side": "O",
+      "shift": 60,
+      "dim": 9
+    },
+    {
+      "j": 6,
+      "side": "E",
+      "shift": 62,
+      "dim": 3
+    },
+    {
+      "j": 6,
+      "side": "O",
+      "shift": 61,
+      "dim": 3
+    }
+  ],
+  "trials": [
+    {
+      "tag": "leaf_scan_bothlow",
+      "group": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "status": "bounded_search_no_certificate",
+      "proposal": {
+        "minimum": -7.134132333956238e-07,
+        "active_variables": 6825,
+        "history": [
+          {
+            "method": "LBFGS",
+            "iterations": 260,
+            "minimum": -4.680828334576441e-06,
+            "best": -4.680828334576441e-06,
+            "loss": 1.893180044427965e-11,
+            "grad": 9.011584432341951e-08
+          },
+          {
+            "method": "Newton",
+            "iteration": 0,
+            "minimum": -4.575127624822891e-06,
+            "best": -4.575127624822891e-06,
+            "loss": 1.811520743525571e-11,
+            "grad": 1.8563855794812405e-07,
+            "step": 0.03125,
+            "damping": 1e-09,
+            "hvp": 714,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 1,
+            "minimum": -4.5311025726470156e-06,
+            "best": -4.5311025726470156e-06,
+            "loss": 1.777225872170956e-11,
+            "grad": 1.8329985479591798e-07,
+            "step": 0.015625,
+            "damping": 2e-09,
+            "hvp": 714,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 2,
+            "minimum": -4.492561558937667e-06,
+            "best": -4.492561558937667e-06,
+            "loss": 1.7473470013207727e-11,
+            "grad": 1.8116452168297958e-07,
+            "step": 0.015625,
+            "damping": 4e-09,
+            "hvp": 714,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 3,
+            "minimum": -4.491535236662978e-06,
+            "best": -4.4843520755175885e-06,
+            "loss": 1.7465474730908134e-11,
+            "grad": 1.8107666820884128e-07,
+            "step": 0.00048828125,
+            "damping": 8e-09,
+            "hvp": 714,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 4,
+            "minimum": -4.49142149839524e-06,
+            "best": -4.4842571757584525e-06,
+            "loss": 1.7464819545536833e-11,
+            "grad": 1.80881689998663e-07,
+            "step": 6.103515625e-05,
+            "damping": 1.6e-08,
+            "hvp": 714,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 5,
+            "minimum": -4.1129272817938615e-06,
+            "best": -3.7450813832062913e-06,
+            "loss": 1.5024534733885968e-11,
+            "grad": 5.439650063279914e-07,
+            "step": 0.25,
+            "damping": 3.2e-08,
+            "hvp": 845,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 6,
+            "minimum": -3.5283448587876094e-06,
+            "best": -3.5283448587876094e-06,
+            "loss": 1.2280287473856334e-11,
+            "grad": 1.29279331939279e-06,
+            "step": 1.0,
+            "damping": 6.4e-08,
+            "hvp": 845,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 7,
+            "minimum": -3.1902104533135014e-06,
+            "best": -3.1902104533135014e-06,
+            "loss": 1.1660159855218284e-11,
+            "grad": 1.926651993551417e-06,
+            "step": 0.5,
+            "damping": 2.24e-08,
+            "hvp": 845,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 8,
+            "minimum": -2.946884140306322e-06,
+            "best": -2.946884140306322e-06,
+            "loss": 8.239938258262375e-12,
+            "grad": 9.897369840373947e-07,
+            "step": 0.5,
+            "damping": 7.84e-09,
+            "hvp": 845,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 9,
+            "minimum": -2.897075119582756e-06,
+            "best": -2.897075119582756e-06,
+            "loss": 7.903548877594907e-12,
+            "grad": 9.284413584294827e-07,
+            "step": 0.0625,
+            "damping": 2.7439999999999996e-09,
+            "hvp": 845,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 10,
+            "minimum": -2.8882730005729617e-06,
+            "best": -2.8882730005729617e-06,
+            "loss": 7.839351629172482e-12,
+            "grad": 9.139380379059812e-07,
+            "step": 0.015625,
+            "damping": 5.487999999999999e-09,
+            "hvp": 845,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 11,
+            "minimum": -2.8874598699706446e-06,
+            "best": -2.8850207384528094e-06,
+            "loss": 7.832742274716307e-12,
+            "grad": 9.121521223507357e-07,
+            "step": 0.001953125,
+            "damping": 1.0975999999999998e-08,
+            "hvp": 845,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 12,
+            "minimum": -2.8873810693149293e-06,
+            "best": -2.8849384459791914e-06,
+            "loss": 7.83244242065495e-12,
+            "grad": 9.189245801865383e-07,
+            "step": 0.000244140625,
+            "damping": 2.1951999999999997e-08,
+            "hvp": 845,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 13,
+            "minimum": -2.642541976100824e-06,
+            "best": -2.642541976100824e-06,
+            "loss": 6.274409998525929e-12,
+            "grad": 5.950987978518337e-07,
+            "step": 1.0,
+            "damping": 4.3903999999999994e-08,
+            "hvp": 991,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 14,
+            "minimum": -2.568407287403234e-06,
+            "best": -2.49454505496458e-06,
+            "loss": 6.007423983714762e-12,
+            "grad": 6.502066572266168e-07,
+            "step": 0.125,
+            "damping": 1.53664e-08,
+            "hvp": 991,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 15,
+            "minimum": -2.340019584583086e-06,
+            "best": -2.340019584583086e-06,
+            "loss": 5.0155251421089265e-12,
+            "grad": 6.19527867679354e-07,
+            "step": 1.0,
+            "damping": 3.07328e-08,
+            "hvp": 991,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 16,
+            "minimum": -2.174310780393412e-06,
+            "best": -2.174310780393412e-06,
+            "loss": 4.7199641658839e-12,
+            "grad": 1.0822144289843813e-06,
+            "step": 0.5,
+            "damping": 1.0756479999999998e-08,
+            "hvp": 991,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 17,
+            "minimum": -2.1278664910742277e-06,
+            "best": -2.1278664910742277e-06,
+            "loss": 4.415513702793883e-12,
+            "grad": 9.480599484966615e-07,
+            "step": 0.125,
+            "damping": 3.764767999999999e-09,
+            "hvp": 991,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 18,
+            "minimum": -2.0922355099076153e-06,
+            "best": -2.0922355099076153e-06,
+            "loss": 4.183840265916355e-12,
+            "grad": 8.308596543680418e-07,
+            "step": 0.125,
+            "damping": 7.529535999999998e-09,
+            "hvp": 991,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 19,
+            "minimum": -2.0775730419887193e-06,
+            "best": -2.0775730419887193e-06,
+            "loss": 4.0895492552210595e-12,
+            "grad": 7.792945887148402e-07,
+            "step": 0.0625,
+            "damping": 1.5059071999999996e-08,
+            "hvp": 991,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 20,
+            "minimum": -2.076795788519126e-06,
+            "best": -2.0760185839457147e-06,
+            "loss": 4.0843419926494755e-12,
+            "grad": 7.762519060803553e-07,
+            "step": 0.00390625,
+            "damping": 3.011814399999999e-08,
+            "hvp": 991,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 21,
+            "minimum": -2.0764723446499864e-06,
+            "best": -2.0755020785570377e-06,
+            "loss": 4.084287530698436e-12,
+            "grad": 7.571271586698891e-07,
+            "step": 0.001953125,
+            "damping": 6.023628799999998e-08,
+            "hvp": 991,
+            "cg_status": 0,
+            "negative_modes": [
+              1,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 22,
+            "minimum": -1.9525300360328666e-06,
+            "best": -1.9525300360328666e-06,
+            "loss": 3.420530287147022e-12,
+            "grad": 2.173826751533245e-07,
+            "step": 1.0,
+            "damping": 1.2047257599999997e-07,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 23,
+            "minimum": -1.861341822612026e-06,
+            "best": -1.861341822612026e-06,
+            "loss": 3.3830160671691926e-12,
+            "grad": 7.545274787554488e-07,
+            "step": 0.5,
+            "damping": 4.216540159999998e-08,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 24,
+            "minimum": -1.664739755892705e-06,
+            "best": -1.664739755892705e-06,
+            "loss": 2.845550189108909e-12,
+            "grad": 5.862513696389716e-07,
+            "step": 1.0,
+            "damping": 1.4757890559999993e-08,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 25,
+            "minimum": -1.6160826213826175e-06,
+            "best": -1.5675771538102855e-06,
+            "loss": 2.67856712955004e-12,
+            "grad": 6.666419198915779e-07,
+            "step": 0.125,
+            "damping": 5.165261695999997e-09,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 26,
+            "minimum": -1.5218974599314097e-06,
+            "best": -1.5218974599314097e-06,
+            "loss": 2.08256555852085e-12,
+            "grad": 8.456213151653645e-08,
+            "step": 1.0,
+            "damping": 1.0330523391999994e-08,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 27,
+            "minimum": -1.465358794683554e-06,
+            "best": -1.465358794683554e-06,
+            "loss": 2.0507160918068388e-12,
+            "grad": 5.85634756675946e-07,
+            "step": 0.125,
+            "damping": 3.6156831871999978e-09,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 28,
+            "minimum": -1.279080363527605e-06,
+            "best": -1.279080363527605e-06,
+            "loss": 1.9960470803626673e-12,
+            "grad": 7.496254744263653e-07,
+            "step": 1.0,
+            "damping": 7.2313663743999955e-09,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 29,
+            "minimum": -1.251078918556052e-06,
+            "best": -1.251078918556052e-06,
+            "loss": 1.8900353500541804e-12,
+            "grad": 7.73596221372758e-07,
+            "step": 0.125,
+            "damping": 2.530978231039998e-09,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 30,
+            "minimum": -1.183827028721094e-06,
+            "best": -1.183827028721094e-06,
+            "loss": 1.2850109861126882e-12,
+            "grad": 7.659303287867414e-08,
+            "step": 1.0,
+            "damping": 5.061956462079996e-09,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 31,
+            "minimum": -1.1264881542622553e-06,
+            "best": -1.0693631208349425e-06,
+            "loss": 1.1980789825850066e-12,
+            "grad": 2.1538780976370141e-07,
+            "step": 0.125,
+            "damping": 1.7716847617279986e-09,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 32,
+            "minimum": -9.941259979812969e-07,
+            "best": -9.941259979812969e-07,
+            "loss": 1.1057677632026083e-12,
+            "grad": 4.328266869247537e-07,
+            "step": 1.0,
+            "damping": 3.5433695234559973e-09,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 33,
+            "minimum": -9.49060422606563e-07,
+            "best": -9.49060422606563e-07,
+            "loss": 9.970151149492048e-13,
+            "grad": 4.948216929044323e-07,
+            "step": 0.25,
+            "damping": 1.240179333209599e-09,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 34,
+            "minimum": -9.18796174024925e-07,
+            "best": -9.18796174024925e-07,
+            "loss": 8.291729784597816e-13,
+            "grad": 2.497980411055787e-07,
+            "step": 0.5,
+            "damping": 2.480358666419198e-09,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 35,
+            "minimum": -9.111981086208732e-07,
+            "best": -9.111981086208732e-07,
+            "loss": 8.115958222413432e-13,
+            "grad": 2.3429798233803437e-07,
+            "step": 0.0625,
+            "damping": 8.681255332467192e-10,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 36,
+            "minimum": -9.104749942299658e-07,
+            "best": -9.097519294678572e-07,
+            "loss": 8.098159161077453e-13,
+            "grad": 2.3246938182433892e-07,
+            "step": 0.0078125,
+            "damping": 1.7362510664934384e-09,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 37,
+            "minimum": -9.10185054062748e-07,
+            "best": -9.097519294678572e-07,
+            "loss": 8.090451778939647e-13,
+            "grad": 2.3156173354758708e-07,
+            "step": 0.00390625,
+            "damping": 3.4725021329868767e-09,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 38,
+            "minimum": -9.100639671764188e-07,
+            "best": -9.097007182596577e-07,
+            "loss": 8.08699231490832e-13,
+            "grad": 2.3110957189992308e-07,
+            "step": 0.001953125,
+            "damping": 6.9450042659737535e-09,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 39,
+            "minimum": -9.100125443038267e-07,
+            "best": -9.096525972133103e-07,
+            "loss": 8.085983304760082e-13,
+            "grad": 2.3293140252319683e-07,
+            "step": 0.0009765625,
+            "damping": 1.3890008531947507e-08,
+            "hvp": 1114,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 40,
+            "minimum": -8.730709004361717e-07,
+            "best": -8.730709004361717e-07,
+            "loss": 7.174252351432452e-13,
+            "grad": 9.511696202595604e-08,
+            "step": 1.0,
+            "damping": 2.7780017063895014e-08,
+            "hvp": 1259,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 41,
+            "minimum": -8.511302167257779e-07,
+            "best": -8.292397690110532e-07,
+            "loss": 6.883570238665746e-13,
+            "grad": 1.4978315395103394e-07,
+            "step": 0.25,
+            "damping": 9.723005972363255e-09,
+            "hvp": 1259,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 42,
+            "minimum": -7.942745063112921e-07,
+            "best": -7.942745063112921e-07,
+            "loss": 6.369014985868983e-13,
+            "grad": 2.161365663956551e-07,
+            "step": 1.0,
+            "damping": 1.944601194472651e-08,
+            "hvp": 1259,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 43,
+            "minimum": -7.700930431431017e-07,
+            "best": -7.700930431431017e-07,
+            "loss": 6.007660167649038e-13,
+            "grad": 3.022350873228821e-07,
+            "step": 0.5,
+            "damping": 6.806104180654278e-09,
+            "hvp": 1259,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 44,
+            "minimum": -7.402938351904866e-07,
+            "best": -7.402938351904866e-07,
+            "loss": 5.332206063838241e-13,
+            "grad": 1.6563139566823166e-07,
+            "step": 0.5,
+            "damping": 2.3821364632289973e-09,
+            "hvp": 1259,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 45,
+            "minimum": -7.376109043023315e-07,
+            "best": -7.376109043023315e-07,
+            "loss": 5.287522859561211e-13,
+            "grad": 1.6053492449858558e-07,
+            "step": 0.03125,
+            "damping": 8.33747762130149e-10,
+            "hvp": 1259,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 46,
+            "minimum": -7.36522478223731e-07,
+            "best": -7.36522478223731e-07,
+            "loss": 5.268730699547776e-13,
+            "grad": 1.5804618712013066e-07,
+            "step": 0.015625,
+            "damping": 1.667495524260298e-09,
+            "hvp": 1259,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 47,
+            "minimum": -7.356114511481527e-07,
+            "best": -7.356114511481527e-07,
+            "loss": 5.252418105875848e-13,
+            "grad": 1.5559511308726983e-07,
+            "step": 0.015625,
+            "damping": 3.334991048520596e-09,
+            "hvp": 1259,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 48,
+            "minimum": -7.355633035161429e-07,
+            "best": -7.35515156626595e-07,
+            "loss": 5.251516607744322e-13,
+            "grad": 1.5544322846272688e-07,
+            "step": 0.0009765625,
+            "damping": 6.669982097041192e-09,
+            "hvp": 1259,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 49,
+            "minimum": -7.355433066613319e-07,
+            "best": -7.354833179808734e-07,
+            "loss": 5.251119194116202e-13,
+            "grad": 1.5536734375743636e-07,
+            "step": 0.00048828125,
+            "damping": 1.3339964194082384e-08,
+            "hvp": 1259,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 50,
+            "minimum": -7.355271467884139e-07,
+            "best": -7.35478666733518e-07,
+            "loss": 5.250771740428856e-13,
+            "grad": 1.5529149277959011e-07,
+            "step": 0.00048828125,
+            "damping": 2.6679928388164768e-08,
+            "hvp": 1259,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 51,
+            "minimum": -7.355240012873243e-07,
+            "best": -7.354768161469153e-07,
+            "loss": 5.250696468942723e-13,
+            "grad": 1.5527253653379032e-07,
+            "step": 0.0001220703125,
+            "damping": 5.3359856776329535e-08,
+            "hvp": 1259,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 52,
+            "minimum": -7.355228304924729e-07,
+            "best": -7.354491320846914e-07,
+            "loss": 5.250674365792826e-13,
+            "grad": 1.5527778098683692e-07,
+            "step": 6.103515625e-05,
+            "damping": 1.0671971355265907e-07,
+            "hvp": 1259,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 53,
+            "minimum": -7.233136581189175e-07,
+            "best": -7.233136581189175e-07,
+            "loss": 4.960620364563647e-13,
+            "grad": 6.079311173939833e-08,
+            "step": 1.0,
+            "damping": 2.1343942710531814e-07,
+            "hvp": 1403,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              5,
+              1,
+              2
+            ]
+          },
+          {
+            "method": "Newton",
+            "iteration": 54,
+            "minimum": -7.18360211611777e-07,
+            "best": -7.134132333956238e-07,
+            "loss": 4.904079050851138e-13,
+            "grad": 7.943415848974462e-08,
+            "step": 0.125,
+            "damping": 7.470379948686135e-08,
+            "hvp": 1403,
+            "cg_status": 0,
+            "negative_modes": [
+              2,
+              1,
+              5,
+              1,
+              2
+            ]
+          }
+        ],
+        "numeric_dual_diagnostic": {
+          "gradient_norm": 7.943415848974462e-08,
+          "negative_trace": 1.8511655199125172e-06,
+          "endpoint_weight": 1.8769960818537634e-07,
+          "residual_per_endpoint": 0.4231983180875565
+        }
+      }
+    }
+  ]
+}

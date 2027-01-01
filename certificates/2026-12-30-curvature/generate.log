@@ -1,0 +1,12 @@
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 1.4398515630000475
+exact commutator and block compressions PASS 5.267186172000038
+family cache: all 38 ingredients commute and are exact 4.155046838000089
+100003 pass29 low rank 4 Schur rank 35 36 per block [([0, 1], 35, 36), ([1, -1], 35, 36), ([1, 1], 35, 36), ([2, 1], 35, 36)]
+100003 pass31 low rank 4 Schur rank 35 36 per block [([0, 1], 35, 36), ([1, -1], 35, 36), ([1, 1], 35, 36), ([2, 1], 35, 36)]
+100003 fail5 low rank 4 Schur rank 35 36 per block [([0, 1], 35, 36), ([1, -1], 35, 36), ([1, 1], 35, 36), ([2, 1], 35, 36)]
+100003 fail6 low rank 4 Schur rank 35 36 per block [([0, 1], 35, 36), ([1, -1], 35, 36), ([1, 1], 35, 36), ([2, 1], 35, 36)]
+100019 pass29 low rank 4 Schur rank 35 36 per block [([0, 1], 35, 36), ([1, -1], 35, 36), ([1, 1], 35, 36), ([2, 1], 35, 36)]
+100019 pass31 low rank 4 Schur rank 35 36 per block [([0, 1], 35, 36), ([1, -1], 35, 36), ([1, 1], 35, 36), ([2, 1], 35, 36)]
+100019 fail5 low rank 4 Schur rank 35 36 per block [([0, 1], 35, 36), ([1, -1], 35, 36), ([1, 1], 35, 36), ([2, 1], 35, 36)]
+100019 fail6 low rank 4 Schur rank 35 36 per block [([0, 1], 35, 36), ([1, -1], 35, 36), ([1, 1], 35, 36), ([2, 1], 35, 36)]
+PASS modular curvature ranks and tangent identity

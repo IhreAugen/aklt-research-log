@@ -1,0 +1,1466 @@
+{
+  "target": 2e-06,
+  "kind": "numerical proposals only; index screening is not sufficient",
+  "results": [
+    {
+      "j": 0,
+      "factor": 1.1,
+      "coefficient": 0.0007935658784643084,
+      "admissible_for_single_j1_rank_one_necessary_index": true,
+      "minimum": -1.0060234508617911e-05,
+      "negative_sector_count": 4,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "minimum": 0.006226580838519345,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "minimum": 1.357252584001514e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "minimum": -1.0060234508617911e-05,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "minimum": -2.6572992223546733e-06,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "minimum": 6.522457890341309e-05,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "minimum": 1.3570172879991144e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "minimum": 0.009661541393674176,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "minimum": 0.013074427390498425,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "minimum": 0.4081868896230994,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "minimum": 0.34842727575278404,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "minimum": 1.0110705889708986,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "minimum": 1.2300349747006838,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "minimum": 3.0860385294649832,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "minimum": 2.625971327715983,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "minimum": 6.192011335679553,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "minimum": 6.2330569486951,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "minimum": 12.649964299999999,
+          "negatives_lower_at_target": 0
+        }
+      ]
+    },
+    {
+      "j": 0,
+      "factor": 2.0,
+      "coefficient": 0.001442847051753288,
+      "admissible_for_single_j1_rank_one_necessary_index": true,
+      "minimum": -2.213583332187502e-05,
+      "negative_sector_count": 4,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "minimum": 0.006226580838519345,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "minimum": 1.357252584001514e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "minimum": -2.213583332187502e-05,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "minimum": -6.251481084168971e-06,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "minimum": 6.522457890341309e-05,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "minimum": 1.3570172879991144e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "minimum": 0.009661541393674176,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "minimum": 0.013074427390498425,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "minimum": 0.4081868896230994,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "minimum": 0.34842727575278404,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "minimum": 1.0110705889708986,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "minimum": 1.2300349747006838,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "minimum": 3.0860385294649832,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "minimum": 2.625971327715983,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "minimum": 6.192011335679553,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "minimum": 6.2330569486951,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "minimum": 12.649964299999999,
+          "negatives_lower_at_target": 0
+        }
+      ]
+    },
+    {
+      "j": 0,
+      "factor": 4.0,
+      "coefficient": 0.002885694103506576,
+      "admissible_for_single_j1_rank_one_necessary_index": true,
+      "minimum": -5.5928960851238835e-05,
+      "negative_sector_count": 4,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "minimum": 0.006226580838519345,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "minimum": 1.357252584001514e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "minimum": -5.5928960851238835e-05,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "minimum": -1.7974911090797852e-05,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "minimum": 6.522457890341309e-05,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "minimum": 1.3570172879991144e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "minimum": 0.009661541393674176,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "minimum": 0.013074427390498425,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "minimum": 0.4081868896230994,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "minimum": 0.34842727575278404,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "minimum": 1.0110705889708986,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "minimum": 1.2300349747006838,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "minimum": 3.0860385294649832,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "minimum": 2.625971327715983,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "minimum": 6.192011335679553,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "minimum": 6.2330569486951,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "minimum": 12.649964299999999,
+          "negatives_lower_at_target": 0
+        }
+      ]
+    },
+    {
+      "j": 0,
+      "factor": 8.0,
+      "coefficient": 0.005771388207013152,
+      "admissible_for_single_j1_rank_one_necessary_index": true,
+      "minimum": -0.00015134894627471764,
+      "negative_sector_count": 4,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "minimum": 0.006226580838519345,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "minimum": 1.357252584001514e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "minimum": -0.00015134894627471764,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "minimum": -5.521076793739302e-05,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "minimum": 6.522457890341309e-05,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "minimum": 1.3570172879991144e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "minimum": 0.009661541393674176,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "minimum": 0.013074427390498425,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "minimum": 0.4081868896230994,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "minimum": 0.34842727575278404,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "minimum": 1.0110705889708986,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "minimum": 1.2300349747006838,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "minimum": 3.0860385294649832,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "minimum": 2.625971327715983,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "minimum": 6.192011335679553,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "minimum": 6.2330569486951,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "minimum": 12.649964299999999,
+          "negatives_lower_at_target": 0
+        }
+      ]
+    },
+    {
+      "j": 2,
+      "factor": 1.1,
+      "coefficient": 7.61793635948647e-06,
+      "admissible_for_single_j1_rank_one_necessary_index": true,
+      "minimum": -1.7836635033059994e-06,
+      "negative_sector_count": 4,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "minimum": 0.006226580838519345,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "minimum": 1.357252584001514e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "minimum": -1.7836635033059994e-06,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "minimum": -3.962188771830456e-07,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "minimum": 6.664689437978091e-05,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "minimum": -2.3158813318757013e-07,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "minimum": 0.009658261805706954,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "minimum": 0.01307128058393811,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "minimum": 0.4081868896230994,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "minimum": 0.34842727575278404,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "minimum": 1.0110705889708986,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "minimum": 1.2300349747006838,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "minimum": 3.0860385294649832,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "minimum": 2.625971327715983,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "minimum": 6.192011335679553,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "minimum": 6.2330569486951,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "minimum": 12.649964299999999,
+          "negatives_lower_at_target": 0
+        }
+      ]
+    },
+    {
+      "j": 2,
+      "factor": 2.0,
+      "coefficient": 1.3850793380884491e-05,
+      "admissible_for_single_j1_rank_one_necessary_index": true,
+      "minimum": -4.183066200017546e-06,
+      "negative_sector_count": 4,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "minimum": 0.006226580838519345,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "minimum": 1.357252584001514e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "minimum": -4.183066200017546e-06,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "minimum": -8.434680589365187e-07,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "minimum": 6.781057740738283e-05,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "minimum": -4.797920514755699e-07,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "minimum": 0.009655578494745434,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "minimum": 0.01306870591201521,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "minimum": 0.4081868896230994,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "minimum": 0.34842727575278404,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "minimum": 1.0110705889708986,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "minimum": 1.2300349747006838,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "minimum": 3.0860385294649832,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "minimum": 2.625971327715983,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "minimum": 6.192011335679553,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "minimum": 6.2330569486951,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "minimum": 12.649964299999999,
+          "negatives_lower_at_target": 0
+        }
+      ]
+    },
+    {
+      "j": 2,
+      "factor": 4.0,
+      "coefficient": 2.7701586761768982e-05,
+      "admissible_for_single_j1_rank_one_necessary_index": true,
+      "minimum": -9.776859057026042e-06,
+      "negative_sector_count": 4,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "minimum": 0.006226580838519345,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "minimum": 1.357252584001514e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "minimum": -9.776859057026042e-06,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "minimum": -2.1628990826392515e-06,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "minimum": 7.039644417488648e-05,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "minimum": -1.2261459280214004e-06,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "minimum": 0.009649615543751544,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "minimum": 0.01306298438016976,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "minimum": 0.4081868896230994,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "minimum": 0.34842727575278404,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "minimum": 1.0110705889708986,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "minimum": 1.2300349747006838,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "minimum": 3.0860385294649832,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "minimum": 2.625971327715983,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "minimum": 6.192011335679553,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "minimum": 6.2330569486951,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "minimum": 12.649964299999999,
+          "negatives_lower_at_target": 0
+        }
+      ]
+    },
+    {
+      "j": 2,
+      "factor": 8.0,
+      "coefficient": 5.5403173523537964e-05,
+      "admissible_for_single_j1_rank_one_necessary_index": true,
+      "minimum": -2.113259365954521e-05,
+      "negative_sector_count": 4,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "minimum": 0.006226580838519345,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "minimum": 1.357252584001514e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "minimum": -2.113259365954521e-05,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "minimum": -5.748912398817924e-06,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "minimum": 7.55677822113627e-05,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "minimum": -3.5597504859532543e-06,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "minimum": 0.009637689485603777,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "minimum": 0.013051541156421369,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "minimum": 0.4081868896230994,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "minimum": 0.34842727575278404,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "minimum": 1.0110705889708986,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "minimum": 1.2300349747006838,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "minimum": 3.0860385294649832,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "minimum": 2.625971327715983,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "minimum": 6.192011335679553,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "minimum": 6.2330569486951,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "minimum": 12.649964299999999,
+          "negatives_lower_at_target": 0
+        }
+      ]
+    },
+    {
+      "j": 2,
+      "factor": 16.0,
+      "coefficient": 0.00011080634704707593,
+      "admissible_for_single_j1_rank_one_necessary_index": true,
+      "minimum": -4.399051497978168e-05,
+      "negative_sector_count": 4,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "minimum": 0.006226580838519345,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "minimum": 1.357252584001514e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "minimum": -4.399051497978168e-05,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "minimum": -1.484189080846556e-05,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "minimum": 8.590887427164311e-05,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "minimum": -1.1726873765203809e-05,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "minimum": 0.009613836744926916,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "minimum": 0.013028654068869397,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "minimum": 0.4081868896230994,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "minimum": 0.34842727575278404,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "minimum": 1.0110705889708986,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "minimum": 1.2300349747006838,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "minimum": 3.0860385294649832,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "minimum": 2.625971327715983,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "minimum": 6.192011335679553,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "minimum": 6.2330569486951,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "minimum": 12.649964299999999,
+          "negatives_lower_at_target": 0
+        }
+      ]
+    },
+    {
+      "j": 2,
+      "factor": 32.0,
+      "coefficient": 0.00022161269409415186,
+      "admissible_for_single_j1_rank_one_necessary_index": true,
+      "minimum": -9.002866480768033e-05,
+      "negative_sector_count": 4,
+      "sectors": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "minimum": 0.006226580838519345,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "minimum": 1.357252584001514e-10,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "minimum": -9.002866480768033e-05,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "minimum": -3.559770884450705e-05,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "minimum": 0.00010658470604057329,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "minimum": -4.073306770902604e-05,
+          "negatives_lower_at_target": 1
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "minimum": 0.009566128768070208,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "minimum": 0.012982877335036336,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "minimum": 0.4081868896230994,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "minimum": 0.34842727575278404,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "minimum": 1.0110705889708986,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "minimum": 1.2300349747006838,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "minimum": 3.0860385294649832,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "minimum": 2.625971327715983,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "minimum": 6.192011335679553,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "minimum": 6.2330569486951,
+          "negatives_lower_at_target": 0
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "minimum": 12.649964299999999,
+          "negatives_lower_at_target": 0
+        }
+      ]
+    }
+  ]
+}

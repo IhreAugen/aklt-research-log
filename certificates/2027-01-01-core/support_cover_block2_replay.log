@@ -1,0 +1,6 @@
+size 1 covered 17 of 17
+size 2 covered 136 of 136
+size 3 covered 680 of 680
+size 4 covered 2376 of 2380
+size 5 covered 6141 of 6188
+PASS exact combinatorial support coverage

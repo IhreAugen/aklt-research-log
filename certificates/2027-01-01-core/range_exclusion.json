@@ -1,0 +1,2760 @@
+{
+  "scope": "Every ground-projected symmetry-averaged optimal dual on the fixed eight-site architecture with quotient smaller than .38. Not all feasible duals, not pre-twirl rank, no physical gap upper.",
+  "source": "Dec31 exact single-sector positivity .38 and exact pure-null channels; integer rank/nullspace replay, dimension intersection argument",
+  "cases": [
+    {
+      "key": [
+        0,
+        -1
+      ],
+      "case": "C000",
+      "choices": [
+        [
+          1,
+          "E"
+        ]
+      ],
+      "raw_dimension": 36,
+      "ground_rank": 0,
+      "constraint_rank": 35,
+      "modular_constraint_rank_lower": 35,
+      "exact_kernel_dimension": 1,
+      "modular_kernel_rank_lower": 1
+    },
+    {
+      "key": [
+        0,
+        -1
+      ],
+      "case": "C001",
+      "choices": [
+        [
+          1,
+          "O"
+        ]
+      ],
+      "raw_dimension": 36,
+      "ground_rank": 0,
+      "constraint_rank": 32,
+      "modular_constraint_rank_lower": 32,
+      "exact_kernel_dimension": 4,
+      "modular_kernel_rank_lower": 4
+    },
+    {
+      "key": [
+        0,
+        1
+      ],
+      "case": "C002",
+      "choices": [
+        [
+          1,
+          "E"
+        ]
+      ],
+      "raw_dimension": 55,
+      "ground_rank": 1,
+      "constraint_rank": 45,
+      "modular_constraint_rank_lower": 45,
+      "exact_kernel_dimension": 10,
+      "modular_kernel_rank_lower": 10
+    },
+    {
+      "key": [
+        0,
+        1
+      ],
+      "case": "C003",
+      "choices": [
+        [
+          1,
+          "O"
+        ]
+      ],
+      "raw_dimension": 55,
+      "ground_rank": 1,
+      "constraint_rank": 42,
+      "modular_constraint_rank_lower": 42,
+      "exact_kernel_dimension": 13,
+      "modular_kernel_rank_lower": 13
+    },
+    {
+      "key": [
+        1,
+        -1
+      ],
+      "case": "C004",
+      "choices": [
+        [
+          0,
+          "E"
+        ],
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "E"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 1,
+      "constraint_rank": 106,
+      "modular_constraint_rank_lower": 106,
+      "exact_kernel_dimension": 18,
+      "modular_kernel_rank_lower": 18
+    },
+    {
+      "key": [
+        1,
+        -1
+      ],
+      "case": "C005",
+      "choices": [
+        [
+          0,
+          "E"
+        ],
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "O"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 1,
+      "constraint_rank": 118,
+      "modular_constraint_rank_lower": 118,
+      "exact_kernel_dimension": 6,
+      "modular_kernel_rank_lower": 6
+    },
+    {
+      "key": [
+        1,
+        -1
+      ],
+      "case": "C006",
+      "choices": [
+        [
+          0,
+          "E"
+        ],
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "E"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 1,
+      "constraint_rank": 103,
+      "modular_constraint_rank_lower": 103,
+      "exact_kernel_dimension": 21,
+      "modular_kernel_rank_lower": 21
+    },
+    {
+      "key": [
+        1,
+        -1
+      ],
+      "case": "C007",
+      "choices": [
+        [
+          0,
+          "E"
+        ],
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "O"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 1,
+      "constraint_rank": 112,
+      "modular_constraint_rank_lower": 112,
+      "exact_kernel_dimension": 12,
+      "modular_kernel_rank_lower": 12
+    },
+    {
+      "key": [
+        1,
+        -1
+      ],
+      "case": "C008",
+      "choices": [
+        [
+          0,
+          "O"
+        ],
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "E"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 1,
+      "constraint_rank": 119,
+      "modular_constraint_rank_lower": 119,
+      "exact_kernel_dimension": 5,
+      "modular_kernel_rank_lower": 5
+    },
+    {
+      "key": [
+        1,
+        -1
+      ],
+      "case": "C009",
+      "choices": [
+        [
+          0,
+          "O"
+        ],
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "O"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 1,
+      "constraint_rank": 123,
+      "modular_constraint_rank_lower": 123,
+      "exact_kernel_dimension": 1,
+      "modular_kernel_rank_lower": 1
+    },
+    {
+      "key": [
+        1,
+        -1
+      ],
+      "case": "C010",
+      "choices": [
+        [
+          0,
+          "O"
+        ],
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "E"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 1,
+      "constraint_rank": 114,
+      "modular_constraint_rank_lower": 114,
+      "exact_kernel_dimension": 10,
+      "modular_kernel_rank_lower": 10
+    },
+    {
+      "key": [
+        1,
+        -1
+      ],
+      "case": "C011",
+      "choices": [
+        [
+          0,
+          "O"
+        ],
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "O"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 1,
+      "constraint_rank": 107,
+      "modular_constraint_rank_lower": 107,
+      "exact_kernel_dimension": 17,
+      "modular_kernel_rank_lower": 17
+    },
+    {
+      "key": [
+        1,
+        1
+      ],
+      "case": "C012",
+      "choices": [
+        [
+          0,
+          "E"
+        ],
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "E"
+        ]
+      ],
+      "raw_dimension": 108,
+      "ground_rank": 0,
+      "constraint_rank": 98,
+      "modular_constraint_rank_lower": 98,
+      "exact_kernel_dimension": 10,
+      "modular_kernel_rank_lower": 10
+    },
+    {
+      "key": [
+        1,
+        1
+      ],
+      "case": "C013",
+      "choices": [
+        [
+          0,
+          "E"
+        ],
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "O"
+        ]
+      ],
+      "raw_dimension": 108,
+      "ground_rank": 0,
+      "constraint_rank": 108,
+      "modular_constraint_rank_lower": 108,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        1,
+        1
+      ],
+      "case": "C014",
+      "choices": [
+        [
+          0,
+          "E"
+        ],
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "E"
+        ]
+      ],
+      "raw_dimension": 108,
+      "ground_rank": 0,
+      "constraint_rank": 108,
+      "modular_constraint_rank_lower": 108,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        1,
+        1
+      ],
+      "case": "C015",
+      "choices": [
+        [
+          0,
+          "E"
+        ],
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "O"
+        ]
+      ],
+      "raw_dimension": 108,
+      "ground_rank": 0,
+      "constraint_rank": 107,
+      "modular_constraint_rank_lower": 107,
+      "exact_kernel_dimension": 1,
+      "modular_kernel_rank_lower": 1
+    },
+    {
+      "key": [
+        1,
+        1
+      ],
+      "case": "C016",
+      "choices": [
+        [
+          0,
+          "O"
+        ],
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "E"
+        ]
+      ],
+      "raw_dimension": 108,
+      "ground_rank": 0,
+      "constraint_rank": 108,
+      "modular_constraint_rank_lower": 108,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        1,
+        1
+      ],
+      "case": "C017",
+      "choices": [
+        [
+          0,
+          "O"
+        ],
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "O"
+        ]
+      ],
+      "raw_dimension": 108,
+      "ground_rank": 0,
+      "constraint_rank": 102,
+      "modular_constraint_rank_lower": 102,
+      "exact_kernel_dimension": 6,
+      "modular_kernel_rank_lower": 6
+    },
+    {
+      "key": [
+        1,
+        1
+      ],
+      "case": "C018",
+      "choices": [
+        [
+          0,
+          "O"
+        ],
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "E"
+        ]
+      ],
+      "raw_dimension": 108,
+      "ground_rank": 0,
+      "constraint_rank": 108,
+      "modular_constraint_rank_lower": 108,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        1,
+        1
+      ],
+      "case": "C019",
+      "choices": [
+        [
+          0,
+          "O"
+        ],
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "O"
+        ]
+      ],
+      "raw_dimension": 108,
+      "ground_rank": 0,
+      "constraint_rank": 99,
+      "modular_constraint_rank_lower": 99,
+      "exact_kernel_dimension": 9,
+      "modular_kernel_rank_lower": 9
+    },
+    {
+      "key": [
+        2,
+        -1
+      ],
+      "case": "C020",
+      "choices": [
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "E"
+        ]
+      ],
+      "raw_dimension": 132,
+      "ground_rank": 0,
+      "constraint_rank": 120,
+      "modular_constraint_rank_lower": 120,
+      "exact_kernel_dimension": 12,
+      "modular_kernel_rank_lower": 12
+    },
+    {
+      "key": [
+        2,
+        -1
+      ],
+      "case": "C021",
+      "choices": [
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "O"
+        ]
+      ],
+      "raw_dimension": 132,
+      "ground_rank": 0,
+      "constraint_rank": 132,
+      "modular_constraint_rank_lower": 132,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        2,
+        -1
+      ],
+      "case": "C022",
+      "choices": [
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "E"
+        ]
+      ],
+      "raw_dimension": 132,
+      "ground_rank": 0,
+      "constraint_rank": 132,
+      "modular_constraint_rank_lower": 132,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        2,
+        -1
+      ],
+      "case": "C023",
+      "choices": [
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "O"
+        ]
+      ],
+      "raw_dimension": 132,
+      "ground_rank": 0,
+      "constraint_rank": 132,
+      "modular_constraint_rank_lower": 132,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        2,
+        -1
+      ],
+      "case": "C024",
+      "choices": [
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "E"
+        ]
+      ],
+      "raw_dimension": 132,
+      "ground_rank": 0,
+      "constraint_rank": 132,
+      "modular_constraint_rank_lower": 132,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        2,
+        -1
+      ],
+      "case": "C025",
+      "choices": [
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "O"
+        ]
+      ],
+      "raw_dimension": 132,
+      "ground_rank": 0,
+      "constraint_rank": 132,
+      "modular_constraint_rank_lower": 132,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        2,
+        -1
+      ],
+      "case": "C026",
+      "choices": [
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "E"
+        ]
+      ],
+      "raw_dimension": 132,
+      "ground_rank": 0,
+      "constraint_rank": 132,
+      "modular_constraint_rank_lower": 132,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        2,
+        -1
+      ],
+      "case": "C027",
+      "choices": [
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "O"
+        ]
+      ],
+      "raw_dimension": 132,
+      "ground_rank": 0,
+      "constraint_rank": 115,
+      "modular_constraint_rank_lower": 115,
+      "exact_kernel_dimension": 17,
+      "modular_kernel_rank_lower": 17
+    },
+    {
+      "key": [
+        2,
+        1
+      ],
+      "case": "C028",
+      "choices": [
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "E"
+        ]
+      ],
+      "raw_dimension": 148,
+      "ground_rank": 0,
+      "constraint_rank": 128,
+      "modular_constraint_rank_lower": 128,
+      "exact_kernel_dimension": 20,
+      "modular_kernel_rank_lower": 20
+    },
+    {
+      "key": [
+        2,
+        1
+      ],
+      "case": "C029",
+      "choices": [
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "O"
+        ]
+      ],
+      "raw_dimension": 148,
+      "ground_rank": 0,
+      "constraint_rank": 138,
+      "modular_constraint_rank_lower": 138,
+      "exact_kernel_dimension": 10,
+      "modular_kernel_rank_lower": 10
+    },
+    {
+      "key": [
+        2,
+        1
+      ],
+      "case": "C030",
+      "choices": [
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "E"
+        ]
+      ],
+      "raw_dimension": 148,
+      "ground_rank": 0,
+      "constraint_rank": 147,
+      "modular_constraint_rank_lower": 147,
+      "exact_kernel_dimension": 1,
+      "modular_kernel_rank_lower": 1
+    },
+    {
+      "key": [
+        2,
+        1
+      ],
+      "case": "C031",
+      "choices": [
+        [
+          1,
+          "E"
+        ],
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "O"
+        ]
+      ],
+      "raw_dimension": 148,
+      "ground_rank": 0,
+      "constraint_rank": 141,
+      "modular_constraint_rank_lower": 141,
+      "exact_kernel_dimension": 7,
+      "modular_kernel_rank_lower": 7
+    },
+    {
+      "key": [
+        2,
+        1
+      ],
+      "case": "C032",
+      "choices": [
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "E"
+        ]
+      ],
+      "raw_dimension": 148,
+      "ground_rank": 0,
+      "constraint_rank": 138,
+      "modular_constraint_rank_lower": 138,
+      "exact_kernel_dimension": 10,
+      "modular_kernel_rank_lower": 10
+    },
+    {
+      "key": [
+        2,
+        1
+      ],
+      "case": "C033",
+      "choices": [
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "O"
+        ]
+      ],
+      "raw_dimension": 148,
+      "ground_rank": 0,
+      "constraint_rank": 132,
+      "modular_constraint_rank_lower": 132,
+      "exact_kernel_dimension": 16,
+      "modular_kernel_rank_lower": 16
+    },
+    {
+      "key": [
+        2,
+        1
+      ],
+      "case": "C034",
+      "choices": [
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "E"
+        ]
+      ],
+      "raw_dimension": 148,
+      "ground_rank": 0,
+      "constraint_rank": 141,
+      "modular_constraint_rank_lower": 141,
+      "exact_kernel_dimension": 7,
+      "modular_kernel_rank_lower": 7
+    },
+    {
+      "key": [
+        2,
+        1
+      ],
+      "case": "C035",
+      "choices": [
+        [
+          1,
+          "O"
+        ],
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "O"
+        ]
+      ],
+      "raw_dimension": 148,
+      "ground_rank": 0,
+      "constraint_rank": 123,
+      "modular_constraint_rank_lower": 123,
+      "exact_kernel_dimension": 25,
+      "modular_kernel_rank_lower": 25
+    },
+    {
+      "key": [
+        3,
+        -1
+      ],
+      "case": "C036",
+      "choices": [
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "E"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 0,
+      "constraint_rank": 108,
+      "modular_constraint_rank_lower": 108,
+      "exact_kernel_dimension": 16,
+      "modular_kernel_rank_lower": 16
+    },
+    {
+      "key": [
+        3,
+        -1
+      ],
+      "case": "C037",
+      "choices": [
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "O"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 0,
+      "constraint_rank": 121,
+      "modular_constraint_rank_lower": 121,
+      "exact_kernel_dimension": 3,
+      "modular_kernel_rank_lower": 3
+    },
+    {
+      "key": [
+        3,
+        -1
+      ],
+      "case": "C038",
+      "choices": [
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "E"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 0,
+      "constraint_rank": 114,
+      "modular_constraint_rank_lower": 114,
+      "exact_kernel_dimension": 10,
+      "modular_kernel_rank_lower": 10
+    },
+    {
+      "key": [
+        3,
+        -1
+      ],
+      "case": "C039",
+      "choices": [
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "O"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 0,
+      "constraint_rank": 115,
+      "modular_constraint_rank_lower": 115,
+      "exact_kernel_dimension": 9,
+      "modular_kernel_rank_lower": 9
+    },
+    {
+      "key": [
+        3,
+        -1
+      ],
+      "case": "C040",
+      "choices": [
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "E"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 0,
+      "constraint_rank": 123,
+      "modular_constraint_rank_lower": 123,
+      "exact_kernel_dimension": 1,
+      "modular_kernel_rank_lower": 1
+    },
+    {
+      "key": [
+        3,
+        -1
+      ],
+      "case": "C041",
+      "choices": [
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "O"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 0,
+      "constraint_rank": 124,
+      "modular_constraint_rank_lower": 124,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        3,
+        -1
+      ],
+      "case": "C042",
+      "choices": [
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "E"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 0,
+      "constraint_rank": 117,
+      "modular_constraint_rank_lower": 117,
+      "exact_kernel_dimension": 7,
+      "modular_kernel_rank_lower": 7
+    },
+    {
+      "key": [
+        3,
+        -1
+      ],
+      "case": "C043",
+      "choices": [
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "O"
+        ]
+      ],
+      "raw_dimension": 124,
+      "ground_rank": 0,
+      "constraint_rank": 107,
+      "modular_constraint_rank_lower": 107,
+      "exact_kernel_dimension": 17,
+      "modular_kernel_rank_lower": 17
+    },
+    {
+      "key": [
+        3,
+        1
+      ],
+      "case": "C044",
+      "choices": [
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "E"
+        ]
+      ],
+      "raw_dimension": 114,
+      "ground_rank": 0,
+      "constraint_rank": 103,
+      "modular_constraint_rank_lower": 103,
+      "exact_kernel_dimension": 11,
+      "modular_kernel_rank_lower": 11
+    },
+    {
+      "key": [
+        3,
+        1
+      ],
+      "case": "C045",
+      "choices": [
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "O"
+        ]
+      ],
+      "raw_dimension": 114,
+      "ground_rank": 0,
+      "constraint_rank": 114,
+      "modular_constraint_rank_lower": 114,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        3,
+        1
+      ],
+      "case": "C046",
+      "choices": [
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "E"
+        ]
+      ],
+      "raw_dimension": 114,
+      "ground_rank": 0,
+      "constraint_rank": 114,
+      "modular_constraint_rank_lower": 114,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        3,
+        1
+      ],
+      "case": "C047",
+      "choices": [
+        [
+          2,
+          "E"
+        ],
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "O"
+        ]
+      ],
+      "raw_dimension": 114,
+      "ground_rank": 0,
+      "constraint_rank": 114,
+      "modular_constraint_rank_lower": 114,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        3,
+        1
+      ],
+      "case": "C048",
+      "choices": [
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "E"
+        ]
+      ],
+      "raw_dimension": 114,
+      "ground_rank": 0,
+      "constraint_rank": 114,
+      "modular_constraint_rank_lower": 114,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        3,
+        1
+      ],
+      "case": "C049",
+      "choices": [
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "O"
+        ]
+      ],
+      "raw_dimension": 114,
+      "ground_rank": 0,
+      "constraint_rank": 114,
+      "modular_constraint_rank_lower": 114,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        3,
+        1
+      ],
+      "case": "C050",
+      "choices": [
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "E"
+        ]
+      ],
+      "raw_dimension": 114,
+      "ground_rank": 0,
+      "constraint_rank": 114,
+      "modular_constraint_rank_lower": 114,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        3,
+        1
+      ],
+      "case": "C051",
+      "choices": [
+        [
+          2,
+          "O"
+        ],
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "O"
+        ]
+      ],
+      "raw_dimension": 114,
+      "ground_rank": 0,
+      "constraint_rank": 102,
+      "modular_constraint_rank_lower": 102,
+      "exact_kernel_dimension": 12,
+      "modular_kernel_rank_lower": 12
+    },
+    {
+      "key": [
+        4,
+        -1
+      ],
+      "case": "C052",
+      "choices": [
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "E"
+        ]
+      ],
+      "raw_dimension": 72,
+      "ground_rank": 0,
+      "constraint_rank": 66,
+      "modular_constraint_rank_lower": 66,
+      "exact_kernel_dimension": 6,
+      "modular_kernel_rank_lower": 6
+    },
+    {
+      "key": [
+        4,
+        -1
+      ],
+      "case": "C053",
+      "choices": [
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "O"
+        ]
+      ],
+      "raw_dimension": 72,
+      "ground_rank": 0,
+      "constraint_rank": 72,
+      "modular_constraint_rank_lower": 72,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        4,
+        -1
+      ],
+      "case": "C054",
+      "choices": [
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "E"
+        ]
+      ],
+      "raw_dimension": 72,
+      "ground_rank": 0,
+      "constraint_rank": 72,
+      "modular_constraint_rank_lower": 72,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        4,
+        -1
+      ],
+      "case": "C055",
+      "choices": [
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "O"
+        ]
+      ],
+      "raw_dimension": 72,
+      "ground_rank": 0,
+      "constraint_rank": 72,
+      "modular_constraint_rank_lower": 72,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        4,
+        -1
+      ],
+      "case": "C056",
+      "choices": [
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "E"
+        ]
+      ],
+      "raw_dimension": 72,
+      "ground_rank": 0,
+      "constraint_rank": 72,
+      "modular_constraint_rank_lower": 72,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        4,
+        -1
+      ],
+      "case": "C057",
+      "choices": [
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "O"
+        ]
+      ],
+      "raw_dimension": 72,
+      "ground_rank": 0,
+      "constraint_rank": 72,
+      "modular_constraint_rank_lower": 72,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        4,
+        -1
+      ],
+      "case": "C058",
+      "choices": [
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "E"
+        ]
+      ],
+      "raw_dimension": 72,
+      "ground_rank": 0,
+      "constraint_rank": 72,
+      "modular_constraint_rank_lower": 72,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        4,
+        -1
+      ],
+      "case": "C059",
+      "choices": [
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "O"
+        ]
+      ],
+      "raw_dimension": 72,
+      "ground_rank": 0,
+      "constraint_rank": 62,
+      "modular_constraint_rank_lower": 62,
+      "exact_kernel_dimension": 10,
+      "modular_kernel_rank_lower": 10
+    },
+    {
+      "key": [
+        4,
+        1
+      ],
+      "case": "C060",
+      "choices": [
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "E"
+        ]
+      ],
+      "raw_dimension": 82,
+      "ground_rank": 0,
+      "constraint_rank": 71,
+      "modular_constraint_rank_lower": 71,
+      "exact_kernel_dimension": 11,
+      "modular_kernel_rank_lower": 11
+    },
+    {
+      "key": [
+        4,
+        1
+      ],
+      "case": "C061",
+      "choices": [
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "O"
+        ]
+      ],
+      "raw_dimension": 82,
+      "ground_rank": 0,
+      "constraint_rank": 78,
+      "modular_constraint_rank_lower": 78,
+      "exact_kernel_dimension": 4,
+      "modular_kernel_rank_lower": 4
+    },
+    {
+      "key": [
+        4,
+        1
+      ],
+      "case": "C062",
+      "choices": [
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "E"
+        ]
+      ],
+      "raw_dimension": 82,
+      "ground_rank": 0,
+      "constraint_rank": 82,
+      "modular_constraint_rank_lower": 82,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        4,
+        1
+      ],
+      "case": "C063",
+      "choices": [
+        [
+          3,
+          "E"
+        ],
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "O"
+        ]
+      ],
+      "raw_dimension": 82,
+      "ground_rank": 0,
+      "constraint_rank": 79,
+      "modular_constraint_rank_lower": 79,
+      "exact_kernel_dimension": 3,
+      "modular_kernel_rank_lower": 3
+    },
+    {
+      "key": [
+        4,
+        1
+      ],
+      "case": "C064",
+      "choices": [
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "E"
+        ]
+      ],
+      "raw_dimension": 82,
+      "ground_rank": 0,
+      "constraint_rank": 75,
+      "modular_constraint_rank_lower": 75,
+      "exact_kernel_dimension": 7,
+      "modular_kernel_rank_lower": 7
+    },
+    {
+      "key": [
+        4,
+        1
+      ],
+      "case": "C065",
+      "choices": [
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "O"
+        ]
+      ],
+      "raw_dimension": 82,
+      "ground_rank": 0,
+      "constraint_rank": 72,
+      "modular_constraint_rank_lower": 72,
+      "exact_kernel_dimension": 10,
+      "modular_kernel_rank_lower": 10
+    },
+    {
+      "key": [
+        4,
+        1
+      ],
+      "case": "C066",
+      "choices": [
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "E"
+        ]
+      ],
+      "raw_dimension": 82,
+      "ground_rank": 0,
+      "constraint_rank": 76,
+      "modular_constraint_rank_lower": 76,
+      "exact_kernel_dimension": 6,
+      "modular_kernel_rank_lower": 6
+    },
+    {
+      "key": [
+        4,
+        1
+      ],
+      "case": "C067",
+      "choices": [
+        [
+          3,
+          "O"
+        ],
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "O"
+        ]
+      ],
+      "raw_dimension": 82,
+      "ground_rank": 0,
+      "constraint_rank": 67,
+      "modular_constraint_rank_lower": 67,
+      "exact_kernel_dimension": 15,
+      "modular_kernel_rank_lower": 15
+    },
+    {
+      "key": [
+        5,
+        -1
+      ],
+      "case": "C068",
+      "choices": [
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "E"
+        ],
+        [
+          6,
+          "E"
+        ]
+      ],
+      "raw_dimension": 40,
+      "ground_rank": 0,
+      "constraint_rank": 35,
+      "modular_constraint_rank_lower": 35,
+      "exact_kernel_dimension": 5,
+      "modular_kernel_rank_lower": 5
+    },
+    {
+      "key": [
+        5,
+        -1
+      ],
+      "case": "C069",
+      "choices": [
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "E"
+        ],
+        [
+          6,
+          "O"
+        ]
+      ],
+      "raw_dimension": 40,
+      "ground_rank": 0,
+      "constraint_rank": 38,
+      "modular_constraint_rank_lower": 38,
+      "exact_kernel_dimension": 2,
+      "modular_kernel_rank_lower": 2
+    },
+    {
+      "key": [
+        5,
+        -1
+      ],
+      "case": "C070",
+      "choices": [
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "O"
+        ],
+        [
+          6,
+          "E"
+        ]
+      ],
+      "raw_dimension": 40,
+      "ground_rank": 0,
+      "constraint_rank": 36,
+      "modular_constraint_rank_lower": 36,
+      "exact_kernel_dimension": 4,
+      "modular_kernel_rank_lower": 4
+    },
+    {
+      "key": [
+        5,
+        -1
+      ],
+      "case": "C071",
+      "choices": [
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "O"
+        ],
+        [
+          6,
+          "O"
+        ]
+      ],
+      "raw_dimension": 40,
+      "ground_rank": 0,
+      "constraint_rank": 36,
+      "modular_constraint_rank_lower": 36,
+      "exact_kernel_dimension": 4,
+      "modular_kernel_rank_lower": 4
+    },
+    {
+      "key": [
+        5,
+        -1
+      ],
+      "case": "C072",
+      "choices": [
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "E"
+        ],
+        [
+          6,
+          "E"
+        ]
+      ],
+      "raw_dimension": 40,
+      "ground_rank": 0,
+      "constraint_rank": 40,
+      "modular_constraint_rank_lower": 40,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        5,
+        -1
+      ],
+      "case": "C073",
+      "choices": [
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "E"
+        ],
+        [
+          6,
+          "O"
+        ]
+      ],
+      "raw_dimension": 40,
+      "ground_rank": 0,
+      "constraint_rank": 40,
+      "modular_constraint_rank_lower": 40,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        5,
+        -1
+      ],
+      "case": "C074",
+      "choices": [
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "O"
+        ],
+        [
+          6,
+          "E"
+        ]
+      ],
+      "raw_dimension": 40,
+      "ground_rank": 0,
+      "constraint_rank": 37,
+      "modular_constraint_rank_lower": 37,
+      "exact_kernel_dimension": 3,
+      "modular_kernel_rank_lower": 3
+    },
+    {
+      "key": [
+        5,
+        -1
+      ],
+      "case": "C075",
+      "choices": [
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "O"
+        ],
+        [
+          6,
+          "O"
+        ]
+      ],
+      "raw_dimension": 40,
+      "ground_rank": 0,
+      "constraint_rank": 34,
+      "modular_constraint_rank_lower": 34,
+      "exact_kernel_dimension": 6,
+      "modular_kernel_rank_lower": 6
+    },
+    {
+      "key": [
+        5,
+        1
+      ],
+      "case": "C076",
+      "choices": [
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "E"
+        ],
+        [
+          6,
+          "E"
+        ]
+      ],
+      "raw_dimension": 36,
+      "ground_rank": 0,
+      "constraint_rank": 33,
+      "modular_constraint_rank_lower": 33,
+      "exact_kernel_dimension": 3,
+      "modular_kernel_rank_lower": 3
+    },
+    {
+      "key": [
+        5,
+        1
+      ],
+      "case": "C077",
+      "choices": [
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "E"
+        ],
+        [
+          6,
+          "O"
+        ]
+      ],
+      "raw_dimension": 36,
+      "ground_rank": 0,
+      "constraint_rank": 36,
+      "modular_constraint_rank_lower": 36,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        5,
+        1
+      ],
+      "case": "C078",
+      "choices": [
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "O"
+        ],
+        [
+          6,
+          "E"
+        ]
+      ],
+      "raw_dimension": 36,
+      "ground_rank": 0,
+      "constraint_rank": 36,
+      "modular_constraint_rank_lower": 36,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        5,
+        1
+      ],
+      "case": "C079",
+      "choices": [
+        [
+          4,
+          "E"
+        ],
+        [
+          5,
+          "O"
+        ],
+        [
+          6,
+          "O"
+        ]
+      ],
+      "raw_dimension": 36,
+      "ground_rank": 0,
+      "constraint_rank": 36,
+      "modular_constraint_rank_lower": 36,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        5,
+        1
+      ],
+      "case": "C080",
+      "choices": [
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "E"
+        ],
+        [
+          6,
+          "E"
+        ]
+      ],
+      "raw_dimension": 36,
+      "ground_rank": 0,
+      "constraint_rank": 36,
+      "modular_constraint_rank_lower": 36,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        5,
+        1
+      ],
+      "case": "C081",
+      "choices": [
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "E"
+        ],
+        [
+          6,
+          "O"
+        ]
+      ],
+      "raw_dimension": 36,
+      "ground_rank": 0,
+      "constraint_rank": 36,
+      "modular_constraint_rank_lower": 36,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        5,
+        1
+      ],
+      "case": "C082",
+      "choices": [
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "O"
+        ],
+        [
+          6,
+          "E"
+        ]
+      ],
+      "raw_dimension": 36,
+      "ground_rank": 0,
+      "constraint_rank": 35,
+      "modular_constraint_rank_lower": 35,
+      "exact_kernel_dimension": 1,
+      "modular_kernel_rank_lower": 1
+    },
+    {
+      "key": [
+        5,
+        1
+      ],
+      "case": "C083",
+      "choices": [
+        [
+          4,
+          "O"
+        ],
+        [
+          5,
+          "O"
+        ],
+        [
+          6,
+          "O"
+        ]
+      ],
+      "raw_dimension": 36,
+      "ground_rank": 0,
+      "constraint_rank": 32,
+      "modular_constraint_rank_lower": 32,
+      "exact_kernel_dimension": 4,
+      "modular_kernel_rank_lower": 4
+    },
+    {
+      "key": [
+        6,
+        -1
+      ],
+      "case": "C084",
+      "choices": [
+        [
+          5,
+          "E"
+        ],
+        [
+          6,
+          "E"
+        ],
+        [
+          7,
+          "O"
+        ]
+      ],
+      "raw_dimension": 12,
+      "ground_rank": 0,
+      "constraint_rank": 12,
+      "modular_constraint_rank_lower": 12,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        6,
+        -1
+      ],
+      "case": "C085",
+      "choices": [
+        [
+          5,
+          "E"
+        ],
+        [
+          6,
+          "O"
+        ],
+        [
+          7,
+          "O"
+        ]
+      ],
+      "raw_dimension": 12,
+      "ground_rank": 0,
+      "constraint_rank": 12,
+      "modular_constraint_rank_lower": 12,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        6,
+        -1
+      ],
+      "case": "C086",
+      "choices": [
+        [
+          5,
+          "O"
+        ],
+        [
+          6,
+          "E"
+        ],
+        [
+          7,
+          "O"
+        ]
+      ],
+      "raw_dimension": 12,
+      "ground_rank": 0,
+      "constraint_rank": 12,
+      "modular_constraint_rank_lower": 12,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        6,
+        -1
+      ],
+      "case": "C087",
+      "choices": [
+        [
+          5,
+          "O"
+        ],
+        [
+          6,
+          "O"
+        ],
+        [
+          7,
+          "O"
+        ]
+      ],
+      "raw_dimension": 12,
+      "ground_rank": 0,
+      "constraint_rank": 10,
+      "modular_constraint_rank_lower": 10,
+      "exact_kernel_dimension": 2,
+      "modular_kernel_rank_lower": 2
+    },
+    {
+      "key": [
+        6,
+        1
+      ],
+      "case": "C088",
+      "choices": [
+        [
+          5,
+          "E"
+        ],
+        [
+          6,
+          "E"
+        ],
+        [
+          7,
+          "O"
+        ]
+      ],
+      "raw_dimension": 16,
+      "ground_rank": 0,
+      "constraint_rank": 14,
+      "modular_constraint_rank_lower": 14,
+      "exact_kernel_dimension": 2,
+      "modular_kernel_rank_lower": 2
+    },
+    {
+      "key": [
+        6,
+        1
+      ],
+      "case": "C089",
+      "choices": [
+        [
+          5,
+          "E"
+        ],
+        [
+          6,
+          "O"
+        ],
+        [
+          7,
+          "O"
+        ]
+      ],
+      "raw_dimension": 16,
+      "ground_rank": 0,
+      "constraint_rank": 15,
+      "modular_constraint_rank_lower": 15,
+      "exact_kernel_dimension": 1,
+      "modular_kernel_rank_lower": 1
+    },
+    {
+      "key": [
+        6,
+        1
+      ],
+      "case": "C090",
+      "choices": [
+        [
+          5,
+          "O"
+        ],
+        [
+          6,
+          "E"
+        ],
+        [
+          7,
+          "O"
+        ]
+      ],
+      "raw_dimension": 16,
+      "ground_rank": 0,
+      "constraint_rank": 12,
+      "modular_constraint_rank_lower": 12,
+      "exact_kernel_dimension": 4,
+      "modular_kernel_rank_lower": 4
+    },
+    {
+      "key": [
+        6,
+        1
+      ],
+      "case": "C091",
+      "choices": [
+        [
+          5,
+          "O"
+        ],
+        [
+          6,
+          "O"
+        ],
+        [
+          7,
+          "O"
+        ]
+      ],
+      "raw_dimension": 16,
+      "ground_rank": 0,
+      "constraint_rank": 12,
+      "modular_constraint_rank_lower": 12,
+      "exact_kernel_dimension": 4,
+      "modular_kernel_rank_lower": 4
+    },
+    {
+      "key": [
+        7,
+        -1
+      ],
+      "case": "C092",
+      "choices": [
+        [
+          6,
+          "E"
+        ],
+        [
+          7,
+          "O"
+        ]
+      ],
+      "raw_dimension": 4,
+      "ground_rank": 0,
+      "constraint_rank": 3,
+      "modular_constraint_rank_lower": 3,
+      "exact_kernel_dimension": 1,
+      "modular_kernel_rank_lower": 1
+    },
+    {
+      "key": [
+        7,
+        -1
+      ],
+      "case": "C093",
+      "choices": [
+        [
+          6,
+          "O"
+        ],
+        [
+          7,
+          "O"
+        ]
+      ],
+      "raw_dimension": 4,
+      "ground_rank": 0,
+      "constraint_rank": 3,
+      "modular_constraint_rank_lower": 3,
+      "exact_kernel_dimension": 1,
+      "modular_kernel_rank_lower": 1
+    },
+    {
+      "key": [
+        7,
+        1
+      ],
+      "case": "C094",
+      "choices": [
+        [
+          6,
+          "E"
+        ],
+        [
+          7,
+          "O"
+        ]
+      ],
+      "raw_dimension": 3,
+      "ground_rank": 0,
+      "constraint_rank": 3,
+      "modular_constraint_rank_lower": 3,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        7,
+        1
+      ],
+      "case": "C095",
+      "choices": [
+        [
+          6,
+          "O"
+        ],
+        [
+          7,
+          "O"
+        ]
+      ],
+      "raw_dimension": 3,
+      "ground_rank": 0,
+      "constraint_rank": 3,
+      "modular_constraint_rank_lower": 3,
+      "exact_kernel_dimension": 0,
+      "modular_kernel_rank_lower": 0
+    },
+    {
+      "key": [
+        8,
+        1
+      ],
+      "case": "C096",
+      "choices": [
+        [
+          7,
+          "O"
+        ]
+      ],
+      "raw_dimension": 1,
+      "ground_rank": 0,
+      "constraint_rank": 0,
+      "modular_constraint_rank_lower": 0,
+      "exact_kernel_dimension": 1,
+      "modular_kernel_rank_lower": 1
+    }
+  ],
+  "sectors": [
+    {
+      "key": [
+        0,
+        -1
+      ],
+      "allowed_dimension": 36,
+      "max_excluded_subspace_dimension": 4,
+      "extremal_rank_upper": 32,
+      "physical_rank_upper": 32,
+      "largest_excluded_case": "C001"
+    },
+    {
+      "key": [
+        0,
+        1
+      ],
+      "allowed_dimension": 54,
+      "max_excluded_subspace_dimension": 13,
+      "extremal_rank_upper": 41,
+      "physical_rank_upper": 41,
+      "largest_excluded_case": "C003"
+    },
+    {
+      "key": [
+        1,
+        -1
+      ],
+      "allowed_dimension": 123,
+      "max_excluded_subspace_dimension": 21,
+      "extremal_rank_upper": 102,
+      "physical_rank_upper": 306,
+      "largest_excluded_case": "C006"
+    },
+    {
+      "key": [
+        1,
+        1
+      ],
+      "allowed_dimension": 108,
+      "max_excluded_subspace_dimension": 10,
+      "extremal_rank_upper": 98,
+      "physical_rank_upper": 294,
+      "largest_excluded_case": "C012"
+    },
+    {
+      "key": [
+        2,
+        -1
+      ],
+      "allowed_dimension": 132,
+      "max_excluded_subspace_dimension": 17,
+      "extremal_rank_upper": 115,
+      "physical_rank_upper": 575,
+      "largest_excluded_case": "C027"
+    },
+    {
+      "key": [
+        2,
+        1
+      ],
+      "allowed_dimension": 148,
+      "max_excluded_subspace_dimension": 25,
+      "extremal_rank_upper": 123,
+      "physical_rank_upper": 615,
+      "largest_excluded_case": "C035"
+    },
+    {
+      "key": [
+        3,
+        -1
+      ],
+      "allowed_dimension": 124,
+      "max_excluded_subspace_dimension": 17,
+      "extremal_rank_upper": 107,
+      "physical_rank_upper": 749,
+      "largest_excluded_case": "C043"
+    },
+    {
+      "key": [
+        3,
+        1
+      ],
+      "allowed_dimension": 114,
+      "max_excluded_subspace_dimension": 12,
+      "extremal_rank_upper": 102,
+      "physical_rank_upper": 714,
+      "largest_excluded_case": "C051"
+    },
+    {
+      "key": [
+        4,
+        -1
+      ],
+      "allowed_dimension": 72,
+      "max_excluded_subspace_dimension": 10,
+      "extremal_rank_upper": 62,
+      "physical_rank_upper": 558,
+      "largest_excluded_case": "C059"
+    },
+    {
+      "key": [
+        4,
+        1
+      ],
+      "allowed_dimension": 82,
+      "max_excluded_subspace_dimension": 15,
+      "extremal_rank_upper": 67,
+      "physical_rank_upper": 603,
+      "largest_excluded_case": "C067"
+    },
+    {
+      "key": [
+        5,
+        -1
+      ],
+      "allowed_dimension": 40,
+      "max_excluded_subspace_dimension": 6,
+      "extremal_rank_upper": 34,
+      "physical_rank_upper": 374,
+      "largest_excluded_case": "C075"
+    },
+    {
+      "key": [
+        5,
+        1
+      ],
+      "allowed_dimension": 36,
+      "max_excluded_subspace_dimension": 4,
+      "extremal_rank_upper": 32,
+      "physical_rank_upper": 352,
+      "largest_excluded_case": "C083"
+    },
+    {
+      "key": [
+        6,
+        -1
+      ],
+      "allowed_dimension": 12,
+      "max_excluded_subspace_dimension": 2,
+      "extremal_rank_upper": 10,
+      "physical_rank_upper": 130,
+      "largest_excluded_case": "C087"
+    },
+    {
+      "key": [
+        6,
+        1
+      ],
+      "allowed_dimension": 16,
+      "max_excluded_subspace_dimension": 4,
+      "extremal_rank_upper": 12,
+      "physical_rank_upper": 156,
+      "largest_excluded_case": "C091"
+    },
+    {
+      "key": [
+        7,
+        -1
+      ],
+      "allowed_dimension": 4,
+      "max_excluded_subspace_dimension": 1,
+      "extremal_rank_upper": 3,
+      "physical_rank_upper": 45,
+      "largest_excluded_case": "C093"
+    },
+    {
+      "key": [
+        7,
+        1
+      ],
+      "allowed_dimension": 3,
+      "max_excluded_subspace_dimension": 0,
+      "extremal_rank_upper": 3,
+      "physical_rank_upper": 45,
+      "largest_excluded_case": "C095"
+    },
+    {
+      "key": [
+        8,
+        1
+      ],
+      "allowed_dimension": 1,
+      "max_excluded_subspace_dimension": 1,
+      "extremal_rank_upper": 0,
+      "physical_rank_upper": 0,
+      "largest_excluded_case": "C096"
+    }
+  ],
+  "total_multiplicity_rank_upper": 943,
+  "total_physical_twirl_rank_upper": 5589
+}

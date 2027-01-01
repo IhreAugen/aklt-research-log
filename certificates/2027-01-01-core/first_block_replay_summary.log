@@ -1,0 +1,13 @@
+krylov_replay: PASS — PASS independently reconstructed
+krylov_profile_replay: PASS — PASS all structured Krylov support/rank profiles
+krylov_responses_replay: PASS — PASS exact structured response
+full_defect_replay: PASS — PASS full exact defect-space
+defect_threshold_replay: PASS — PASS exact minimal defect width
+range_exclusion_replay: PASS — PASS exact range exclusion
+old_sector_primal_replay: PASS — PASS independent-sector certificates 17 of 17
+exclusive_kernel_replay: PASS — PASS exact four-sector necessity
+core_completion_replay: PASS — PASS exact completed group
+four_completion_replay: PASS — PASS exact completed group
+old_support_refine_replay: PASS — PASS lower-target support refinement
+old_mass_replay: PASS — PASS exact required sector mass
+cancellation_replay: PASS — PASS exact mandatory cross-sector response

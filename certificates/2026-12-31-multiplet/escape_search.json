@@ -1,0 +1,116 @@
+{
+  "target": 2e-06,
+  "scope": "numeric only, same frozen old baseline, one fixed priced j=0 or j=2 channel plus one j=1 inverse-cone direction",
+  "cases": [
+    {
+      "j": 0,
+      "adjacent_coefficient": "396782939/500000000000",
+      "target": 2e-06,
+      "file": "escape_case_00.json",
+      "status": "bounded_search_failure",
+      "minimum": 0.0,
+      "even_count": 2,
+      "odd_count": 0,
+      "overlapping_pairs": 0
+    },
+    {
+      "j": 0,
+      "adjacent_coefficient": "360711763/250000000000",
+      "target": 2e-06,
+      "file": "escape_case_01.json",
+      "status": "bounded_search_failure",
+      "minimum": 0.0,
+      "even_count": 1,
+      "odd_count": 1,
+      "overlapping_pairs": 0
+    },
+    {
+      "j": 0,
+      "adjacent_coefficient": "360711763/125000000000",
+      "target": 2e-06,
+      "file": "escape_case_02.json",
+      "status": "bounded_search_failure",
+      "minimum": 0.0,
+      "even_count": 1,
+      "odd_count": 2,
+      "overlapping_pairs": 0
+    },
+    {
+      "j": 0,
+      "adjacent_coefficient": "5771388207/1000000000000",
+      "target": 2e-06,
+      "file": "escape_case_03.json",
+      "status": "bounded_search_failure",
+      "minimum": 0.0,
+      "even_count": 1,
+      "odd_count": 2,
+      "overlapping_pairs": 0
+    },
+    {
+      "j": 2,
+      "adjacent_coefficient": "476121/62500000000",
+      "target": 2e-06,
+      "file": "escape_case_04.json",
+      "status": "bounded_search_failure",
+      "minimum": 0.0,
+      "even_count": 1,
+      "odd_count": 1,
+      "overlapping_pairs": 0
+    },
+    {
+      "j": 2,
+      "adjacent_coefficient": "13850793/1000000000000",
+      "target": 2e-06,
+      "file": "escape_case_05.json",
+      "status": "bounded_search_failure",
+      "minimum": 0.0,
+      "even_count": 1,
+      "odd_count": 1,
+      "overlapping_pairs": 0
+    },
+    {
+      "j": 2,
+      "adjacent_coefficient": "27701587/1000000000000",
+      "target": 2e-06,
+      "file": "escape_case_06.json",
+      "status": "bounded_search_failure",
+      "minimum": 0.0,
+      "even_count": 1,
+      "odd_count": 2,
+      "overlapping_pairs": 0
+    },
+    {
+      "j": 2,
+      "adjacent_coefficient": "27701587/500000000000",
+      "target": 2e-06,
+      "file": "escape_case_07.json",
+      "status": "bounded_search_failure",
+      "minimum": 0.0,
+      "even_count": 1,
+      "odd_count": 2,
+      "overlapping_pairs": 0
+    },
+    {
+      "j": 2,
+      "adjacent_coefficient": "110806347/1000000000000",
+      "target": 2e-06,
+      "file": "escape_case_08.json",
+      "status": "bounded_search_failure",
+      "minimum": 0.0,
+      "even_count": 1,
+      "odd_count": 2,
+      "overlapping_pairs": 0
+    },
+    {
+      "j": 2,
+      "adjacent_coefficient": "110806347/500000000000",
+      "target": 2e-06,
+      "file": "escape_case_09.json",
+      "status": "bounded_search_failure",
+      "minimum": 0.0,
+      "even_count": 1,
+      "odd_count": 2,
+      "overlapping_pairs": 0
+    }
+  ]
+}

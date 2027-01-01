@@ -1,0 +1,136 @@
+{
+  "scope": "Every even n>=4 analytically; n>=6 invariant obstruction survives averaging. Finite exact fixtures are not a near-optimal spectral-gap dual. Linear lift example is for n=4.",
+  "family": [
+    {
+      "n": 4,
+      "support": 8,
+      "norm_squared": 8,
+      "diagonal_certificate": {
+        "separation": 2,
+        "physical_LP_norm_squared": "157/105",
+        "raw_ground_mass_lower_coefficient": "105/157"
+      },
+      "invariant_certificate": null,
+      "energies": {
+        "endpoint_weight": "7/3",
+        "conservative_quotient": "19/14",
+        "endpoint_quotient": "19/14"
+      }
+    },
+    {
+      "n": 6,
+      "support": 100,
+      "norm_squared": 136,
+      "diagonal_certificate": {
+        "separation": 12,
+        "physical_LP_norm_squared": "9332/16653",
+        "raw_ground_mass_lower_coefficient": "149877/2333"
+      },
+      "invariant_certificate": {
+        "separation": 16,
+        "physical_LP_norm_squared": "3118120/5551",
+        "raw_ground_mass_lower_coefficient": "44408/389765",
+        "last_swap_coefficient": -3,
+        "previous_swap_coefficient": 7
+      },
+      "energies": {
+        "endpoint_weight": "70/3",
+        "conservative_quotient": "201/140",
+        "endpoint_quotient": "201/140"
+      }
+    },
+    {
+      "n": 8,
+      "support": 1024,
+      "norm_squared": 1776,
+      "diagonal_certificate": {
+        "separation": 30,
+        "physical_LP_norm_squared": "18215/134562",
+        "raw_ground_mass_lower_coefficient": "6055290/3643"
+      },
+      "invariant_certificate": {
+        "separation": 160,
+        "physical_LP_norm_squared": "868053482/22427",
+        "raw_ground_mass_lower_coefficient": "71766400/434026741",
+        "last_swap_coefficient": -21,
+        "previous_swap_coefficient": 61
+      },
+      "energies": {
+        "endpoint_weight": "637/3",
+        "conservative_quotient": "1839/1274",
+        "endpoint_quotient": "1839/1274"
+      }
+    },
+    {
+      "n": 10,
+      "support": 9900,
+      "norm_squared": 20912,
+      "diagonal_certificate": {
+        "separation": 56,
+        "physical_LP_norm_squared": "2878784/108965703",
+        "raw_ground_mass_lower_coefficient": "5339319447/179924"
+      },
+      "invariant_certificate": {
+        "separation": 1456,
+        "physical_LP_norm_squared": "111787251271720/36321901",
+        "raw_ground_mass_lower_coefficient": "2406253297448/13973406408965",
+        "last_swap_coefficient": -183,
+        "previous_swap_coefficient": 547
+      },
+      "energies": {
+        "endpoint_weight": "5740/3",
+        "conservative_quotient": "16581/11480",
+        "endpoint_quotient": "16581/11480"
+      }
+    },
+    {
+      "n": 12,
+      "support": 93392,
+      "norm_squared": 232504,
+      "diagonal_certificate": {
+        "separation": 90,
+        "physical_LP_norm_squared": "20128441/4412978115",
+        "raw_ground_mass_lower_coefficient": "8936280682875/20128441"
+      },
+      "invariant_certificate": {
+        "separation": 13120,
+        "physical_LP_norm_squared": "73190285187244180/294198541",
+        "raw_ground_mass_lower_coefficient": "633021116698880/3659514259362209",
+        "last_swap_coefficient": -1641,
+        "previous_swap_coefficient": 4921
+      },
+      "energies": {
+        "endpoint_weight": "51667/3",
+        "conservative_quotient": "13569/9394",
+        "endpoint_quotient": "13569/9394"
+      }
+    }
+  ],
+  "explicit_linear_lift": {
+    "n": 4,
+    "marginal_linear_rank": 101,
+    "nonzero_solution_variables": 16,
+    "cross_norm_squared": "37",
+    "ground_correction_norm_squared": "12",
+    "examples": [
+      {
+        "epsilon": "1",
+        "added_ground_multiplier": "5/4",
+        "exact_ground_trace": "417/2",
+        "universal_lower": "105/157"
+      },
+      {
+        "epsilon": "1/10",
+        "added_ground_multiplier": "383/40",
+        "exact_ground_trace": "31071/20",
+        "universal_lower": "1050/157"
+      },
+      {
+        "epsilon": "1/100",
+        "added_ground_multiplier": "3713/40",
+        "exact_ground_trace": "1503969/100",
+        "universal_lower": "10500/157"
+      }
+    ]
+  }
+}

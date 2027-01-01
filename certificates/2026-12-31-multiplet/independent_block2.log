@@ -1,0 +1,379 @@
+=== sector_primal_replay ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 4.96077638099996
+exact commutator and block compressions PASS 18.553250541999887
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 37.73848751000014
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+PASS independent-sector primal positivity (0, -1) 9.74535702601055e-12
+PASS independent-sector primal positivity (0, 1) 9.482897650271317e-12
+PASS independent-sector primal positivity (1, -1) 8.733243819027877e-12
+PASS independent-sector primal positivity (1, 1) 9.04182605310113e-12
+PASS independent-sector primal positivity (2, -1) 8.78783090231992e-12
+PASS independent-sector primal positivity (2, 1) 8.383668322822256e-12
+PASS independent-sector primal positivity (3, -1) 8.765321201968363e-12
+PASS independent-sector primal positivity (3, 1) 8.825574257654401e-12
+PASS independent-sector primal positivity (4, -1) 9.365225365066737e-12
+PASS independent-sector primal positivity (4, 1) 9.358728731298451e-12
+PASS independent-sector primal positivity (5, -1) 9.676171323130533e-12
+PASS independent-sector primal positivity (5, 1) 9.68405854439292e-12
+PASS independent-sector primal positivity (6, -1) 9.85352338862691e-12
+PASS independent-sector primal positivity (6, 1) 9.86523697319265e-12
+PASS independent-sector primal positivity (7, -1) 9.943203055249342e-12
+PASS independent-sector primal positivity (7, 1) 9.947638570142193e-12
+PASS independent-sector primal positivity (8, 1) 9.951217046352969e-12
+PASS independent-sector certificates 17 of 17
+
+=== second_replay ===
+=== independent rank-two-dual ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 1.5953210979996584
+exact commutator and block compressions PASS 6.0322488929996325
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 48.965125842999896
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+PASS exact rank-two single-sector dual (1, -1) rank 1 delta upper 0.3853189884354085
+PASS exact rank-two single-sector dual (1, -1) rank 1 delta upper 0.3853189884354085
+PASS exact rank-two single-sector dual (1, -1) rank 1 delta upper 0.3853189884354085
+PASS exact rank-two single-sector dual (2, 1) rank 1 delta upper 1.06825637546886
+PASS exact rank-two single-sector dual (0, 1) rank 1 delta upper 1.2495219427784816
+PASS rank-two finite-line-grid exact witness subset
+=== independent rank-two-nonaligned ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 14.239911076000226
+exact commutator and block compressions PASS 24.539209546000166
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 74.75152039800014
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+PASS exact rank-two single-sector dual (1, -1) rank 2 delta upper 1.243580213624414
+PASS exact rank-two single-sector dual (1, -1) rank 2 delta upper 1.3367385522782882
+PASS rank-two finite-line-grid exact witness subset
+=== independent group-primal ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 12.081702288000088
+exact commutator and block compressions PASS 17.60224757800006
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 14.680116844999702
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+PASS exact proper group omit_J2R+1 16
+PASS group certificates 1 necessary sectors ['J2R+1'] pairs covered 120
+PASS all three second-block exact replays
+
+=== second_replay2 ===
+=== independent cross-rank-two ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 3.7691718430000947
+exact commutator and block compressions PASS 12.466265655999905
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 34.352183502000116
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+PASS exact cross-sector rank-two dual (0, 1) (2, 1) rank 2 upper 0.3863257563607361
+PASS exact cross-sector rank-two dual (0, 1) (2, 1) rank 2 upper 0.3872988476019074
+PASS exact cross-sector rank-two dual (1, -1) (1, 1) rank 2 upper 0.5087265675500969
+PASS exact cross-sector rank-two dual (0, 1) (1, -1) rank 2 upper 0.9754910531348553
+PASS rank-two cross-sector exact witness subset
+=== independent pair-cover ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 3.204362202000084
+exact commutator and block compressions PASS 10.67648155500001
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 42.539585246000115
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+PASS pair cover group P00 15 covered 134
+PASS pair cover group P01 14 covered 135
+PASS pair cover group P02 15 covered 136
+PASS exact pair cover 136 of 136
+=== independent ring-response ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 8.468976772000133
+exact commutator and block compressions PASS 30.214924283000073
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 56.56371861100024
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+ring mixed block (0, -1) mass 1.940636712015599e-06 rank lower 36 of 36
+ring mixed block (0, 1) mass 0.023836096037762298 rank lower 54 of 54
+ring mixed block (1, -1) mass 0.10848559117604564 rank lower 123 of 123
+ring mixed block (1, 1) mass 0.08965998151940247 rank lower 108 of 108
+ring mixed block (2, -1) mass 0.000686403602136645 rank lower 132 of 132
+ring mixed block (2, 1) mass 0.209169334526305 rank lower 148 of 148
+ring mixed block (3, -1) mass 5.961218856667883e-06 rank lower 124 of 124
+ring mixed block (3, 1) mass 5.150436956371073e-06 rank lower 114 of 114
+ring mixed block (4, -1) mass 3.3315776323303e-11 rank lower 72 of 72
+ring mixed block (4, 1) mass 3.8004378727482134e-11 rank lower 82 of 82
+ring mixed block (5, -1) mass 1.2066774196233471e-11 rank lower 40 of 40
+ring mixed block (5, 1) mass 9.310670113641984e-12 rank lower 36 of 36
+ring mixed block (6, -1) mass 3.3517117614876592e-12 rank lower 12 of 12
+ring mixed block (6, 1) mass 4.64550988093531e-12 rank lower 16 of 16
+ring mixed block (7, -1) mass 1.1631428161897207e-12 rank lower 4 of 4
+ring mixed block (7, 1) mass 6.581365179242285e-13 rank lower 3 of 3
+ring mixed block (8, 1) mass 2.0801103921326238e-13 rank lower 1 of 1
+PASS exact ring sector masses/ground removal and every channel matrix cancellation 0.35012367274336764
+PASS all three mixed-response/cover exact replays
+
+=== final_replay ===
+=== triple-cover
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 4.2897982579997915
+exact commutator and block compressions PASS 16.73376320899979
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 35.486480347999986
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+PASS triple cover group T03 15 covered 677
+PASS exact triple cover 677 of 680 small support totals [(1, 17, 17), (2, 136, 136), (3, 677, 680), (4, 2340, 2380)]
+=== mass-bound
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 2.1595175649999874
+exact commutator and block compressions PASS 7.701234577000378
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 44.9855331800004
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+PASS exact required sector mass / endpoint weight 0.9876 target 0.36 L 0.01
+=== energy-bound
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 2.333785182000156
+exact commutator and block compressions PASS 9.090758726999866
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 19.508735402000184
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+PASS exact sector endpoint-weight lower 0.11351724137931034 eta 0.1 L 0.087
+=== support-refine
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 5.196999859000243
+exact commutator and block compressions PASS 18.371756053000354
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 44.71915274000003
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+PASS exact support refine omit_J1R-1 16
+PASS exact support refine omit_J1R+1 16
+PASS lower-target support refinement [(1, 17, 17), (2, 136, 136), (3, 679, 680), (4, 2366, 2380)] essential [[1, -1], [1, 1], [2, 1]]
+
+=== rankthree_replay ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 5.389005522999923
+exact commutator and block compressions PASS 17.481182355999863
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 20.875344058000337
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+PASS exact core rank-three witness 3 0.37445183994698356
+PASS exact core rank-three witness 3 0.37501210635126586
+PASS rank-three core finite-grid investigation 2 exact candidates
+
+=== pvbs_pure_replay ===
+PASS PVBS pure dual exact control 45 cases
+
+=== corerefine_replay ===
+exact CG basis [((0, -1), 36), ((0, 1), 55), ((1, -1), 124), ((1, 1), 108), ((2, -1), 132), ((2, 1), 148), ((3, -1), 124), ((3, 1), 114), ((4, -1), 72), ((4, 1), 82), ((5, -1), 40), ((5, 1), 36), ((6, -1), 12), ((6, 1), 16), ((7, -1), 4), ((7, 1), 3), ((8, 1), 1)] max integer 1960 norm range 36 39239200 elapsed 1.8512954339998942
+exact commutator and block compressions PASS 8.071296714000255
+PASS frozen 8-ray normalized weight and old intercept 8.932508774998471e-09
+PASS seven archived word directions exactly annihilate frozen dual 7
+PASS full j1 basis: 48 x 42, nonzero old-dual responses 2016 best normalized 0.0001355356796453087
+old dual singular values [9.26666551e-03 6.28187635e-03 4.53819138e-05 1.44829381e-06
+ 1.75821918e-09 1.14617336e-09 7.66744396e-10 1.47120142e-11
+ 3.34497761e-17 9.43987056e-18] Gram condition 371170.35359395895 162.09757940599965
+certified old dual sigma upper 0.009266674776
+exact multiplet projections/ground and high support PASS 23.897065962999932
+exact CG rank-one per state, dual rank interval 8 8
+physical rank-one oracle 0.7052913234900522 times best basis unit 2.663503061178074
+PASS sharp frozen physical price 0.9999989954086707 times upper, 3.776454206562433 times best normalized matrix unit
+four low-mode response factor ranks 4 4
+all-spin basis 0 15 20
+all-spin basis 1 48 42
+all-spin basis 2 51 54
+all-spin basis 3 45 39
+all-spin basis 4 24 25
+all-spin basis 5 12 9
+all-spin basis 6 3 3
+all-spin basis 7 1 0
+PASS lower-target support refinement [(1, 17, 17), (2, 136, 136), (3, 679, 680), (4, 2366, 2380)] essential [[1, -1], [1, 1], [2, 1]]

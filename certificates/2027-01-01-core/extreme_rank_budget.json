@@ -1,0 +1,258 @@
+{
+  "scope": "Pataki bound for every extreme optimal real symmetry-averaged dual (at least one exists on compact optimal face). Exact finite DP of necessary rank inequalities only. Allocations are not physical witnesses.",
+  "equality_count_upper": 7543,
+  "results": [
+    {
+      "objective": "multiplicity_rank",
+      "upper": 443,
+      "constraint_budget_used": 7538,
+      "extremal_integer_allocation": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "rank": 32
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "rank": 36
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "rank": 36
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "rank": 35
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "rank": 35
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "rank": 35
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "rank": 35
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "rank": 35
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "rank": 35
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "rank": 35
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "rank": 34
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "rank": 32
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "rank": 10
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "rank": 12
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "rank": 3
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "rank": 3
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "objective": "physical_twirl_rank",
+      "upper": 3112,
+      "constraint_budget_used": 7542,
+      "extremal_integer_allocation": [
+        {
+          "key": [
+            0,
+            -1
+          ],
+          "rank": 6
+        },
+        {
+          "key": [
+            0,
+            1
+          ],
+          "rank": 6
+        },
+        {
+          "key": [
+            1,
+            -1
+          ],
+          "rank": 18
+        },
+        {
+          "key": [
+            1,
+            1
+          ],
+          "rank": 18
+        },
+        {
+          "key": [
+            2,
+            -1
+          ],
+          "rank": 31
+        },
+        {
+          "key": [
+            2,
+            1
+          ],
+          "rank": 30
+        },
+        {
+          "key": [
+            3,
+            -1
+          ],
+          "rank": 43
+        },
+        {
+          "key": [
+            3,
+            1
+          ],
+          "rank": 42
+        },
+        {
+          "key": [
+            4,
+            -1
+          ],
+          "rank": 55
+        },
+        {
+          "key": [
+            4,
+            1
+          ],
+          "rank": 55
+        },
+        {
+          "key": [
+            5,
+            -1
+          ],
+          "rank": 34
+        },
+        {
+          "key": [
+            5,
+            1
+          ],
+          "rank": 32
+        },
+        {
+          "key": [
+            6,
+            -1
+          ],
+          "rank": 10
+        },
+        {
+          "key": [
+            6,
+            1
+          ],
+          "rank": 12
+        },
+        {
+          "key": [
+            7,
+            -1
+          ],
+          "rank": 3
+        },
+        {
+          "key": [
+            7,
+            1
+          ],
+          "rank": 3
+        },
+        {
+          "key": [
+            8,
+            1
+          ],
+          "rank": 0
+        }
+      ]
+    }
+  ]
+}

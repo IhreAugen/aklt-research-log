@@ -1,0 +1,17 @@
+{
+  "previous": [
+    3.1835031850390296e-12,
+    -1.48237984765565e-06
+  ],
+  "mass_seed": [
+    3.936001767550597e-05,
+    -0.008872401197310687
+  ],
+  "segment_minimum": [
+    2.206315356882069e-12,
+    -1.5012743832069279e-06
+  ],
+  "segment_mass_fraction": 3.4533974835095815e-06,
+  "chosen": "mix",
+  "scope": "numerical seed comparison only; prior mass certificate is strict on all except J2+, and j4 ignored on exclusive kernels"
+}

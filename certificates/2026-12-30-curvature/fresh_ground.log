@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "sha256": "e68095886604135cfcdb18211d8d68a0073a66b31b5dabb1b45179e30d9b13c7",
+  "count": 354872,
+  "commutes_Sz_Splus_and_Sminus": true,
+  "seven_site_ground_rank": 4,
+  "local_spin2_constraint_rank_mod_101": 2183,
+  "Z7_times_ground_zero": true
+}

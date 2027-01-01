@@ -1,0 +1,6 @@
+PASS exact projected nonlift 4 invariant None energy endpoint 19/14
+PASS exact projected nonlift 6 invariant {'separation': 16, 'physical_LP_norm_squared': '3118120/5551', 'raw_ground_mass_lower_coefficient': '44408/389765', 'last_swap_coefficient': -3, 'previous_swap_coefficient': 7} energy endpoint 201/140
+PASS exact projected nonlift 8 invariant {'separation': 160, 'physical_LP_norm_squared': '868053482/22427', 'raw_ground_mass_lower_coefficient': '71766400/434026741', 'last_swap_coefficient': -21, 'previous_swap_coefficient': 61} energy endpoint 1839/1274
+PASS exact projected nonlift 10 invariant {'separation': 1456, 'physical_LP_norm_squared': '111787251271720/36321901', 'raw_ground_mass_lower_coefficient': '2406253297448/13973406408965', 'last_swap_coefficient': -183, 'previous_swap_coefficient': 547} energy endpoint 16581/11480
+PASS exact projected nonlift 12 invariant {'separation': 13120, 'physical_LP_norm_squared': '73190285187244180/294198541', 'raw_ground_mass_lower_coefficient': '633021116698880/3659514259362209', 'last_swap_coefficient': -1641, 'previous_swap_coefficient': 4921} energy endpoint 13569/9394
+PASS full projected-lift certificates and constructive divergent lift example

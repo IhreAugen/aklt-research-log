@@ -1,0 +1,135 @@
+{
+  "fixed_target": "87531/250000",
+  "full_defect_positive_pencils": [
+    {
+      "width": 1,
+      "dimension": 1,
+      "target": "87531/250000",
+      "positive": true,
+      "pivot_sha256": "05dc5a8d1573952ec68407360be174fbd4616fe32e0f1d352e6781c74d6ef14c",
+      "leading_minor_decimal_digits": [
+        24
+      ]
+    },
+    {
+      "width": 2,
+      "dimension": 2,
+      "target": "87531/250000",
+      "positive": true,
+      "pivot_sha256": "1e39f8c059943c4178927baa6a0f41a74c215032da7b0a3466fa498cbe724f5d",
+      "leading_minor_decimal_digits": [
+        59,
+        116
+      ]
+    },
+    {
+      "width": 3,
+      "dimension": 3,
+      "target": "87531/250000",
+      "positive": true,
+      "pivot_sha256": "469488c4d99c2f0bcc1c17e44d1f8fd0be381041466f357717dfe3a9e227e1ab",
+      "leading_minor_decimal_digits": [
+        152,
+        305,
+        455
+      ]
+    },
+    {
+      "width": 4,
+      "dimension": 8,
+      "target": "87531/250000",
+      "positive": true,
+      "pivot_sha256": "8500c8fc6d361cf480f692ad5d2ca83d4cd1c79e6fab661301c925fa60dd37fd",
+      "leading_minor_decimal_digits": [
+        14,
+        28,
+        41,
+        56,
+        70,
+        84,
+        98,
+        113
+      ]
+    },
+    {
+      "width": 5,
+      "dimension": 16,
+      "target": "87531/250000",
+      "positive": true,
+      "pivot_sha256": "97676a05110e714b3e9327694da8faaf8981c540b2072de1179ec4614273a48a",
+      "leading_minor_decimal_digits": [
+        14,
+        28,
+        41,
+        55,
+        70,
+        84,
+        98,
+        112,
+        126,
+        140,
+        154,
+        168,
+        182,
+        197,
+        211,
+        226
+      ]
+    },
+    {
+      "width": 6,
+      "dimension": 43,
+      "target": "87531/250000",
+      "positive": true,
+      "pivot_sha256": "a0768c5dc62cd12a720641f1ecc3d21c024e08af49f77d16bccc51eb6c89e8f5",
+      "leading_minor_decimal_digits": [
+        15,
+        29,
+        43,
+        58,
+        73,
+        87,
+        102,
+        117,
+        132,
+        148,
+        163,
+        178,
+        193,
+        208,
+        223,
+        237,
+        252,
+        267,
+        282,
+        296,
+        311,
+        326,
+        341,
+        355,
+        370,
+        384,
+        398,
+        413,
+        428,
+        443,
+        458,
+        472,
+        487,
+        502,
+        517,
+        532,
+        547,
+        562,
+        576,
+        591,
+        606,
+        621,
+        636
+      ]
+    }
+  ],
+  "width7_exact_witness_ratio": "2042823786508630121898356449539460968122874979313011761463472737523517235108548446143508760485377064042906487266738921023220978289479631198942289270655884/5834574065310337561485655048699723204052769005790090757410419566543863578179270456087278821616000632238624836542501278451095550739020663743749603419352463",
+  "minimum_width": 7,
+  "scope": "N=14, exact spin 1, reflection odd, momentum pi, single block replacement tensor ansatz. Width6 spans all such tensors and all narrower padded tensors. Width7 Krylov is a local operator of support <=7 because each commutator extends by at most one site. Not the minimum rank or support of unrestricted SDP duals."
+}

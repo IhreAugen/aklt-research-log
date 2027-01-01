@@ -1,0 +1,7 @@
+PASS exact all-defect exclusion width 1 dimension 1
+PASS exact all-defect exclusion width 2 dimension 2
+PASS exact all-defect exclusion width 3 dimension 3
+PASS exact all-defect exclusion width 4 dimension 8
+PASS exact all-defect exclusion width 5 dimension 16
+PASS exact all-defect exclusion width 6 dimension 43
+PASS exact minimal defect width 7 in specified family
